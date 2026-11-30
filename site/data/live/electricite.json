@@ -1,9 +1,9 @@
 {
  "source": "RTE éCO2mix (ODRÉ)",
- "debut": "2026-11-22",
- "fin": "2026-11-29",
- "solde_exportateur_gwh": 785.2,
- "consommation_gwh": 10701.4,
- "collecte": "2026-11-29T16:17+00:00",
+ "debut": "2026-11-23",
+ "fin": "2026-11-30",
+ "solde_exportateur_gwh": 591.5,
+ "consommation_gwh": 10907.9,
+ "collecte": "2026-11-30T17:22+00:00",
  "url": "https://www.rte-france.com/eco2mix"
 }

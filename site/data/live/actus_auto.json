@@ -1,4 +1,225 @@
 {
- "maj": "2026-11-29T16:18+00:00",
- "items": []
+ "maj": "2026-11-30T17:22+00:00",
+ "items": [
+  {
+   "id": "239c9688749f",
+   "d": "2026-11-30",
+   "titre": "La Chine suspend ses exportations de gallium vers les États-Unis - The Portugal News",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONVFyT2pOY2N1eUJGc3Aya252S1RfNWlPeU5ZQ0lQUnNDLVRrV281dHVsSWozVHlYNEZTaHZlTi00Y01XdHpCQU5MbG1UY2dWTGdHcEZlNGJWQlNyOVFPNF92TGNIb1BlYm8zY1RRSUU4cVFlb240NXpOSFB5dGZOQl9ud3h2cjRtYUY4ZDlXdzM3ancxdWRYR1dRM1g2RmJEWEEzMHk0ZHI0b1d5LVdtUFg3cWZIaWFvVDJ0eXdPUVNteUpCTUY4?oc=5",
+   "source": "The Portugal News",
+   "type": "presse",
+   "produits": [
+    "gallium"
+   ],
+   "auto": true
+  },
+  {
+   "id": "b9ecad7c7004",
+   "d": "2026-11-30",
+   "titre": "AVIS D’EXPERT – Cloud souverain : reprendre la maîtrise de ses dépendances - Solutions-Numeriques",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM3IyVTQ5aTBUWk8xdndmdy1CRkhPcFlQNFpfSWlfQ3ZWemttRlBxUnBkQ3JWTHNlZDY0QXR2MWFVSERBOG1kWUFfWTAtZzB1MHVrbkpWbE4zVWVfWWZySWR0YTZydERVU1RKMkEwZDVnWmJ5Yy1SWlVGODBqRWJlWWE0Yy15S1htcnlpLWhuTXFqOUtDNGxvbnMweDRJOFdwWnpmNURkWGRCZWs?oc=5",
+   "source": "Solutions-Numeriques",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "4137446993e6",
+   "d": "2026-11-30",
+   "titre": "re:Invent 2026 : cloud souverain AWS et agents IA - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkVHRrN2haZENjYTBOTVloV2IyazMybUFWVTR1LXJ4QmVUZFluR0hLTDRKM2RhdkFTZG02c0xvR2RFTFhaS2tOajMwaGNSZ3h1cHFWNlV2alFIbjZYS3NFMC1wd1ozR1NBYTUtUFppaDFOMkRhVkVhTjY2YXV3UGVB?oc=5",
+   "source": "shattered.io",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "d69a3b54a304",
+   "d": "2026-11-27",
+   "titre": "Atos et Scaleway s’allient pour industrialiser le cloud souverain par l’IA - ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSGlJdVJ5ZHpGTE40VG1ncDJ6QzQ1MUs0OGNRZHZKMFRDOGpfWEJZSFpJVGRvNnpZendhRkVqRFk1b09keWwwYS04ak1zbFlSZTlaVC1keXZ0VVdhVE1iMW5WRmRwdktrOXc0MTk0OGd4ZW5TUUUxcjVfRGplNnkxVjRaWkhPNW12TUprekJiemNwX2ZFTW5MeV9zWlF5c2pOU3BpSnVqcUM3VWxrZjlSNUp5bG5pQQ?oc=5",
+   "source": "ZDNET",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "f5666059c92e",
+   "d": "2026-11-27",
+   "titre": "Cloud souverain : Atos retient Scaleway pour déployer sa suite d’IA Genesis Intelligence - Revue économique de France",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX3FLWGtob1lEak9qUmRINUtseDJqbjRYS3I1STR4LXRwQkhwUzk4aXJMd3FOeThSZXd6RlZCb2oxLWN2VVBZcWpMTzgycFJNcDRzUXRBSFZ2WDdVNHNlYmI3YTVZc2xEWnpmam5HMEdBOC0yb3pSQTc3Skp1cE1nY0pybkcwMndTN2FBdlJrR3RfZEo5RXFOYWxfUFFBWlpSSXBIOWN2MkRKZw?oc=5",
+   "source": "Revue économique de France",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "95b7a98c3736",
+   "d": "2026-11-27",
+   "titre": "Entrepôts de données de santé hospitaliers : la Cour des comptes réclame un cap, et pose la question de SecNumCloud - Solutions-Numeriques",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMHVpdnphc3hxUjMyVFNpWTRWdTkyaUowOERvQWxhTUFTN0c5R2tTelZPNWpZNEx4aHZma1BjaV93eEhVNlNwS21YYlR4UGdnTU9lRXJNNm10YkJ1RGJXalc5N0pzZEhRNlFiNGs5d294OWtuZXdQRHZQU1BiMEh2QXYxSGd2aDVGVlhmVFlrY25Db3J4TFIzODFwdHBheEJyMWpXbmZ0LTlzcGo0ZW5uS0E0d1dQc3FEZEV2NW5LNzM2MTFTbzZvNGxoVFgwQlRoQ19JbGpjZy1ibW9HVVljZzg3cWw?oc=5",
+   "source": "Solutions-Numeriques",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "efcc4d3cf455",
+   "d": "2026-11-26",
+   "titre": "L'action Atos Group reprend 3 % après son offre de cloud souverain avec Microsoft - Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRVFpSWxWMU5PM25EQTBxai0yMXdabVFwMTd6RkpmTDRXeGVjOE9WZkZZT0ZjNHdiQ29JY0ZhaTg2UDI4WmVYOGU2cW1rUFNRcEpTWERua3g0c0lJYnlkelB4YU8yazZPcFZpa1lVMWlmYjVYQ2RTZGtPN29YWC1SUHo4WjV6WTdxdjIwbjRfZ2lrdTdPVDRVM25aM0pIZVJLbWlJWDY0X2JYRmU4LWktbUZFWHVzeVBaM0xUWERleWVfZFF1aG82VVBHUUlWZw?oc=5",
+   "source": "Idéal Investisseur",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "a3b07fc94b46",
+   "d": "2026-11-26",
+   "titre": "Atos mise sur le Français Scaleway pour faire migrer les données sensibles vers le cloud souverain - Clubic.com",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSEdaUnFrUnFiTXJXRjdfd3B4QXRBVk1ZUEtyOVNWUTlseTlsdFY5NE5sVEdzNXBNTkpIbTdzYmU4VDNaV3FMc3dOTk5JaXdqNkpESUJtVjNRUDN3YmFmakx3b2JGdjM5YmJGeGczNFA4bHFYYm02Um9PVm05bnN4cm1YdlhnY3ZYT2FKQVFITWt6M0xZaXNnekJjdWx1ajNyM0MxUHFXbDdjNXprME5RcFNsUFhaVmlMam82Q0gwbzljdU1XVjlUZ0o5dFMxWGt4UTktRENrX3F2YjQ?oc=5",
+   "source": "Clubic.com",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "1045d23dc5b5",
+   "d": "2026-11-26",
+   "titre": "Atos retient Scaleway pour son cloud souverain Genesis - lebigdata.fr",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JRTRGdFlvaWpKZjc0bWRpSEhTVVZVUGlpZlVmZTA1Nm44NWlnTkhrT3JmQURKeVNqclRqNHF5XzhzQU1Vc0dMTXFIcUNHUW9XSm5RWUlIb3ZpWUZwQjQ3SlRwQU04REJUeGx4QTN6QQ?oc=5",
+   "source": "lebigdata.fr",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "332d6367b1fb",
+   "d": "2026-11-26",
+   "titre": "Cloud souverain, cybersécurité… comment inwi héberge et protège les données dans ses data centers au Maroc - Le360",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNajZvVDN6M0ZMLXdPOWRsQXd3VTZ5SHZrMXM3dnU3LUxvanM1MlNLbTRTeGhMZmkzemVUYno3V2hjVnMxSllCTkQydV9YbHdkVXNPTW5KODJYb2NnbHl5YllLeTRkenZ4ZG4tUmVEVzlvUVV5RUJKY2JOS0tZOVFtajA4NVpuWGh3cVB6cEx1Y19BZXZQOFotdmh5OXF3X2JNQTJybXFPQjNOVldGeDZwcEVIV2dnM3E2amVIektyZHozbmF4RlJsbWdxemN6bXgzQkotSjMzLUg0X21EczhGdnhBYVhrREtDcVhJ?oc=5",
+   "source": "Le360",
+   "type": "presse",
+   "produits": [
+    "cloud",
+    "cyber"
+   ],
+   "auto": true
+  },
+  {
+   "id": "dae75e507847",
+   "d": "2026-11-25",
+   "titre": "Black Friday : ce stockage cloud souverain est disponible avec - 90 % de réduction - Clubic.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT1haZkk4Wk5heXF5SnhqNk5CVGVtWFd2OVVTS1Rka2ZKOWZoMGN2RWg1VlNnN1FBVzVxLWxnUFNFTE03ZHg5VDBDcHIxTnNuNUtnT3RrV3hzeEI4RHZ5eDlNOXRmQnJXaHJUYXA4Q0otUDFhUFhWRHAzMEVtZnBpYzdNbVZKX1FZU1pZX1kxaWZMNzlxRnY0emE3UXllaDVqUnd0RjNSVXp2NjNJQVZNQmU0S3FyUGNCY1ViU2VPdjMtZw?oc=5",
+   "source": "Clubic.com",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "ceb5e661f387",
+   "d": "2026-11-25",
+   "titre": "Cloud souverain, la clause finale de Clever Cloud à l’épreuve - Linformatique.org",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjVFpWVGlUUUc4NGdWb2VGUGpmdm8tZDV1Nzk1a3M5aXgyYUM1YkpTY1RMRDFKOFJVcVA2cVc0VDA1R2l2amgzd29kVFBXZ1laaC1abks4aTN4aUYza0R4bDk1M1Atbm1wcXB2TjVBX3pzeTZGQnZpWHdn?oc=5",
+   "source": "Linformatique.org",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "be317e700a93",
+   "d": "2026-11-24",
+   "titre": "Terres rares : La Chine gère son monopole comme un actif CL2 - Portail de l'IE",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbUh5SFlmZ09RaGtiTkpZSURJM2U4c2FLelpDVWFiNWNlU2txMXVlVEhqSEdQYWJwb3ZSejZaaDVXZFNZQ09WVE15cE5LWXlnZ3c1OEJGcU82SXQ0b1ZsRE9yMDc3QnJQVWZySnVXQTZNa3BQWU1TWUMzeHlHak8zZTdBOWFBQ2xFdGRmQTZvUTAxLWtHS2dtYVJPWXduYkxDeGtQMExySVEtSjJPeGUtMGRSV0Eyc25ZSW8tWnJMSVlla3ZnbGo1aUtB?oc=5",
+   "source": "Portail de l'IE",
+   "type": "presse",
+   "produits": [
+    "tr-legeres",
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
+  {
+   "id": "4bdfec85edc8",
+   "d": "2026-11-24",
+   "titre": "La Chine prolonge la suspension de l’interdiction des exportations de gallium, de germanium et d’antimoine vers les États-Unis - Zonebourse Suisse",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNLWp5MzJ6RUhyb2ppNE5UbXVoV1d4MG9Mc0tVb2FyTjZUWmI2OW1MY0s3aGszTVF0aHFhYVFxWmgwVndRU0JBVzR3QlkxREtRTkswbjRsSVFKRVZia2JKQkFPM0VOclNJQkozblo1Q0RwRDRwcEc0RnF1SUhUdkdUZFc2T3dHWXFqRGFEYThpblRKM1IwWWJISDhYM1dmTzE3WUgwdmljQmJEWUtiMHl4RU45TUEyYTM5eFZLWVRxX0NGOXQxb25KNXlENEt0bUs4bkVjdU55M0dLcVpybm1ZdEFjc0RtY2E5UU5FZVJB?oc=5",
+   "source": "Zonebourse Suisse",
+   "type": "presse",
+   "produits": [
+    "antimoine",
+    "gallium",
+    "germanium"
+   ],
+   "auto": true
+  },
+  {
+   "id": "17278a283309",
+   "d": "2026-11-23",
+   "titre": "Cloud souverain UE : 180 M€ contre 82 % de parts US - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVJQUF94Z2N3YkNyM3FXYkFXZFJDNnFmazdaUE5POW15a0hOQzBIRFVnM2czOE10b293UElIVDlzWVdST0Q3ZVF2TmNLS3htc3hIdnFFVC10V1k5U0tWVGFXeEkwZEdzT3VZaTZZVV9xT2RSZjQ2SmhTTjZfMXpYSkRsY3kzQlowNXdtRWJzcGFBRlBOaGNFQw?oc=5",
+   "source": "shattered.io",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "9fab18191d79",
+   "d": "2026-11-23",
+   "titre": "Cloud souverain : Bruxelles commence à choisir ses fournisseurs autrement - Politique Matin",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUHpFRHEwUHFrNUVBX3FFdDB1bkNEWDJkRG9KRjBTTGRMdy1MTzNIY0toMG1yMnRRbVgwWDFuVnBIX2h6dHYyMDduM08wc2phd29pbXRZVUNGclJUOFFPSktNbFFUODJUaGxfSlJXLW4wSThJOHhFZGNzVXBtUzZKbnFEV2VaQVJjU3c?oc=5",
+   "source": "Politique Matin",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "c8262203edfa",
+   "d": "2026-11-22",
+   "titre": "« Nous devons respecter les lois américaines » : Google confie son cloud « souverain » à Thales - 01net.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRXdTUmNBaWl3akNmSlVUYVJkNk5wUGlnR1JFdUk2RExFLVlUWVlfdVRudmoweW5aSi1aZF9yLUNWVzgxZkJ2b0VHMDFfRTlKOHdqNUdvM2k2MFExNXNkbHNwVjNsS1ZaMmFtQU1SX3h2YS1BOGF0QUdIbTBBZUo0dFRBdEplMVpRbVRDZUtyRC0zM19wUmRTcy1SdDdweTJSaVdzcGtucGdTT0RMMWk1YWpNdFR0MTJCQi0zcjBZTTE?oc=5",
+   "source": "01net.com",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "48d9551c2902",
+   "d": "2026-11-16",
+   "titre": "Tchad : un rapport dénonce la mainmise de réseaux militaires sur les exportations d’antimoine via le Cameroun - EcoMatin",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmlac0MydEhLekY1TjEyTFg5Rm5HZ0h6T2RZQ3h2NDJZYldzWXBoSEVaVTNOeDFOc0JEVzFmZHBkSk96amZXTHFuclB5QUlsUzJNUnJHQXVMdlhkQzBBcTdUNEdzZzEwOWdRNXZ3N29HcGoyV0pLWVBwdDZtY2dFS193aEpOY3QzQlJSVDNidVdyOElQU0hjMVBmTl9KS3V6OUhuOUdraTlFUno5TjdubFh4S2pEZnpXMUhsZGU5RTlkNDdPM0E?oc=5",
+   "source": "EcoMatin",
+   "type": "presse",
+   "produits": [
+    "antimoine"
+   ],
+   "auto": true
+  }
+ ]
 }

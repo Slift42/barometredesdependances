@@ -2,1276 +2,1276 @@
  "usgs-2026": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "aie-gcmo-2026": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "aie-pv-2022": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "cce-crm-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "cce-batteries-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "cce-puces-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ce-dependances-2021": {
   "code": 429,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "draghi-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "tresor-2020": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "senat-penuries-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ansm-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "decret-2021-349": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "franceagrimer-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "unifa-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "directive-2009-119": {
   "code": 202,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "agsi": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ieefa-2026": {
   "code": 400,
   "statut": "à vérifier",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "gmf-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "bruegel-uranium-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "rte-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "asteres-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "an-tache-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "gauvain-2019": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "an-chatelain-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "iris-2023": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "osw-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "gao-2024": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "viginum-storm-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "anssi-apt28-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "rns-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ifri-rns-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "jonesday-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ocde-export-2026": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ocde-acier-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "clubjuristes-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "unav-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-mining-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-nexperia-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-cognac-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-gazprom-2022": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-niger-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-itar-2018": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-dst-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-breton-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-nss-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-suisse-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-danemark-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-dukovany-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-voitures-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-hdh-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-fn-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-munitions-2022": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-gaz-ue-2026": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-cpi-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "xi-2020": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "soas-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "aie-tr-2024": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "policycn-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "merics-series-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "merics-rearm-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "merics-levier-2026": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "chinaobs-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ifri-seaman-2024": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "carnegie-trenin-2021": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "montaigne-duclos-2021": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "fpc-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "energie-ru-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "timbuktu-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "boell-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "nss-us-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ifri-nardon-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "wh-dst-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "iris-thibout-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "wh-ia-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "wh-energie-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ruffin-gc-2026": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "an-armees-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "em-2026": {
   "code": 0,
   "statut": "à vérifier",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "gouv-medicaments-2023": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ema-perfusion-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "bce-cartes-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "nokia-asn-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "5g-ue-2023": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "cefic-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ifri-alu-2024": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "semae-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "carbonbrief-2026": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-mcphy-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "senat-commerce-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "statcounter": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-ue-chine-2026": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ce-projets-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-consultation-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-ansm-sept-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-secnumcloud-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-acier-numerique-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "cnes-ariane6-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "euspa-galileo": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "mofcom-ga-2023": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-ga-us-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-graphite-2023": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "aie-sb-2024": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "aie-w-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "aie-tr-avril-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "clepa-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-nexperia-chrono-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "justiceinfo-2026": {
-  "code": 200,
-  "statut": "ok",
-  "verifie": "2026-11-23"
+  "code": 0,
+  "statut": "à vérifier",
+  "verifie": "2026-11-30"
  },
  "aie-petrole": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "dgec-petrole": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "senat-qe-cohen-2020": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "publicsenat-stocks-2020": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "fas-2021": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-ansm-4mois-2022": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "meti-2020": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-seqens-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "fastmarkets-caremag-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "emili-cndp-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "wnn-orano-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "gouv-fmc-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-verkor-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "fn-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "dn-eurenco-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-carbon-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "lcp-lpm-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-sandoz-2024": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-novo-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-crolles-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-cre-boucliers-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "lcp-masques-2020": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-asn-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "bei-ecotitanium-2017": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-metlen-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "localtis-anssi-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-tarbes-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "cnrs-tr-2025": {
-  "code": 0,
-  "statut": "à vérifier",
-  "verifie": "2026-11-23"
+  "code": 200,
+  "statut": "ok",
+  "verifie": "2026-11-30"
  },
  "usgs-ga": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-ge": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-sb": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-w": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-ree": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-gr": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-mg": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-phos": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-potash": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ansm-decret": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "rte-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "aist-acier-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "greenpeace-u-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-ure-russie-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "asil-2021": {
   "code": 404,
   "statut": "à vérifier",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-airbus-ti-2022": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "aie-cobalt-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "aie-nickel-2020": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-eagle-s-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "lcp-pret-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "f35-lockheed": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "dassault-ra-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "dieselnet-mg-2021": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "aie-reseaux-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-pcb-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-mlcc-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "statcounter-os": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "statcounter-vendor": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "esante-cyber-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-pac-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "insee-ciment-2018": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "vdw-mo-2020": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ntn-snr-2009": {
   "code": 0,
   "statut": "à vérifier",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "senat-qe-dumas-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ign-cartes-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "localtis-google-2018": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "3ds-chiffres": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "cde-charbon-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ce-engrais-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "cde-niger-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-pgm": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "p-dram-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "afnic-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-li": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-co": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-ni": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-ti": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-cu": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "wna-mines-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "wna-kz-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "wna-uz-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "wnn-kap-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "wnn-kap-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "mte-uranium": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "orano-katco-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "orano-mongolie-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "kunuz-nurlikum-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "orda-redbook-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ren-fen-2024": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "lkab-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "serraverde-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "lynas-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "tanbreez-2024": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "caremag-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "almonty-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "covekaz-2026": {
   "code": 0,
   "statut": "à vérifier",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "fastmarkets-w-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "timesca-sb-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "metlen-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "umicore-stl-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "keliber-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "jadar-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ewb-jadar-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "novandino-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "zim-li-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "iea-arecoms-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "lnc-sln-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "uktmp-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ngu-phos": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "doj-hhi-2024": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-mn": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-bx": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-nb": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "usgs-ta": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "bmi-rkab-2026": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "nrf-id-2019": {
-  "code": 0,
+  "code": 404,
   "statut": "à vérifier",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "pib-ncmm-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "camara-pnmce-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "band-pnmce-2026": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "bl-litio-2023": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ecofin-zm-2026": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "pdu-zm-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ecofin-ml-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "swp-afrique-2026": {
-  "code": 200,
-  "statut": "ok",
-  "verifie": "2026-11-23"
+  "code": 0,
+  "statut": "à vérifier",
+  "verifie": "2026-11-30"
  },
  "acjj-ocp-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "correo-ylb-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "timesca-kz-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "timesca-kzree-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "mining-lobito-2024": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "caem-li-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "mlnr-gh-2023": {
   "code": 404,
   "statut": "à vérifier",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "mt-ewoyaa-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "allafrica-zw-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ecofin-mw-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "enterprise-sa-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ajot-ph-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "renault-managem-2022": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "gabonreview-mn-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "eramet-gabon-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "allafrica-macron-2025": {
-  "code": 200,
-  "statut": "ok",
-  "verifie": "2026-11-23"
+  "code": 403,
+  "statut": "protégé",
+  "verifie": "2026-11-30"
  },
  "brief-na-2023": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "iea-za-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "au-agms-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "ec-diplo-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "reuters-gn-2026": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "allafrica-gn-2026": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "aj-niger-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "kitco-vn-2025": {
   "code": 200,
   "statut": "ok",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "mining-mx-2024": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  },
  "allafrica-ng-2025": {
   "code": 403,
   "statut": "protégé",
-  "verifie": "2026-11-23"
+  "verifie": "2026-11-30"
  }
 }

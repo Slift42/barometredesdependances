@@ -1,64 +1,64 @@
 {
  "gn-terres-rares": {
   "nom": "Google Actualités : terres rares",
-  "erreurs": 1,
-  "statut": "erreur : HTTP 503",
-  "items": 49,
-  "derniere": "2026-11-28"
+  "erreurs": 0,
+  "statut": "ok",
+  "items": 51,
+  "derniere": "2026-11-30"
  },
  "gn-metaux": {
   "nom": "Google Actualités : métaux critiques",
-  "erreurs": 1,
-  "statut": "erreur : HTTP 503",
-  "items": 35,
-  "derniere": "2026-11-28"
+  "erreurs": 0,
+  "statut": "ok",
+  "items": 37,
+  "derniere": "2026-11-30"
  },
  "gn-medicaments": {
   "nom": "Google Actualités : pénuries de médicaments",
-  "erreurs": 1,
-  "statut": "erreur : HTTP 503",
+  "erreurs": 0,
+  "statut": "ok",
   "items": 100,
-  "derniere": "2026-11-28"
+  "derniere": "2026-11-30"
  },
  "gn-energie": {
   "nom": "Google Actualités : gaz, GNL, uranium",
-  "erreurs": 1,
-  "statut": "erreur : HTTP 503",
+  "erreurs": 0,
+  "statut": "ok",
   "items": 48,
-  "derniere": "2026-11-28"
+  "derniere": "2026-11-30"
  },
  "gn-puces": {
   "nom": "Google Actualités : semi-conducteurs",
-  "erreurs": 1,
-  "statut": "erreur : HTTP 503",
+  "erreurs": 0,
+  "statut": "ok",
   "items": 45,
-  "derniere": "2026-11-28"
+  "derniere": "2026-11-30"
  },
  "gn-numerique": {
   "nom": "Google Actualités : cloud et souveraineté numérique",
-  "erreurs": 1,
-  "statut": "erreur : HTTP 503",
-  "items": 60,
-  "derniere": "2026-11-28"
+  "erreurs": 0,
+  "statut": "ok",
+  "items": 63,
+  "derniere": "2026-11-30"
  },
  "gn-commerce": {
   "nom": "Google Actualités : droits de douane UE",
-  "erreurs": 1,
-  "statut": "erreur : HTTP 503",
+  "erreurs": 0,
+  "statut": "ok",
   "items": 100,
-  "derniere": "2026-11-28"
+  "derniere": "2026-11-30"
  },
  "gn-defense": {
   "nom": "Google Actualités : munitions et industrie de défense",
-  "erreurs": 1,
-  "statut": "erreur : HTTP 503",
-  "items": 66,
-  "derniere": "2026-11-28"
+  "erreurs": 0,
+  "statut": "ok",
+  "items": 22,
+  "derniere": "2026-11-30"
  },
  "gn-agri": {
   "nom": "Google Actualités : engrais et souveraineté alimentaire",
-  "erreurs": 2,
-  "statut": "erreur : HTTP 503",
+  "erreurs": 3,
+  "statut": "erreur : HTTP 429",
   "items": 100,
   "derniere": "2026-11-27"
  },
@@ -77,6 +77,6 @@
   "erreurs": 0,
   "statut": "ok",
   "items": 40,
-  "derniere": "2026-11-29"
+  "derniere": "2026-11-30"
  }
 }
