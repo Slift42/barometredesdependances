@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T15:58+00:00",
+ "maj": "2026-12-05T16:23+00:00",
  "items": [
   {
    "id": "ef0a51ddb03d",
@@ -7,6 +7,18 @@
    "titre": "Analyser les données de capteurs industriels dans un cloud souverain : IBM rend Maximo, sa suite de maintenance prédictive, disponible sur le cloud SecNumCloud de S3NS - L'Usine Digitale",
    "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQb1ZsVXZlS1BCTFAxb0o4VnIzbS1KaWtQelVCUDVjUXhHSDFIYjlRNVlyelVmLXFzbUY4ZU11MV9Ja1pUMVJTTTF6WWlId0hFejdpSFlnWlBhZGlTLXZnQkFzQjhzNDM0MWN6aGVWNWlmU3lfMnZjekpmR1lnN1ZsREUtZEJTRXU0MnBGV1lVc25TR3ZwTFIxcS1vc2V5bjI2MUswM1BTUVhDaGtlN1JJTjlVTkFfMEI1cHRpT0F1NVd4R1BwYXQ3bDh2NlVSR3RVbVJCOXM1UWc0RXpNaFZhMWVFSWI3aklkTjdYTHd0UThxbUtwYnNZbUltNUlWdVpFT3F1QnkyamJGWHRVTlpreXhOVVNTMkwyclNPUmlqMlpTV2NmX2tMUkJhR3RoTVFpc1dUOGRXb1pMeXhSQTBTRFNHNmxMQmhHQVBMVnU3MV9xdTZ2VHhYX0hrT1dxQXlFYUE?oc=5",
    "source": "L'Usine Digitale",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "359e2bccdb98",
+   "d": "2026-12-04",
+   "titre": "Cloud souverain AWS en Europe : des local zones prévues en Belgique, aux Pays-Bas et au Portugal - Blog E-Works",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZkFRcUFfSDJRNWxacVE5NGFiUUIzcmFfa0hlcHUwT0dIUmQ3R09UNUcxbV84UDBMMXhBOXNKaWtUM3hoaS1YUEFlVkVsM1haNm5FbWVRNUpNaVJZaEVoalhNcHlfVFhLU0VkTUpyUkxpaTgyallYRVF1X2ZCX3FZdkp0VEJiTFFXaWJGTVA2Uzl4SERmWTVhbmpadjdMT21FQkhYcWZBaEVZVjFzZklSRi12dW9BV1BIc21icDFhMA?oc=5",
+   "source": "Blog E-Works",
    "type": "presse",
    "produits": [
     "cloud"
@@ -110,23 +122,24 @@
    "auto": true
   },
   {
+   "id": "6d361f695794",
+   "d": "2026-12-02",
+   "titre": "À l'approche de la date butoir, les droits de douane américains sur les produits dérivés de l'acier et de l'aluminium restent trop élevés - Socialists and Democrats",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcUdqcW5YNUtlQnlkT1ZvMTFMak9mZ0Znb2R3S0I2bmRHOHpJamU1dTZBT1pPNkpZZUlCZzdZMUxNNk52LWRwQ3BNOThVME4zamo4T01JRTZHb0pvNEY1X08xcnl2NlQ4ZHhNTlBIdHR2SUFLTmVzWldoVDlsdGJzbFR3clVqdjdybWNvalp6cFlFNXREUnhfVzdCdDlYZkZqYmpqbUtheTV4VXhIeG9LQzdiSHMxcTFZZFJvVnFQc3piUGFIRHZnVjdOcjVXOW55RjRV?oc=5",
+   "source": "Socialists and Democrats",
+   "type": "presse",
+   "produits": [
+    "acier",
+    "aluminium"
+   ],
+   "auto": true
+  },
+  {
    "id": "6298b2cdeff7",
    "d": "2026-12-01",
    "titre": "Free Pro décroche SecNumCloud 3.2 pour son cloud privé - Le Monde Informatique",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWEpRbGx5UmdQVS1CM3BWeWduRC1MNmtjMFhxRHBicVhzbkJPWTd3SzlvUjk4Y2gycUpwYTJWREhnLUluNUdCSzFzS2toS0NQSi1BVGlkVWYybC0taVltUVBURUZiY0FBTzRDRFJYYzhHdVhoeTJZdHdTUjBJazRRM29lbFFpUVlZYVFxRjJzaE1acnJLbk4xTkZ6b0RxeEdfOFZWcDdVRzFHclVwUDRN?oc=5",
    "source": "Le Monde Informatique",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "37126fb68688",
-   "d": "2026-12-01",
-   "titre": "« On a encore tout à conquérir » : Free Pro décroche la certification SecNumCloud 3.2 et veut bousculer le marché sur le rapport qualité-prix - La Tribune",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV0Y5RS0xM0FZTWZQUG5qYXh4VlV5ZFFOMUpHRHBsMnplTXY0MmVjV29BajRPR1RnclI2c2l1YnNsTTBxREd0ZnVITFhlWWxJc01rWDcxcHFkRTlfTmFobWJxeWFKdF9LTXZBTzNOaGZuZTZOLXFlREp4S1Y1UVB5VGhISFA1SEtlSVQ0d2pGN0RrRlpjUmdqcVhHcjd2LUo1bGF2emlBVXZhYi1WUi1yZHgxbjBYOVFKOTc4MGVENUhoTzVYV1gzNEcwYjVBUlZCZ3BiQ1h3?oc=5",
-   "source": "La Tribune",
    "type": "presse",
    "produits": [
     "cloud"
@@ -146,11 +159,11 @@
    "auto": true
   },
   {
-   "id": "d4c32891e1cc",
+   "id": "37126fb68688",
    "d": "2026-12-01",
-   "titre": "Cloud souverain : Free Pro décroche le précieux sésame pour entrer sur le marché des données sensibles - Les Echos",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaW14Y05kN1BHUHNJZUtxeHU4enJ4eXEzRjlIaHVnaWlzVXB1YURiY1c5VFIwZlYzb3NhNS1NS2hJeHJ1ZUFoY0xJdWFiVVY1YVpoU0lzUlJIRXcwZUMtMi1KS3BHZ1NmbVZGeERLMVQxRlJ1X29lRld0M0psTFBRUmVmUDVzMERkX0VRaDl0QktZNmd3Sm9IWjYyb3BZcExkd2VZZGhXM0FpMnlIejQxM0JnRzE0aU9FeGFOZDBWLW1JbGR0REVrelVVNDE1WlNDNFNzdGFCZzMzak9vcHFBclEtVHIwcjVP?oc=5",
-   "source": "Les Echos",
+   "titre": "« On a encore tout à conquérir » : Free Pro décroche la certification SecNumCloud 3.2 et veut bousculer le marché sur le rapport qualité-prix - La Tribune",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV0Y5RS0xM0FZTWZQUG5qYXh4VlV5ZFFOMUpHRHBsMnplTXY0MmVjV29BajRPR1RnclI2c2l1YnNsTTBxREd0ZnVITFhlWWxJc01rWDcxcHFkRTlfTmFobWJxeWFKdF9LTXZBTzNOaGZuZTZOLXFlREp4S1Y1UVB5VGhISFA1SEtlSVQ0d2pGN0RrRlpjUmdqcVhHcjd2LUo1bGF2emlBVXZhYi1WUi1yZHgxbjBYOVFKOTc4MGVENUhoTzVYV1gzNEcwYjVBUlZCZ3BiQ1h3?oc=5",
+   "source": "La Tribune",
    "type": "presse",
    "produits": [
     "cloud"
@@ -158,11 +171,11 @@
    "auto": true
   },
   {
-   "id": "228676594212",
+   "id": "d4c32891e1cc",
    "d": "2026-12-01",
-   "titre": "Free Pro décroche SecNumCloud et veut démocratiser l'hébergement souverain - Alliancy",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUllvR2MzOENKV0E0UDdRTVVwdGhqUVNMNkdTNWdQcjAtQ0dQRHB4dDNFRjA2dE84VnhENkZoQWZoNk5LQ2pSMUU5eV9BVVdNb1dNZUZQVURleWhsbDQwdTV2Y0FObC1OcnAyMEtuRDBRMG1TQzFud0lTSXZsdWx0VEM3bjlmODVOYmI2OVJLNDltTUdBbkdMUVVjb0FDWncyNUhOMlRqUmI5d3B4bzk3QTdRSmRQNmhBeEVGZVE4OVUwX29tOTR1Znpn?oc=5",
-   "source": "Alliancy",
+   "titre": "Cloud souverain : Free Pro décroche le précieux sésame pour entrer sur le marché des données sensibles - Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaW14Y05kN1BHUHNJZUtxeHU4enJ4eXEzRjlIaHVnaWlzVXB1YURiY1c5VFIwZlYzb3NhNS1NS2hJeHJ1ZUFoY0xJdWFiVVY1YVpoU0lzUlJIRXcwZUMtMi1KS3BHZ1NmbVZGeERLMVQxRlJ1X29lRld0M0psTFBRUmVmUDVzMERkX0VRaDl0QktZNmd3Sm9IWjYyb3BZcExkd2VZZGhXM0FpMnlIejQxM0JnRzE0aU9FeGFOZDBWLW1JbGR0REVrelVVNDE1WlNDNFNzdGFCZzMzak9vcHFBclEtVHIwcjVP?oc=5",
+   "source": "Les Echos",
    "type": "presse",
    "produits": [
     "cloud"
@@ -182,6 +195,18 @@
    "auto": true
   },
   {
+   "id": "228676594212",
+   "d": "2026-12-01",
+   "titre": "Free Pro décroche SecNumCloud et veut démocratiser l'hébergement souverain - Alliancy",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUllvR2MzOENKV0E0UDdRTVVwdGhqUVNMNkdTNWdQcjAtQ0dQRHB4dDNFRjA2dE84VnhENkZoQWZoNk5LQ2pSMUU5eV9BVVdNb1dNZUZQVURleWhsbDQwdTV2Y0FObC1OcnAyMEtuRDBRMG1TQzFud0lTSXZsdWx0VEM3bjlmODVOYmI2OVJLNDltTUdBbkdMUVVjb0FDWncyNUhOMlRqUmI5d3B4bzk3QTdRSmRQNmhBeEVGZVE4OVUwX29tOTR1Znpn?oc=5",
+   "source": "Alliancy",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "364633edf168",
    "d": "2026-12-01",
    "titre": "Après quatre ans, Free Pro obtient sa qualification SecNumCloud 3.2 de l’ANSSI - next.ink",
@@ -194,11 +219,11 @@
    "auto": true
   },
   {
-   "id": "1efe858959b2",
+   "id": "8c9b6e4e9d07",
    "d": "2026-12-01",
-   "titre": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance - ZDNET",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSl8tdThjeERNTl9RYnRhSVZnZ0tTSC12dk11ckg4SjhYVmJFVmRvY2pBWEtNLUx3UHVaT0dfSG4tS25yVHZfbzZWYXlGVnotYU54V1NSOUdoM01vSFRkanVaVnM3U3ZUMUJZVnJZUE5YXy1yTTFZa3hiVDZTSmUyOUtFQWdXQWFGTDI1NzQzTW1TT0hBNTlMRk5jSWlFNWlnZk5nSUFEaWlOcGtLMHMw?oc=5",
-   "source": "ZDNET",
+   "titre": "Free Pro franchit un cap majeur dans le cloud souverain et part à la conquête des grandes entreprises et des administrations - Univers Freebox",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOE83cWYtMkRmTHB0ZW03a1YwdWd6QV8xUmtyN0J0R0E5UTQ0MjJlSVBEeGVFRWgxV1pPMjdSVDZaQ05lWXpxN0g4MTM4VDJZN1JGSElPTlpvMzYxcy1kSFhSWFFKcmlqTXlLN21FalBMT2xYNDlCaGRCUDgxQ3FNRVN0QTRQWTVvXzJiWXlWTk5tSC1DUFR4UHRWa3RoYlYzMy1FMXpzWjhWei1KS1MwWnR5eDlFSDJSQTlQN29QSndvQldvNFp4RXd5TXdUVkRKZE1nQzV5NENjYzZFUGhhT25IV19ZdnF4cWZtLVpPV04xa2ZjVi0tbE1vOWhGOEHSAYQCQVVfeXFMTkxIeWd3S3JGVjlueW5HSkcxbTFQd2ZxY2poS1p4Qk5nYkU4cDhCU1M2REVlLWN5ME82bVJDZlBBRG0xT3NxOWc1Vlg2N0NubGpvLUNOS0Y4YXBrX0I1UlpiSlNyelRhU2FDN0tlUnVvdVZfa1otWHBfWmR4YjA1ZEVCQTU1TkVxOE03WGpCVThzSmpxcTByNGVGY0o4eTNXVXpQWEgwVXpkWVBxYVNNT0xiY081MEdxaEhaVTVzbFJROWZYb1draG54VWhYWTBYbnJaTlpjN0VwejJjUEFTaG02QnJfcTFnY29aN1dZSTYycGtfZ1Rsek5iRDZoX3QyQ09kcFc?oc=5",
+   "source": "Univers Freebox",
    "type": "presse",
    "produits": [
     "cloud"
@@ -206,11 +231,11 @@
    "auto": true
   },
   {
-   "id": "8c9b6e4e9d07",
+   "id": "1efe858959b2",
    "d": "2026-12-01",
-   "titre": "Free Pro franchit un cap majeur dans le cloud souverain et part à la conquête des grandes entreprises et des administrations - Univers Freebox",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOE83cWYtMkRmTHB0ZW03a1YwdWd6QV8xUmtyN0J0R0E5UTQ0MjJlSVBEeGVFRWgxV1pPMjdSVDZaQ05lWXpxN0g4MTM4VDJZN1JGSElPTlpvMzYxcy1kSFhSWFFKcmlqTXlLN21FalBMT2xYNDlCaGRCUDgxQ3FNRVN0QTRQWTVvXzJiWXlWTk5tSC1DUFR4UHRWa3RoYlYzMy1FMXpzWjhWei1KS1MwWnR5eDlFSDJSQTlQN29QSndvQldvNFp4RXd5TXdUVkRKZE1nQzV5NENjYzZFUGhhT25IV19ZdnF4cWZtLVpPV04xa2ZjVi0tbE1vOWhGOEHSAYQCQVVfeXFMTkxIeWd3S3JGVjlueW5HSkcxbTFQd2ZxY2poS1p4Qk5nYkU4cDhCU1M2REVlLWN5ME82bVJDZlBBRG0xT3NxOWc1Vlg2N0NubGpvLUNOS0Y4YXBrX0I1UlpiSlNyelRhU2FDN0tlUnVvdVZfa1otWHBfWmR4YjA1ZEVCQTU1TkVxOE03WGpCVThzSmpxcTByNGVGY0o4eTNXVXpQWEgwVXpkWVBxYVNNT0xiY081MEdxaEhaVTVzbFJROWZYb1draG54VWhYWTBYbnJaTlpjN0VwejJjUEFTaG02QnJfcTFnY29aN1dZSTYycGtfZ1Rsek5iRDZoX3QyQ09kcFc?oc=5",
-   "source": "Univers Freebox",
+   "titre": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance - ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSl8tdThjeERNTl9RYnRhSVZnZ0tTSC12dk11ckg4SjhYVmJFVmRvY2pBWEtNLUx3UHVaT0dfSG4tS25yVHZfbzZWYXlGVnotYU54V1NSOUdoM01vSFRkanVaVnM3U3ZUMUJZVnJZUE5YXy1yTTFZa3hiVDZTSmUyOUtFQWdXQWFGTDI1NzQzTW1TT0hBNTlMRk5jSWlFNWlnZk5nSUFEaWlOcGtLMHMw?oc=5",
+   "source": "ZDNET",
    "type": "presse",
    "produits": [
     "cloud"
@@ -315,18 +340,6 @@
    "auto": true
   },
   {
-   "id": "752f5eafed6f",
-   "d": "2026-12-01",
-   "titre": "UE : 98% de panneaux solaires importés de Chine - Tixup.com",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX0xhLUltRi1XMTNMM2ZwbnZHWHlPRTBDRnhUQl95LXk0SmtYbENjYl8yeVRCeWMtdlV5VkI2d3V0OF8yYkJVdFFUWTIwMnExNUoyWFgzZ2QxOTd2eVhWWkcxaWZxRHhaYm43NDdOajA0Tzl2TUZyZ1ZhX1d3QVo3bDBUcDdvdnljajdrelpYSkc?oc=5",
-   "source": "Tixup.com",
-   "type": "presse",
-   "produits": [
-    "pv"
-   ],
-   "auto": true
-  },
-  {
    "id": "fac283aaad32",
    "d": "2026-11-30",
    "titre": "Tchad : un guichet unique pour centraliser les exportations d'or, d'argent, de diamant et d’antimoine - EcoMatin",
@@ -335,6 +348,18 @@
    "type": "presse",
    "produits": [
     "antimoine"
+   ],
+   "auto": true
+  },
+  {
+   "id": "239c9688749f",
+   "d": "2026-11-30",
+   "titre": "La Chine suspend ses exportations de gallium vers les États-Unis - The Portugal News",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONVFyT2pOY2N1eUJGc3Aya252S1RfNWlPeU5ZQ0lQUnNDLVRrV281dHVsSWozVHlYNEZTaHZlTi00Y01XdHpCQU5MbG1UY2dWTGdHcEZlNGJWQlNyOVFPNF92TGNIb1BlYm8zY1RRSUU4cVFlb240NXpOSFB5dGZOQl9ud3h2cjRtYUY4ZDlXdzM3ancxdWRYR1dRM1g2RmJEWEEzMHk0ZHI0b1d5LVdtUFg3cWZIaWFvVDJ0eXdPUVNteUpCTUY4?oc=5",
+   "source": "The Portugal News",
+   "type": "presse",
+   "produits": [
+    "gallium"
    ],
    "auto": true
   },
@@ -380,30 +405,6 @@
    "titre": "Atos et Scaleway s’allient pour industrialiser le cloud souverain par l’IA - ZDNET",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSGlJdVJ5ZHpGTE40VG1ncDJ6QzQ1MUs0OGNRZHZKMFRDOGpfWEJZSFpJVGRvNnpZendhRkVqRFk1b09keWwwYS04ak1zbFlSZTlaVC1keXZ0VVdhVE1iMW5WRmRwdktrOXc0MTk0OGd4ZW5TUUUxcjVfRGplNnkxVjRaWkhPNW12TUprekJiemNwX2ZFTW5MeV9zWlF5c2pOU3BpSnVqcUM3VWxrZjlSNUp5bG5pQQ?oc=5",
    "source": "ZDNET",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "c89a03d28140",
-   "d": "2026-11-27",
-   "titre": "Sécurité sociale : le Cloud Act, Elon Musk et le FBI au coeur des plaidoiries contre l’attribution du marché de la couverture santé des agents à l’assureur Alan - L'Argus de l'assurance",
-   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQQjNDMlZyU0d5SnpXQ09tTnNudkNIUkJ6dHhYZEJkQTh0VHVLa1dCYmdWRGVtYi1TZkw5WEJpZGdieUtySlNwdk1tUW1MX0NMUkxBeWZMa184U0xNaURZbFhVSGdCYTJYRGJHWU9JYWtyY2VRVXFkRDdReEVhRk9PSEZNSTB3STRkc3JIT3l1UVdjaVE3N2lwUVVlUS1maVE0dnU0NzJJMHBsa3I3WFJWbjFQZWtEWVM1OEpNM1oxRW9oZzJuV2p5WF9wODdlTjNKNFREMHhQbUtUMkl4TVNXbEUyNEZFR1p5QjRSbjBCdmRZSUZUUXdMTHN5MHFMTDk1YndsQklQaS02QXZxZEVkYjdFVGRYSl9GWDdneDI4RGJVTm5ZbFRrQktOaVVJOFBiWlkwMkVCQ2VzVXJwWUN6V1JIWVhMeWQ4T0JmbnNaamM4TkhXYUpWQlRyYnBQelplcFE?oc=5",
-   "source": "L'Argus de l'assurance",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "95b7a98c3736",
-   "d": "2026-11-27",
-   "titre": "Entrepôts de données de santé hospitaliers : la Cour des comptes réclame un cap, et pose la question de SecNumCloud - Solutions-Numeriques",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMHVpdnphc3hxUjMyVFNpWTRWdTkyaUowOERvQWxhTUFTN0c5R2tTelZPNWpZNEx4aHZma1BjaV93eEhVNlNwS21YYlR4UGdnTU9lRXJNNm10YkJ1RGJXalc5N0pzZEhRNlFiNGs5d294OWtuZXdQRHZQU1BiMEh2QXYxSGd2aDVGVlhmVFlrY25Db3J4TFIzODFwdHBheEJyMWpXbmZ0LTlzcGo0ZW5uS0E0d1dQc3FEZEV2NW5LNzM2MTFTbzZvNGxoVFgwQlRoQ19JbGpjZy1ibW9HVVljZzg3cWw?oc=5",
-   "source": "Solutions-Numeriques",
    "type": "presse",
    "produits": [
     "cloud"
@@ -524,43 +525,6 @@
    "titre": "« Nous devons respecter les lois américaines » : Google confie son cloud « souverain » à Thales - 01net.com",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRXdTUmNBaWl3akNmSlVUYVJkNk5wUGlnR1JFdUk2RExFLVlUWVlfdVRudmoweW5aSi1aZF9yLUNWVzgxZkJ2b0VHMDFfRTlKOHdqNUdvM2k2MFExNXNkbHNwVjNsS1ZaMmFtQU1SX3h2YS1BOGF0QUdIbTBBZUo0dFRBdEplMVpRbVRDZUtyRC0zM19wUmRTcy1SdDdweTJSaVdzcGtucGdTT0RMMWk1YWpNdFR0MTJCQi0zcjBZTTE?oc=5",
    "source": "01net.com",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "8696c65d7b86",
-   "d": "2026-11-20",
-   "titre": "Chine : Les exportations d’aimants en terres rares vers les États-Unis et l’UE diminuent en octobre, le Japon fait exception à la règle - Agenzia Nova",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQY1ZHUDNGOFFBUjl2aU1MM3kydVgxcWJhZ1dhN0FXeTdQWHlGOG5Jd05wZ0cwcDNmeUQ3ODVFcXl0aVBGZU5QVW5Ld0g4em1LM0w4eFZVeDZGX3llQ1d0NWFaWmNobXJIQk5iUTRtZXJaNEhubTlURHJpbV9hTzZCOFRrUXJjNnZxUkYxa2w5YXBTeWZnckZRQjdQZGlfc2NxeEEyekJfUk80WVNsTXF1b3pNaS1Vd01pdUlMVUl2RTUtLUE5Y2M2NEtieUxDbUZ1cG5XRWpNQUJRT2xBd1MwVzQ5NWo3R2U5dnVCdjhrUlp4Wmd2UlFNUVkxb0NvTG5qRFIwT1prT1MwakdqVW5KTnZWQURyYUlmTG9HY3l3OTJjQVFGWThWZTlnbFBTd1VXdDFYdjJybEdnUQ?oc=5",
-   "source": "Agenzia Nova",
-   "type": "presse",
-   "produits": [
-    "tr-legeres",
-    "tr-lourdes"
-   ],
-   "auto": true
-  },
-  {
-   "id": "6799132b57b1",
-   "d": "2026-11-20",
-   "titre": "Workday renforce les garanties de son cloud souverain européen - ChannelBiz |",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZEllb3dsN2JsMGtxNVpBUmRfamRvLXNYVFdZRnhKNXBYXzZRaHhWc00xT1AxVGM1bUdnUXRrZUVEWGV3U3JLa1BlZE9MZG0xRzliSzNMRzVCbjAxMUxTN3p3MG0zSTdiM2lCR1F6QVpUNHhhaVIyNk9LWTFLbUZUUThWRFo5dzJxanNtVU13U3FqOEhoMjcxYzdkeEQwTjBQNmfSAacBQVVfeXFMT2liSkRfZjctN0NuQ2pTWmhwUDFyWnpkV2FXVk1zUFNjSGVkbmk4dEEyUElPelZJVmVGdE1uTFI2TGxTOGVPWVRURzVZX3cwaUs4dWZmSDQzSmNhUnJ3dE5NU19BTHU4NENwb3g5M21hRUZIRUMtYUcxd2x4MU9kUGhYa0VtSTlzQm15VlVTYl9kQ0xRTzBJLTlWcFpqOUlIV05nSG45Q28?oc=5",
-   "source": "ChannelBiz |",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "167fe710999c",
-   "d": "2026-11-20",
-   "titre": "LaSuite déploie Fichiers sur le cloud souverain d'OUTSCALE - Presse Agence",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYVN3WXpHdXJrMTZlb3Ntd2trb0FGN3NRWXNwQTBWdFN2OGs3d2FKbFBlTzAzTlpjQTNmLWdINFpEc3h1TFJFRUVHMGJqOWhiM3BwWEVENkdzLVhXdEkzeVdzY0hwVjBoZzNUTnV0SjROTHR2LWZodm9MWnNnNTFlX1V2YlRzaW5WN0lONXVwOG1kaUlvekhka2dvVGxWNk1LbXE0bnlOLTBLaWhPbGRvaEdFczRrSFg2ekZNOUFvYVN6dFJCNkpQTTRFV2g?oc=5",
-   "source": "Presse Agence",
    "type": "presse",
    "produits": [
     "cloud"
