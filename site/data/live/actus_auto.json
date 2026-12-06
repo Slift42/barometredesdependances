@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T16:23+00:00",
+ "maj": "2026-12-06T16:24+00:00",
  "items": [
   {
    "id": "ef0a51ddb03d",
@@ -14,11 +14,11 @@
    "auto": true
   },
   {
-   "id": "359e2bccdb98",
+   "id": "567749961385",
    "d": "2026-12-04",
-   "titre": "Cloud souverain AWS en Europe : des local zones prévues en Belgique, aux Pays-Bas et au Portugal - Blog E-Works",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZkFRcUFfSDJRNWxacVE5NGFiUUIzcmFfa0hlcHUwT0dIUmQ3R09UNUcxbV84UDBMMXhBOXNKaWtUM3hoaS1YUEFlVkVsM1haNm5FbWVRNUpNaVJZaEVoalhNcHlfVFhLU0VkTUpyUkxpaTgyallYRVF1X2ZCX3FZdkp0VEJiTFFXaWJGTVA2Uzl4SERmWTVhbmpadjdMT21FQkhYcWZBaEVZVjFzZklSRi12dW9BV1BIc21icDFhMA?oc=5",
-   "source": "Blog E-Works",
+   "titre": "Avec SecNumCloud 3.2, Free Pro se positionne sur les données les plus sensibles des entreprises - Capmad",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSE4wa3ZEcHN3SXhLeGRTa2hqVnZpdkJId3JmYWNfd3hTVXl4dDNaTnV2Y0hmVDlwVVd1Nm00clJpWUV1TU5mT2JYbU9iWVhrVVBLY29WUzdmcUxDaDJfV1E1WVpkVnMzMWN0YXVsVldFRFM1ZTJuTGtMck9xQjhZZFoxczBjVjlQVDZSNlJEVGl2OVAxSHNOLW1QalR4RzBBNmZxLXd1S2NOUi1FeDdaandfM19wN09QZGh5N0RYT0djZw?oc=5",
+   "source": "Capmad",
    "type": "presse",
    "produits": [
     "cloud"
@@ -50,11 +50,11 @@
    "auto": true
   },
   {
-   "id": "fd581cfd2356",
+   "id": "bebff2afbdfb",
    "d": "2026-12-02",
-   "titre": "Free Pro décroche la certification SecNumCloud 3.2 - incyber news",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMks4cGpxcmV4RnRRVVZzQlFwV3kzSDJBR1FDdFFHNnB3NEFIdDNPQ2Y4dkNkOEs1Unp4MjFvUEpqaFhTcUFoUS1GRHhCaFU5MEpQb05MeTZzeHM1WEFHeVBmdFlFbHpneGZybENWU01kemdBQVlvUXFGckk2UW5jVHJ3?oc=5",
-   "source": "incyber news",
+   "titre": "Free Pro obtient la qualification SecNumCloud 3.2 de l’ANSSI pour son offre de cloud privé - DCmag",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR09ZUXJtOHJIUWI2WTdreXRyQ0d5VjN3TzN0WnYwNTIyS3RpcDUtNTkyRnhRRG02TFRNSnNHOXZ5Q3NYMm90SWdmaHVGa3phT2tEN3EtU3NiNHo0amlEU2hRSDNHeXRTZzhnanZuMUV5bE9HX2JxMTkzazhQZ3Mtc0o1VFlYRWk2NU9sMmpKSXAxUUVUN01YRjlLZnZOQ3VnUTRTekg3MG5yckE?oc=5",
+   "source": "DCmag",
    "type": "presse",
    "produits": [
     "cloud"
@@ -62,11 +62,11 @@
    "auto": true
   },
   {
-   "id": "bebff2afbdfb",
+   "id": "fd581cfd2356",
    "d": "2026-12-02",
-   "titre": "Free Pro obtient la qualification SecNumCloud 3.2 de l’ANSSI pour son offre de cloud privé - DCmag",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR09ZUXJtOHJIUWI2WTdreXRyQ0d5VjN3TzN0WnYwNTIyS3RpcDUtNTkyRnhRRG02TFRNSnNHOXZ5Q3NYMm90SWdmaHVGa3phT2tEN3EtU3NiNHo0amlEU2hRSDNHeXRTZzhnanZuMUV5bE9HX2JxMTkzazhQZ3Mtc0o1VFlYRWk2NU9sMmpKSXAxUUVUN01YRjlLZnZOQ3VnUTRTekg3MG5yckE?oc=5",
-   "source": "DCmag",
+   "titre": "Free Pro décroche la certification SecNumCloud 3.2 - incyber news",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMks4cGpxcmV4RnRRVVZzQlFwV3kzSDJBR1FDdFFHNnB3NEFIdDNPQ2Y4dkNkOEs1Unp4MjFvUEpqaFhTcUFoUS1GRHhCaFU5MEpQb05MeTZzeHM1WEFHeVBmdFlFbHpneGZybENWU01kemdBQVlvUXFGckk2UW5jVHJ3?oc=5",
+   "source": "incyber news",
    "type": "presse",
    "produits": [
     "cloud"
@@ -112,9 +112,9 @@
   {
    "id": "a6506c19cc0d",
    "d": "2026-12-02",
-   "titre": "Hewlett Packard Enterprise annonce de nouvelles capacités de cloud souverain et élargit ses offres de résilience cloud et cyber - Zonebourse Suisse",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQejNMbUFvY2dya2JCbTZsdGdtV1VmNGlyeUJqZ1FjOU1wTVczY0ZZRFpKVU4zZl9nREtzZkZEQ1g1SVQ1WEJ3blpacEFJZ3RZNm52WGNrRm1sb0tsLUVvWElSbF9OZ2tvOWl2al9ZMzVaU3NLX1I1OGRESS15TWlHelFEMDVTRUxxOUhnSUw0UzJGMWVkdkE3cFBPTVYzbzVKYzZPOWtrNUJEMjhRa2lVRG5qc3lzc1Y3a3doSmh4YzM2UEdlblozZ2dUcDdiNGQwa2pzWHVMUC1kbHdTY3QzamozX1IxRTN1V2RNRmNDV3R0UQ?oc=5",
-   "source": "Zonebourse Suisse",
+   "titre": "Hewlett Packard Enterprise annonce de nouvelles capacités de cloud souverain et élargit ses offres de résilience cloud et cyber - Zonebourse",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU25PRUpqeGpzbDh5OFhrZGM3ejVYTjFiWjNjMzJ4Um1ZUU9faEx0WnVGVk1udUEzLUE2N1NZTU02bDJHc0tJTTNMZzZYc2hhVTJiQkpkZ0Z4enhlS1NKRjZGTjk2b1RJc0FXb2pLdk00UGdtTWlvcFNJSzBoQ1FSbDBDTVlRQzNBQVg4M25Ka2RYNkpmQmo1SEFRV0hwX3Yzc093eHF6Q25JRElrRmZuVWUyUXZ1MW5mdHZwOVhUR2VRcE5KSWJaUV8waS1SbWVzamhrQzF2M19XNUF1S29SRHMzRHFEenhsWGViMjlFMWwxVHM?oc=5",
+   "source": "Zonebourse",
    "type": "presse",
    "produits": [
     "cloud"
@@ -231,18 +231,6 @@
    "auto": true
   },
   {
-   "id": "1efe858959b2",
-   "d": "2026-12-01",
-   "titre": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance - ZDNET",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSl8tdThjeERNTl9RYnRhSVZnZ0tTSC12dk11ckg4SjhYVmJFVmRvY2pBWEtNLUx3UHVaT0dfSG4tS25yVHZfbzZWYXlGVnotYU54V1NSOUdoM01vSFRkanVaVnM3U3ZUMUJZVnJZUE5YXy1yTTFZa3hiVDZTSmUyOUtFQWdXQWFGTDI1NzQzTW1TT0hBNTlMRk5jSWlFNWlnZk5nSUFEaWlOcGtLMHMw?oc=5",
-   "source": "ZDNET",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "2f98fb2cb8e8",
    "d": "2026-12-01",
    "titre": "Il veut héberger les données les plus sensibles : Free Pro décroche la qualification SecNumCloud pour son cloud privé - L'Usine Digitale",
@@ -255,11 +243,11 @@
    "auto": true
   },
   {
-   "id": "48f414c6eec1",
+   "id": "1efe858959b2",
    "d": "2026-12-01",
-   "titre": "Free Pro décroche la qualification SecNumCloud 3.2 - KarloBag.eu",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVDNCaGNQbnd1SFUzMURBSk4tbzE3ZzR5ai1GVS0tam1ib2EzY1YtZmFBdjBaV2htbHRZeFRfaHUxUFAwY290SlRQaThuTjVFOWZQbkd6US1IT1hhWHBsNU1NcWFvSUI4ZkVMeFBURDRQbWdDZG1EbUZjWUx4Tm84QlJnTWFFU2xCUVpkNnZXbXBDUWpPX1ZrUThhMUZMa19faHFQX2xDdjR2VXMxb1ZkLTcwMFlnVnl4VjFWNmJPZw?oc=5",
-   "source": "KarloBag.eu",
+   "titre": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance - ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSl8tdThjeERNTl9RYnRhSVZnZ0tTSC12dk11ckg4SjhYVmJFVmRvY2pBWEtNLUx3UHVaT0dfSG4tS25yVHZfbzZWYXlGVnotYU54V1NSOUdoM01vSFRkanVaVnM3U3ZUMUJZVnJZUE5YXy1yTTFZa3hiVDZTSmUyOUtFQWdXQWFGTDI1NzQzTW1TT0hBNTlMRk5jSWlFNWlnZk5nSUFEaWlOcGtLMHMw?oc=5",
+   "source": "ZDNET",
    "type": "presse",
    "produits": [
     "cloud"
@@ -267,11 +255,11 @@
    "auto": true
   },
   {
-   "id": "d210ab998a92",
+   "id": "48f414c6eec1",
    "d": "2026-12-01",
-   "titre": "Paris : Free Pro décroche la qualification SecNumCloud de l’ANSSI - Presse Agence",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZzg2bG9JbDNYVmVXYjd3R3R5cjRBdDhrZS10RmJCd1pwbnRseHE2ZGVzRndEWW8yaXd1dE83SUlLN3JNMUthM2VoZ2RtbFVISjlvV1NGNHBhal9UODVMM1piUUxVZmZKQ0g3amprTDJTZmRGNFlLMGFweEhlcWtWSmQ4M20yTVUwNVFpNzU4MFVCM1JubnBKd05pOWZnTW5ycG5vMzJoczRNcE5UWkwtVVFJUVFXMkZBOXVOMTZR?oc=5",
-   "source": "Presse Agence",
+   "titre": "Free Pro décroche la qualification SecNumCloud 3.2 - KarloBag.eu",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVDNCaGNQbnd1SFUzMURBSk4tbzE3ZzR5ai1GVS0tam1ib2EzY1YtZmFBdjBaV2htbHRZeFRfaHUxUFAwY290SlRQaThuTjVFOWZQbkd6US1IT1hhWHBsNU1NcWFvSUI4ZkVMeFBURDRQbWdDZG1EbUZjWUx4Tm84QlJnTWFFU2xCUVpkNnZXbXBDUWpPX1ZrUThhMUZMa19faHFQX2xDdjR2VXMxb1ZkLTcwMFlnVnl4VjFWNmJPZw?oc=5",
+   "source": "KarloBag.eu",
    "type": "presse",
    "produits": [
     "cloud"
@@ -496,11 +484,11 @@
    "auto": true
   },
   {
-   "id": "ea355fc020a9",
-   "d": "2026-11-23",
-   "titre": "CityCloud : un cloud souverain pour protéger les collectivités - Presse Agence",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWRFUmd6ZlNDaFJWdmhSZHdsVExOaTkyUnFVLVh2SGo1S3QwaFBhWVA5d2hMSzhvMjJFZG1vekZmU0owUVlUS1c5aFFadHhpcHU3UWRjNDNGNmJBUUVsS2RNRjZ1SjN6eEc0bWxNYk5adlZkWEsyMWtBMVpDRlY1ZkhneDlXQldmVkVSV21DUDZpTUFyb0RabW5oTzZKRk9tYjNMdWFwVzMzdUw5cmE4alp5ZV9Rdld6RzBra3FZYw?oc=5",
-   "source": "Presse Agence",
+   "id": "3a7a15e32e04",
+   "d": "2026-11-22",
+   "titre": "Cloud souverain : Sopra Steria s’allie à Scaleway pour migrer les applications critiques - Revue économique de France",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT2wyR1pjVG9VSmJMZG5LZkJId3FGWWgxQkgyLWtaSWZkXzlIMFA3MEZ6eE9hbkhXdjBnUk1tSHYtelNQQml3c3lzVVg0RV82cFl4TmFBZWJoMVlWM1pIWjltQm5OY211TFdUWExVLWZsdTFNN0xRcjMzdHRmRXFaWXNDRW56aVg2RGFuelV3NDNvOER4ZWE0RHIxQ3J3aFY2N285QXI0MXVYUQ?oc=5",
+   "source": "Revue économique de France",
    "type": "presse",
    "produits": [
     "cloud"
@@ -513,18 +501,6 @@
    "titre": "Cloud souverain : DEEP et OVHcloud renforcent leur partenariat - Presse Agence",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOEw0MHk2T3VSdmVJV2dvOVJrdkJvTFdaWUlTa3Vkdnl2SDZ6X29Za0ZMbDRoZGxDWjk4WjktemNlXzJ2Sk5HZWg0OEV5TzZYeUJwNHNrbHRBOWZIWVRFZlNCejdrbXMzWHdUbEdER1lZNFVjekdmbVV0V2pJXzY1VjdiSGVpLW1hb1pTdkRhLUZhcEdCRVVYVDRiZjkzVmJDeTdxaDFR?oc=5",
    "source": "Presse Agence",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "c8262203edfa",
-   "d": "2026-11-22",
-   "titre": "« Nous devons respecter les lois américaines » : Google confie son cloud « souverain » à Thales - 01net.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRXdTUmNBaWl3akNmSlVUYVJkNk5wUGlnR1JFdUk2RExFLVlUWVlfdVRudmoweW5aSi1aZF9yLUNWVzgxZkJ2b0VHMDFfRTlKOHdqNUdvM2k2MFExNXNkbHNwVjNsS1ZaMmFtQU1SX3h2YS1BOGF0QUdIbTBBZUo0dFRBdEplMVpRbVRDZUtyRC0zM19wUmRTcy1SdDdweTJSaVdzcGtucGdTT0RMMWk1YWpNdFR0MTJCQi0zcjBZTTE?oc=5",
-   "source": "01net.com",
    "type": "presse",
    "produits": [
     "cloud"
