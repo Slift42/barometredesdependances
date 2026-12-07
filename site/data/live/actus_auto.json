@@ -1,6 +1,30 @@
 {
- "maj": "2026-12-07T17:29+00:00",
+ "maj": "2026-12-07T20:47+00:00",
  "items": [
+  {
+   "id": "2bc6ce52ffc4",
+   "d": "2026-12-07",
+   "titre": "Cloud souverain : l’État alloue 75 millions d’euros à OVHcloud, Scaleway et Cloud Temple - ChannelNews",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJrY1dlRWJNRVEyNmFPMVRFaDBIa3g4TTB1UjBnN0pZRWlQaUxDTURlYlMydEctdWNVaGMxSDE1N3V5VVBsM29ZaTZZdUVocFRGekFUbHRhT19vSkJoS2N3T1FFdXB4S0dJWmQ2aTF1Vm9reVlnNGFaaG8wVUFHY2VzQjJmbDlQTHhWaXRGb3BxNlhUeGh6NnZNTGNGSFNoX1BzN3FqY3psZHlHVFlYM29HTWNmRXBf?oc=5",
+   "source": "ChannelNews",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "96ddf14c3d26",
+   "d": "2026-12-07",
+   "titre": "IBM déploie Maximo sur le cloud SecNumCloud de S3NS - ChannelBiz |",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTWRUdXFpTjNDVkFLR3Q1Z0FTajB1S3kwQmFqNWFtdGhUbGR0ell4bXhfV2t2aHVnbGcteDA5U3dNeVFpaUpOVURNdTZlME1XVGZTcm1zVURKR0ZiMW5PVUJPUnYxVmdwNXlzUVpfU0xtS2RnNE1mdFowUWh0ejQyZTNocFBPdnZWVU10bnRUejZKOG_SAZgBQVVfeXFMTkFQcW5SVGttQVJuOS1SMFMwQkdPbUVpNFEwRzN0ME9HQWRzcXRGc29jMjQtVHVjckR6VmhsNTZuX1kwcnpkMjlhMzB3bkJhTWJ1amZjSmU1eTdTRHNXNm9yeDFCY1BhNzNlWkhpbFBHZTNDZUJ6cjg2eXVhdG8wbHFmci01dEhHbFdqWm9TN0cxeEt1czJreGU?oc=5",
+   "source": "ChannelBiz |",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
   {
    "id": "a2c4dc224577",
    "d": "2026-12-07",
@@ -19,18 +43,6 @@
    "titre": "CHEOPS TECHNOLOGY mise sur HPE pour un cloud souverain multiplateforme - Yahoo Finance France",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb1IxYUFHaXNvZ3lJaEY0ZWV0a1Vua0thalVmanBySmc1V2FnaWZoT1doUlJOa2h3ZXRwUDZfbnhkcDdQWVp2ZUlrMVgxYzdIXzQzcE51RjVmVDdJSVl5dmpVLXNYR0pmY00yZ21KMEw0bkkweUZjUjQ5cW1Dck1Zd2swRW9OQ3ZNOXhGaXVaV0w?oc=5",
    "source": "Yahoo Finance France",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "96ddf14c3d26",
-   "d": "2026-12-07",
-   "titre": "IBM déploie Maximo sur le cloud SecNumCloud de S3NS - ChannelBiz |",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQVBxblJUa21BUm45LVIwUzBCR09tRWk0UTBHM3QwT0dBZHNxdEZzb2MyNC1UdWNyRHpWaGw1Nm5fWTByemQyOWEzMHduQmFNYnVqZmNKZTV5N1NEc1c2b3J4MUJjUGE3M2VaSGlsUEdlM0NlQnpyODZ5dWF0bzBscWZyLTV0SEdsV2pab1M3RzF4S3VzMmt4ZdIBmAFBVV95cUxOQVBxblJUa21BUm45LVIwUzBCR09tRWk0UTBHM3QwT0dBZHNxdEZzb2MyNC1UdWNyRHpWaGw1Nm5fWTByemQyOWEzMHduQmFNYnVqZmNKZTV5N1NEc1c2b3J4MUJjUGE3M2VaSGlsUEdlM0NlQnpyODZ5dWF0bzBscWZyLTV0SEdsV2pab1M3RzF4S3VzMmt4ZQ?oc=5",
-   "source": "ChannelBiz |",
    "type": "presse",
    "produits": [
     "cloud"
@@ -67,18 +79,6 @@
    "titre": "Analyser les données de capteurs industriels dans un cloud souverain : IBM rend Maximo, sa suite de maintenance prédictive, disponible sur le cloud SecNumCloud de S3NS - L'Usine Digitale",
    "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQb1ZsVXZlS1BCTFAxb0o4VnIzbS1KaWtQelVCUDVjUXhHSDFIYjlRNVlyelVmLXFzbUY4ZU11MV9Ja1pUMVJTTTF6WWlId0hFejdpSFlnWlBhZGlTLXZnQkFzQjhzNDM0MWN6aGVWNWlmU3lfMnZjekpmR1lnN1ZsREUtZEJTRXU0MnBGV1lVc25TR3ZwTFIxcS1vc2V5bjI2MUswM1BTUVhDaGtlN1JJTjlVTkFfMEI1cHRpT0F1NVd4R1BwYXQ3bDh2NlVSR3RVbVJCOXM1UWc0RXpNaFZhMWVFSWI3aklkTjdYTHd0UThxbUtwYnNZbUltNUlWdVpFT3F1QnkyamJGWHRVTlpreXhOVVNTMkwyclNPUmlqMlpTV2NmX2tMUkJhR3RoTVFpc1dUOGRXb1pMeXhSQTBTRFNHNmxMQmhHQVBMVnU3MV9xdTZ2VHhYX0hrT1dxQXlFYUE?oc=5",
    "source": "L'Usine Digitale",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "359e2bccdb98",
-   "d": "2026-12-04",
-   "titre": "Cloud souverain AWS en Europe : des local zones prévues en Belgique, aux Pays-Bas et au Portugal - Blog E-Works",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZkFRcUFfSDJRNWxacVE5NGFiUUIzcmFfa0hlcHUwT0dIUmQ3R09UNUcxbV84UDBMMXhBOXNKaWtUM3hoaS1YUEFlVkVsM1haNm5FbWVRNUpNaVJZaEVoalhNcHlfVFhLU0VkTUpyUkxpaTgyallYRVF1X2ZCX3FZdkp0VEJiTFFXaWJGTVA2Uzl4SERmWTVhbmpadjdMT21FQkhYcWZBaEVZVjFzZklSRi12dW9BV1BIc21icDFhMA?oc=5",
-   "source": "Blog E-Works",
    "type": "presse",
    "produits": [
     "cloud"
@@ -267,11 +267,11 @@
    "auto": true
   },
   {
-   "id": "364633edf168",
+   "id": "2f98fb2cb8e8",
    "d": "2026-12-01",
-   "titre": "Après quatre ans, Free Pro obtient sa qualification SecNumCloud 3.2 de l’ANSSI - next.ink",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcVpvT2N3X3pQTTVWYVMxY3ZRTmxPTDYyZjN1dUZXSVNNSzdlRHVDM25YWGo2NnJ4VlB3U05memRqUDdhU3ZocXhrMy1QODE5aXF4ZS1uT0gtWExsSktka1VXR09QOENka1hYTHdMcXkweThrUWU2eEtMYTI2RzNMVjZPTnhtbHNsRjhEZUJqWGFNWFZEcV9QcXFTaFBOa0JYeG1EVnI5M2lIVDNu?oc=5",
-   "source": "next.ink",
+   "titre": "Il veut héberger les données les plus sensibles : Free Pro décroche la qualification SecNumCloud pour son cloud privé - L'Usine Digitale",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOcTQzcDRhNEw5am9tT3c3NDhydEtpenU2ZkYzYWVNSXFLLTlNZHdpM2ctemhudXNZNGtQMXZQSXNfZE9iS2pwMmc0Tjh0YWEyMXA0cF9hVnBoWlVNZXkyaHpyX09Yb3dMeGFuYWhLN29yaWFadXRRd3RIR2dQeE9QWGgwMjN6dHk2Rkpmc2tPelVJMVJvMlBqZlFGZ0JQZ3U5MDdGMU03VHpJaWhlS3o2MVVLcExBaldxZnp3ZFlLYmltb1lxQU5ISlBVT0tnVEhHLUpkT3lyMFR0SUc2MFd3ampBLWtITzBXdVpmeVFXdEtlWGJ1Rm5NWm9kVmZFOFZQR3pzRTVnQktUUmYyendxZUhpNTZfc0VHM2o0UHJTeU81UQ?oc=5",
+   "source": "L'Usine Digitale",
    "type": "presse",
    "produits": [
     "cloud"
@@ -279,11 +279,11 @@
    "auto": true
   },
   {
-   "id": "2f98fb2cb8e8",
+   "id": "364633edf168",
    "d": "2026-12-01",
-   "titre": "Il veut héberger les données les plus sensibles : Free Pro décroche la qualification SecNumCloud pour son cloud privé - L'Usine Digitale",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOcTQzcDRhNEw5am9tT3c3NDhydEtpenU2ZkYzYWVNSXFLLTlNZHdpM2ctemhudXNZNGtQMXZQSXNfZE9iS2pwMmc0Tjh0YWEyMXA0cF9hVnBoWlVNZXkyaHpyX09Yb3dMeGFuYWhLN29yaWFadXRRd3RIR2dQeE9QWGgwMjN6dHk2Rkpmc2tPelVJMVJvMlBqZlFGZ0JQZ3U5MDdGMU03VHpJaWhlS3o2MVVLcExBaldxZnp3ZFlLYmltb1lxQU5ISlBVT0tnVEhHLUpkT3lyMFR0SUc2MFd3ampBLWtITzBXdVpmeVFXdEtlWGJ1Rm5NWm9kVmZFOFZQR3pzRTVnQktUUmYyendxZUhpNTZfc0VHM2o0UHJTeU81UQ?oc=5",
-   "source": "L'Usine Digitale",
+   "titre": "Après quatre ans, Free Pro obtient sa qualification SecNumCloud 3.2 de l’ANSSI - next.ink",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcVpvT2N3X3pQTTVWYVMxY3ZRTmxPTDYyZjN1dUZXSVNNSzdlRHVDM25YWGo2NnJ4VlB3U05memRqUDdhU3ZocXhrMy1QODE5aXF4ZS1uT0gtWExsSktka1VXR09QOENka1hYTHdMcXkweThrUWU2eEtMYTI2RzNMVjZPTnhtbHNsRjhEZUJqWGFNWFZEcV9QcXFTaFBOa0JYeG1EVnI5M2lIVDNu?oc=5",
+   "source": "next.ink",
    "type": "presse",
    "produits": [
     "cloud"
@@ -484,18 +484,6 @@
    "auto": true
   },
   {
-   "id": "133413d109e4",
-   "d": "2026-11-24",
-   "titre": "Atos s'appuie sur Microsoft pour une offre de cloud souverain destinée au secteur public - Idéal Investisseur",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSFRkaEM2Um9qNU43cEwydGNHUUNMcUFEdUVYNVNwblhDWVRPbTZWaDZRNThYM2tmeXA4MDVha0pZMGRWVFRSbC1CME1YV0VhVlR6clJDaDJtd0R6djl3LXF0YWhfZmdid1M3WDhlay1FZUxkWU80YzFPYTN1SWNJUEhHbktxZXphdTRWQks3REFjeUpkNDBKNV9tS2xfbzl5SHFuOVNQWFFoeWNkMnQwUzh2STY4VDk1X2tfMXRfVmZYT2NtVHpBWmRfN255RVVrQ1lsQXpxSm5zUQ?oc=5",
-   "source": "Idéal Investisseur",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "0c40517ef294",
    "d": "2026-11-24",
    "titre": "S3NS ajoute trois outils de Red Hat à son cloud qualifié SecNumCloud pour déployer des applications et automatiser la configuration des serveurs - L'Usine Digitale",
@@ -537,30 +525,6 @@
    "titre": "Cloud souverain UE : 180 M€ contre 82 % de parts US - shattered.io",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVJQUF94Z2N3YkNyM3FXYkFXZFJDNnFmazdaUE5POW15a0hOQzBIRFVnM2czOE10b293UElIVDlzWVdST0Q3ZVF2TmNLS3htc3hIdnFFVC10V1k5U0tWVGFXeEkwZEdzT3VZaTZZVV9xT2RSZjQ2SmhTTjZfMXpYSkRsY3kzQlowNXdtRWJzcGFBRlBOaGNFQw?oc=5",
    "source": "shattered.io",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "9fab18191d79",
-   "d": "2026-11-23",
-   "titre": "Cloud souverain : Bruxelles commence à choisir ses fournisseurs autrement - Politique Matin",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUHpFRHEwUHFrNUVBX3FFdDB1bkNEWDJkRG9KRjBTTGRMdy1MTzNIY0toMG1yMnRRbVgwWDFuVnBIX2h6dHYyMDduM08wc2phd29pbXRZVUNGclJUOFFPSktNbFFUODJUaGxfSlJXLW4wSThJOHhFZGNzVXBtUzZKbnFEV2VaQVJjU3c?oc=5",
-   "source": "Politique Matin",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "ea355fc020a9",
-   "d": "2026-11-23",
-   "titre": "CityCloud : un cloud souverain pour protéger les collectivités - Presse Agence",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWRFUmd6ZlNDaFJWdmhSZHdsVExOaTkyUnFVLVh2SGo1S3QwaFBhWVA5d2hMSzhvMjJFZG1vekZmU0owUVlUS1c5aFFadHhpcHU3UWRjNDNGNmJBUUVsS2RNRjZ1SjN6eEc0bWxNYk5adlZkWEsyMWtBMVpDRlY1ZkhneDlXQldmVkVSV21DUDZpTUFyb0RabW5oTzZKRk9tYjNMdWFwVzMzdUw5cmE4alp5ZV9Rdld6RzBra3FZYw?oc=5",
-   "source": "Presse Agence",
    "type": "presse",
    "produits": [
     "cloud"
