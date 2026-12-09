@@ -1,6 +1,42 @@
 {
- "maj": "2026-12-08T19:32+00:00",
+ "maj": "2026-12-09T22:28+00:00",
  "items": [
+  {
+   "id": "e3a7f37e4e4c",
+   "d": "2026-12-09",
+   "titre": "Free Pro s’invite sur la scène du cloud souverain - ITforBusiness.fr",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYVpQQmVNc3l6VjZ5M1R0OEFQS1Ftc09NejUxUS1CZ2NXaWxDb001VE45V2RaQklZTWhrTVpFT051eXpfODlBa29hSlhlSnpkNkUxRHNaVUF5TkVWQi1BTHV0em42MTRYcld1NW4xMGpZTzIta2dYYUxZQUhJczBKWmViSFJFOHhkUzRCSQ?oc=5",
+   "source": "ITforBusiness.fr",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "1efe858959b2",
+   "d": "2026-12-09",
+   "titre": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance - ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSl8tdThjeERNTl9RYnRhSVZnZ0tTSC12dk11ckg4SjhYVmJFVmRvY2pBWEtNLUx3UHVaT0dfSG4tS25yVHZfbzZWYXlGVnotYU54V1NSOUdoM01vSFRkanVaVnM3U3ZUMUJZVnJZUE5YXy1yTTFZa3hiVDZTSmUyOUtFQWdXQWFGTDI1NzQzTW1TT0hBNTlMRk5jSWlFNWlnZk5nSUFEaWlOcGtLMHMw?oc=5",
+   "source": "ZDNET",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "b02805b21c70",
+   "d": "2026-12-09",
+   "titre": "Cloud souverain, greffons 3D... Quelles sont les six start-up couronnées par Occitanie Angels ? - La Gazette du Midi",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNW5FaFFES1gxcUdyeTJKLW45cDgya2NFT3RUSzhoZ3BDbFZnNHBjNFZocUdUdDc4SXJQTDA5WkNXWWZPNzRjQVpwekhFS2EzZlRjdEkyaEdmeXFRVF9mSGF3Z0FGSVd2aUFpM0MtX3JWNWJtWUtiUEpQN3NUMGlLM3B6aEJhQ2lxbDhENjF2UWhvdEMwNVJFUnVYdzFqLUV5cGVGcGpnWllxcXhheElMZW0xTG5sWGtZRFB3aHByVEc?oc=5",
+   "source": "La Gazette du Midi",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
   {
    "id": "05a424a0d100",
    "d": "2026-12-08",
@@ -38,23 +74,11 @@
    "auto": true
   },
   {
-   "id": "a70df66ea177",
+   "id": "0a6c32579c3f",
    "d": "2026-12-07",
-   "titre": "OVHcloud, Scaleway et Cloud Temple décrochent 75 millions d'euros pour bâtir le cloud souverain français - Clubic.com",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLUpYaENmc3ZmMUFLRFBNQkdCZTNDUHdibl9RX0tNMlplQUNSWVFiLTRZRHYwM2tTcWhUQ3ZKYTNpelNIWkZTWDF0V1ZNd0pqU1ZYN3pwZ2JkdFdjT2NRaS02a2lhYkJVdFcwbzZUY1BXM3NieHpqdkFJbXJwdWRKb0JLNkVLWTVJR0llMmw4WUo0WGJJSVNVX3RzTjU3Y3ZqVkJjNEN4ZVNCYmc1WVUyczRHZkJpRnQ4bnJfRFQ5eUk3dXFNSUM5R2t4VXVGWGkwbGVJYWdKUjVsS2FPLW0zcW93?oc=5",
-   "source": "Clubic.com",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "a7f523954ceb",
-   "d": "2026-12-07",
-   "titre": "CHEOPS TECHNOLOGY mise sur HPE pour un cloud souverain multiplateforme - Zonebourse Suisse",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdGVEcFQxZDNjTDRmb3NrRzE1X1pwV2lvdjdfNDlnNFVMMk50S3Q1TVhfeW5CRkJCU1pCRnNjTE5oN3A5cm5pZmMyd05CWGpwWTlWbFlhTzN5dFVjNlVueGF0LXkyTXZrU0lNWGkxRFRQNG1EaW1vMXRPWDVhQkx0RXNfT18zOGlPSkVUV0ExOWVWUGFVa3NPQld2RFAzbXpPUkZCalF4UWxHMUtRamRFRkJfM3JRa3ZUT0d6NTFmTmhNUjFnVGx3LTlB?oc=5",
-   "source": "Zonebourse Suisse",
+   "titre": "CHEOPS TECHNOLOGY mise sur HPE pour un cloud souverain multiplateforme - Yahoo Finance France",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb1IxYUFHaXNvZ3lJaEY0ZWV0a1Vua0thalVmanBySmc1V2FnaWZoT1doUlJOa2h3ZXRwUDZfbnhkcDdQWVp2ZUlrMVgxYzdIXzQzcE51RjVmVDdJSVl5dmpVLXNYR0pmY00yZ21KMEw0bkkweUZjUjQ5cW1Dck1Zd2swRW9OQ3ZNOXhGaXVaV0w?oc=5",
+   "source": "Yahoo Finance France",
    "type": "presse",
    "produits": [
     "cloud"
@@ -74,6 +98,18 @@
    "auto": true
   },
   {
+   "id": "a70df66ea177",
+   "d": "2026-12-07",
+   "titre": "OVHcloud, Scaleway et Cloud Temple décrochent 75 millions d'euros pour bâtir le cloud souverain français - Clubic.com",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLUpYaENmc3ZmMUFLRFBNQkdCZTNDUHdibl9RX0tNMlplQUNSWVFiLTRZRHYwM2tTcWhUQ3ZKYTNpelNIWkZTWDF0V1ZNd0pqU1ZYN3pwZ2JkdFdjT2NRaS02a2lhYkJVdFcwbzZUY1BXM3NieHpqdkFJbXJwdWRKb0JLNkVLWTVJR0llMmw4WUo0WGJJSVNVX3RzTjU3Y3ZqVkJjNEN4ZVNCYmc1WVUyczRHZkJpRnQ4bnJfRFQ5eUk3dXFNSUM5R2t4VXVGWGkwbGVJYWdKUjVsS2FPLW0zcW93?oc=5",
+   "source": "Clubic.com",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "ef0a51ddb03d",
    "d": "2026-12-04",
    "titre": "Analyser les données de capteurs industriels dans un cloud souverain : IBM rend Maximo, sa suite de maintenance prédictive, disponible sur le cloud SecNumCloud de S3NS - L'Usine Digitale",
@@ -86,11 +122,11 @@
    "auto": true
   },
   {
-   "id": "2d6c87f0fbc3",
+   "id": "567749961385",
    "d": "2026-12-03",
-   "titre": "Gautier Cloix (H Company) : H Company mise sur le cloud souverain d'AWS - 03/12 - BFM",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQVZxblNzanFibFNEbVNleUpuNHZwODVrWEx3bzhxWmZXdnpYVE16a2FYTWJhWUhBUXM2c1ZPVS1tQXpnQkc5c1JhaHRLOHZLQTRFNEczbnd5Qkk5Vk9qcUJhYWhvRUcwd0VyU1hpeGF3QklqaWc1N29mZFNVcnN5ZldJOE1SSm1WOU9QQi0xdm5QR2E3eTlxaVZZb2t3ckZIVno0ZUtkOHRQV015S0FZcnNrbERWYXZEeVpVNXMyZHgwdHEweUc3QkJ1aEZKaVJiTHZGbEFpMzZkREdTWTR1c0lIVW9hTWVNSUlGRnBVUGJRZw?oc=5",
-   "source": "BFM",
+   "titre": "Avec SecNumCloud 3.2, Free Pro se positionne sur les données les plus sensibles des entreprises - Capmad",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSE4wa3ZEcHN3SXhLeGRTa2hqVnZpdkJId3JmYWNfd3hTVXl4dDNaTnV2Y0hmVDlwVVd1Nm00clJpWUV1TU5mT2JYbU9iWVhrVVBLY29WUzdmcUxDaDJfV1E1WVpkVnMzMWN0YXVsVldFRFM1ZTJuTGtMck9xQjhZZFoxczBjVjlQVDZSNlJEVGl2OVAxSHNOLW1QalR4RzBBNmZxLXd1S2NOUi1FeDdaandfM19wN09QZGh5N0RYT0djZw?oc=5",
+   "source": "Capmad",
    "type": "presse",
    "produits": [
     "cloud"
@@ -98,11 +134,11 @@
    "auto": true
   },
   {
-   "id": "fd581cfd2356",
-   "d": "2026-12-02",
-   "titre": "Free Pro décroche la certification SecNumCloud 3.2 - incyber news",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMks4cGpxcmV4RnRRVVZzQlFwV3kzSDJBR1FDdFFHNnB3NEFIdDNPQ2Y4dkNkOEs1Unp4MjFvUEpqaFhTcUFoUS1GRHhCaFU5MEpQb05MeTZzeHM1WEFHeVBmdFlFbHpneGZybENWU01kemdBQVlvUXFGckk2UW5jVHJ3?oc=5",
-   "source": "incyber news",
+   "id": "2d6c87f0fbc3",
+   "d": "2026-12-03",
+   "titre": "Gautier Cloix (H Company) : H Company mise sur le cloud souverain d'AWS - 03/12 - BFM",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQVZxblNzanFibFNEbVNleUpuNHZwODVrWEx3bzhxWmZXdnpYVE16a2FYTWJhWUhBUXM2c1ZPVS1tQXpnQkc5c1JhaHRLOHZLQTRFNEczbnd5Qkk5Vk9qcUJhYWhvRUcwd0VyU1hpeGF3QklqaWc1N29mZFNVcnN5ZldJOE1SSm1WOU9QQi0xdm5QR2E3eTlxaVZZb2t3ckZIVno0ZUtkOHRQV015S0FZcnNrbERWYXZEeVpVNXMyZHgwdHEweUc3QkJ1aEZKaVJiTHZGbEFpMzZkREdTWTR1c0lIVW9hTWVNSUlGRnBVUGJRZw?oc=5",
+   "source": "BFM",
    "type": "presse",
    "produits": [
     "cloud"
@@ -134,23 +170,11 @@
    "auto": true
   },
   {
-   "id": "9e4a6f6853a6",
+   "id": "fd581cfd2356",
    "d": "2026-12-02",
-   "titre": "Free Pro obtient la qualification SecNumCloud 3.2 pour des services cloud à haut niveau d’exigence - AlloForfait",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb1VaUGU2RVZXRXFISDlCQ0M0eFJqQi1Td3lQa1NPbVNIZnBTSHJqWmJLNTQzS1NXOU9rZURlODlpQkozVE9xT3BHQUJmOGZnRlpDZ2FaNW9FUGJTMlVsME9KN0tROExVQjZSeTVMYmxBdXZUc2Z1NGkxR0Vjc0ZlM0cxVWQ5R0p2MzdrNWhlYkMyLTk2Y2Y4NGhDTkFHNklJeGlBa3Zpc2lwaTBqVVJpV0Z6alpWbThoVmpjemloLUMzU3ZzeDZxZmdIMy1nS3lValE?oc=5",
-   "source": "AlloForfait",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "58ef9f7d8771",
-   "d": "2026-12-02",
-   "titre": "Free Pro (Marseille) obtient le label SecNumCloud 3.2 de l’Anssi pour son cloud privé - Gomet",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93RUQzYUxhN2NWNnFtY2ZpMEdPdFNURERQWC1GNkF4eUZmY2EtUktEYVdGeGI3dVRXS3NkcHY4a19DWUFMT3JpdVlWX284NGxFWDU3TU5XRWNraTBBWHhmSXNVbkNkT3pXeEFQUzA1TWs3aTdYWWNB?oc=5",
-   "source": "Gomet",
+   "titre": "Free Pro décroche la certification SecNumCloud 3.2 - incyber news",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMks4cGpxcmV4RnRRVVZzQlFwV3kzSDJBR1FDdFFHNnB3NEFIdDNPQ2Y4dkNkOEs1Unp4MjFvUEpqaFhTcUFoUS1GRHhCaFU5MEpQb05MeTZzeHM1WEFHeVBmdFlFbHpneGZybENWU01kemdBQVlvUXFGckk2UW5jVHJ3?oc=5",
+   "source": "incyber news",
    "type": "presse",
    "produits": [
     "cloud"
@@ -163,6 +187,18 @@
    "titre": "Free Pro obtient SecNumCloud 3.2 pour son cloud privé - ChannelBiz |",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOUEyMnFWNGNZRnFydnptbWJOSEJrUzZmM2pFeDBOaWpwa3pSSjRyUDRobTdoOC1BQS00TDJWUFJwMGpaT240UkxRX1FQZWtkYm9SbERRdFliTWZjTWZ6aTNXYWxaT0FzU0xIb3NfeEI3MHE2LVdGWERseHp1TGo4VGhadFU5YzRMWllJeU4tZzl3SV81WWfSAZsBQVVfeXFMTzU4ZU1zVk1qcTAzVUk4UlBaUTFCN2QtSUJfVnpTMUN3RnRnZGdZYml5R3p3LW9qYl9MNF9IUlc2N3FUY1F0SEJrd1Jka2c1MXdLSjZRTjktb3o0Q3dLRHNkSGx4T3RmV0VaRVBJdmFwOWNyZ3M5OWxmUzloZ08xOUlFUzJfWmowSXAyMjFMbXZETXR2UHBSSEVkQkE?oc=5",
    "source": "ChannelBiz |",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "58ef9f7d8771",
+   "d": "2026-12-02",
+   "titre": "Free Pro (Marseille) obtient le label SecNumCloud 3.2 de l’Anssi pour son cloud privé - Gomet",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93RUQzYUxhN2NWNnFtY2ZpMEdPdFNURERQWC1GNkF4eUZmY2EtUktEYVdGeGI3dVRXS3NkcHY4a19DWUFMT3JpdVlWX284NGxFWDU3TU5XRWNraTBBWHhmSXNVbkNkT3pXeEFQUzA1TWs3aTdYWWNB?oc=5",
+   "source": "Gomet",
    "type": "presse",
    "produits": [
     "cloud"
@@ -219,18 +255,6 @@
    "auto": true
   },
   {
-   "id": "228676594212",
-   "d": "2026-12-01",
-   "titre": "Free Pro décroche SecNumCloud et veut démocratiser l'hébergement souverain - Alliancy",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUllvR2MzOENKV0E0UDdRTVVwdGhqUVNMNkdTNWdQcjAtQ0dQRHB4dDNFRjA2dE84VnhENkZoQWZoNk5LQ2pSMUU5eV9BVVdNb1dNZUZQVURleWhsbDQwdTV2Y0FObC1OcnAyMEtuRDBRMG1TQzFud0lTSXZsdWx0VEM3bjlmODVOYmI2OVJLNDltTUdBbkdMUVVjb0FDWncyNUhOMlRqUmI5d3B4bzk3QTdRSmRQNmhBeEVGZVE4OVUwX29tOTR1Znpn?oc=5",
-   "source": "Alliancy",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "2f98fb2cb8e8",
    "d": "2026-12-01",
    "titre": "Il veut héberger les données les plus sensibles : Free Pro décroche la qualification SecNumCloud pour son cloud privé - L'Usine Digitale",
@@ -243,35 +267,23 @@
    "auto": true
   },
   {
+   "id": "228676594212",
+   "d": "2026-12-01",
+   "titre": "Free Pro décroche SecNumCloud et veut démocratiser l'hébergement souverain - Alliancy",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUllvR2MzOENKV0E0UDdRTVVwdGhqUVNMNkdTNWdQcjAtQ0dQRHB4dDNFRjA2dE84VnhENkZoQWZoNk5LQ2pSMUU5eV9BVVdNb1dNZUZQVURleWhsbDQwdTV2Y0FObC1OcnAyMEtuRDBRMG1TQzFud0lTSXZsdWx0VEM3bjlmODVOYmI2OVJLNDltTUdBbkdMUVVjb0FDWncyNUhOMlRqUmI5d3B4bzk3QTdRSmRQNmhBeEVGZVE4OVUwX29tOTR1Znpn?oc=5",
+   "source": "Alliancy",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "364633edf168",
    "d": "2026-12-01",
    "titre": "Après quatre ans, Free Pro obtient sa qualification SecNumCloud 3.2 de l’ANSSI - next.ink",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcVpvT2N3X3pQTTVWYVMxY3ZRTmxPTDYyZjN1dUZXSVNNSzdlRHVDM25YWGo2NnJ4VlB3U05memRqUDdhU3ZocXhrMy1QODE5aXF4ZS1uT0gtWExsSktka1VXR09QOENka1hYTHdMcXkweThrUWU2eEtMYTI2RzNMVjZPTnhtbHNsRjhEZUJqWGFNWFZEcV9QcXFTaFBOa0JYeG1EVnI5M2lIVDNu?oc=5",
    "source": "next.ink",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "1efe858959b2",
-   "d": "2026-12-01",
-   "titre": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance - ZDNET",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSl8tdThjeERNTl9RYnRhSVZnZ0tTSC12dk11ckg4SjhYVmJFVmRvY2pBWEtNLUx3UHVaT0dfSG4tS25yVHZfbzZWYXlGVnotYU54V1NSOUdoM01vSFRkanVaVnM3U3ZUMUJZVnJZUE5YXy1yTTFZa3hiVDZTSmUyOUtFQWdXQWFGTDI1NzQzTW1TT0hBNTlMRk5jSWlFNWlnZk5nSUFEaWlOcGtLMHMw?oc=5",
-   "source": "ZDNET",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "48f414c6eec1",
-   "d": "2026-12-01",
-   "titre": "Free Pro décroche la qualification SecNumCloud 3.2 - KarloBag.eu",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVDNCaGNQbnd1SFUzMURBSk4tbzE3ZzR5ai1GVS0tam1ib2EzY1YtZmFBdjBaV2htbHRZeFRfaHUxUFAwY290SlRQaThuTjVFOWZQbkd6US1IT1hhWHBsNU1NcWFvSUI4ZkVMeFBURDRQbWdDZG1EbUZjWUx4Tm84QlJnTWFFU2xCUVpkNnZXbXBDUWpPX1ZrUThhMUZMa19faHFQX2xDdjR2VXMxb1ZkLTcwMFlnVnl4VjFWNmJPZw?oc=5",
-   "source": "KarloBag.eu",
    "type": "presse",
    "produits": [
     "cloud"
@@ -321,18 +333,6 @@
    "titre": "États-Unis : Washington veut surtaxer de 15 % les produits de l’UE, l’acier déjà taxé jusqu’à 50 - Euronews.com",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3YtQ294T3hpN3h4NW4weWdkbEY3UUlKNmc0VXVjMVppeXByNTBRSmdRbGlhZ21BcWFqbVkyZzFoZW9xbHBEbXJoN1BEdTZnX0Fhc0dIOFNPcGlHQWZwNkthZHMyLTZfNkJsSVRQQzBvdGdkeEJrVzkyS3kxYXhLZjNWNlAyYy1MNmRZVlpXUnlNcVlPUzBrMGU4bDJLZ0ZubWdQT2VLSWc0NmwxbWRtOHROYTdnQWFBSWk0UWdiek0?oc=5",
    "source": "Euronews.com",
-   "type": "presse",
-   "produits": [
-    "acier"
-   ],
-   "auto": true
-  },
-  {
-   "id": "23011b8db28c",
-   "d": "2026-12-01",
-   "titre": "États-Unis : Washington veut surtaxer de 15 % les produits de l’UE, l’acier déjà taxé jusqu’à 50 - Yahoo Actualités",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjV2QnRSakYyck1DVmZoN3pFYUxmU3h4QzFzQVFpMldNeXc0c2Q5aDZZa2NGNHJOcE5BcGJTcnd4V0h0X0thdGpQeVJjaG1ValNaeW13dkpKaFYxRkpMSl9zNEl3ejhTblR4cWpmdVVobUdJVFRpNU1zcGdyTXFjR1dSQTRSb1hia3JIV1kyZ1Y?oc=5",
-   "source": "Yahoo Actualités",
    "type": "presse",
    "produits": [
     "acier"
@@ -400,18 +400,6 @@
    "auto": true
   },
   {
-   "id": "f5666059c92e",
-   "d": "2026-11-27",
-   "titre": "Cloud souverain : Atos retient Scaleway pour déployer sa suite d’IA Genesis Intelligence - Revue économique de France",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX3FLWGtob1lEak9qUmRINUtseDJqbjRYS3I1STR4LXRwQkhwUzk4aXJMd3FOeThSZXd6RlZCb2oxLWN2VVBZcWpMTzgycFJNcDRzUXRBSFZ2WDdVNHNlYmI3YTVZc2xEWnpmam5HMEdBOC0yb3pSQTc3Skp1cE1nY0pybkcwMndTN2FBdlJrR3RfZEo5RXFOYWxfUFFBWlpSSXBIOWN2MkRKZw?oc=5",
-   "source": "Revue économique de France",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "d69a3b54a304",
    "d": "2026-11-27",
    "titre": "Atos et Scaleway s’allient pour industrialiser le cloud souverain par l’IA - ZDNET",
@@ -424,34 +412,22 @@
    "auto": true
   },
   {
+   "id": "f5666059c92e",
+   "d": "2026-11-27",
+   "titre": "Cloud souverain : Atos retient Scaleway pour déployer sa suite d’IA Genesis Intelligence - Revue économique de France",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX3FLWGtob1lEak9qUmRINUtseDJqbjRYS3I1STR4LXRwQkhwUzk4aXJMd3FOeThSZXd6RlZCb2oxLWN2VVBZcWpMTzgycFJNcDRzUXRBSFZ2WDdVNHNlYmI3YTVZc2xEWnpmam5HMEdBOC0yb3pSQTc3Skp1cE1nY0pybkcwMndTN2FBdlJrR3RfZEo5RXFOYWxfUFFBWlpSSXBIOWN2MkRKZw?oc=5",
+   "source": "Revue économique de France",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "efcc4d3cf455",
    "d": "2026-11-26",
    "titre": "L'action Atos Group reprend 3 % après son offre de cloud souverain avec Microsoft - Idéal Investisseur",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRVFpSWxWMU5PM25EQTBxai0yMXdabVFwMTd6RkpmTDRXeGVjOE9WZkZZT0ZjNHdiQ29JY0ZhaTg2UDI4WmVYOGU2cW1rUFNRcEpTWERua3g0c0lJYnlkelB4YU8yazZPcFZpa1lVMWlmYjVYQ2RTZGtPN29YWC1SUHo4WjV6WTdxdjIwbjRfZ2lrdTdPVDRVM25aM0pIZVJLbWlJWDY0X2JYRmU4LWktbUZFWHVzeVBaM0xUWERleWVfZFF1aG82VVBHUUlWZw?oc=5",
-   "source": "Idéal Investisseur",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "0c40517ef294",
-   "d": "2026-11-24",
-   "titre": "S3NS ajoute trois outils de Red Hat à son cloud qualifié SecNumCloud pour déployer des applications et automatiser la configuration des serveurs - L'Usine Digitale",
-   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQTlRJN0NwY1FDbHVwMHIyYUI4UVZGN2RkbHozMy1mNWtkeDJKN1M0clc2VzhpOGFYcHh4Nm5OSFNwVFJHbnZpa1M5WlNPamdMenF4TWlONHNqQVAySFZUcGcwbmRFZ2xQcTRGb3E3NWlObzVWVVFvSlpMTE5jcXZ5N1RPajlWY3dnN29WcGpLVTdzbWdCeEN4Rk5FUlBpSVl3VWZXX1Q0ZnoxdHBJbW4zN0JYOHNSM3BLcXNtbC1UV2oyZnVvZl9ldFlPcGJJNFV6eWNCT1ppRkRldmhxdVF1UUJIYXJIVXlXQldjTGlfOUIyVGdfcktwRkxKWkZ1SHZCeXBKbWtnNTlKMHpXNm9qNFVYM09xQkpYRlF5cFpqWXN6dzQxS3BXdk5NY3l2YjVkX2FaeTNZdDRoZldiTnppN1Q2ZHdlQy05?oc=5",
-   "source": "L'Usine Digitale",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "c2343609d8f1",
-   "d": "2026-11-24",
-   "titre": "Thales : sa filiale S3NS étend son partenariat avec Red Hat dans le cloud souverain - Idéal Investisseur",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTzFpanp5VjhjVjZPTjU4MXcwbjZMOWxjR1Nta3F6T2JWLVJmbEFOWkRFWTFXM3BLSkx2VnItRHVfT2w1a0plYVZRYmxFYks3bHJLVUFoanBVMHNpVVJWNWEwd1Rxc3QwYi1iZEZjWjlVb2M0TlpPWDVHbjJuZlY3djRFT0VJM0Q2ZTBLYnBHdEdTcjk4MzhEMGFjX2tTNDY1d3hSMUNQLXQwLWFoUE0xWVVXZVZXR3dmZmdsWEZxc3gwclA5TEwyVU45QzhScWhVUGc?oc=5",
    "source": "Idéal Investisseur",
    "type": "presse",
    "produits": [
