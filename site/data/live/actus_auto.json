@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-12T00:31+00:00",
+ "maj": "2026-12-12T23:07+00:00",
  "items": [
   {
-   "id": "b5ff6eef3fc7",
-   "d": "2026-12-11",
-   "titre": "Souveraineté numérique : entre nécessité d'élargir l'offre SecNumCloud et menace d'obligations strictes - Banque des Territoires",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGgwR2NIOFlUZm4zV3o4NXNxZnZGRnFhTmU5YTVuM3gyWUJLd0lqdXRKdWEzN3VKZ1hJRExoXzBnNlNHSEhWZHpkRFBhMTQ0Qm1ZZjBGTmozNjQ2UldDZTFweFpJRk9TVFB3cWNyY04yZVo5dFV3RG5WbVp3YmdweUVaSE5RWFJGV2dBTGY1WUVPZWNhaWRtc3ZnVEJNRjJ4WjV6eVA5UWhEVWh1RXRCdWRiVjVIVkZVaTY3cjNONnoxYjFFcEVCX1c3UDFWSzQ?oc=5",
-   "source": "Banque des Territoires",
+   "id": "603317262ea1",
+   "d": "2026-12-12",
+   "titre": "Cloud Act : définition, risques et cloud souverain en France - Revue économique de France",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE82U29fcE9JQkxlQzFtdUNBazVtUlc0VUNoNkQ5bE1YczRVZV9JTmVwcGZxWEQ5ai1wMlBKb2V2SVZVYUhC?oc=5",
+   "source": "Revue économique de France",
    "type": "presse",
    "produits": [
     "cloud"
@@ -14,11 +14,11 @@
    "auto": true
   },
   {
-   "id": "5e4305f42ab0",
+   "id": "b5ff6eef3fc7",
    "d": "2026-12-11",
-   "titre": "Cloud souverain : OVHcloud intègre le processeur d’inférence Jotunn8 du français VSORA - Revue économique de France",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHZzVXp0NXlkR1dXXzFIVnM5SlR0aTg5TXpTNjhGdWtjNElybmdXQTRVbGhBQjdSNDdFVXphZjJZYjkwQnhGS1lWZjNsX1dmbExLenVuWDAzNFVPTTFlcjdxUW1ZM0ZQanRpWDdwUy1ITE93YjJCcW1xWUFWSkhKUEFad0lNanZPZm01RDdpaVlhRzJGNXB5ZHJJNDJpYWRHNnA1clRhTQ?oc=5",
-   "source": "Revue économique de France",
+   "titre": "Souveraineté numérique : entre nécessité d'élargir l'offre SecNumCloud et menace d'obligations strictes - Banque des Territoires",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGgwR2NIOFlUZm4zV3o4NXNxZnZGRnFhTmU5YTVuM3gyWUJLd0lqdXRKdWEzN3VKZ1hJRExoXzBnNlNHSEhWZHpkRFBhMTQ0Qm1ZZjBGTmozNjQ2UldDZTFweFpJRk9TVFB3cWNyY04yZVo5dFV3RG5WbVp3YmdweUVaSE5RWFJGV2dBTGY1WUVPZWNhaWRtc3ZnVEJNRjJ4WjV6eVA5UWhEVWh1RXRCdWRiVjVIVkZVaTY3cjNONnoxYjFFcEVCX1c3UDFWSzQ?oc=5",
+   "source": "Banque des Territoires",
    "type": "presse",
    "produits": [
     "cloud"
@@ -74,18 +74,6 @@
    "auto": true
   },
   {
-   "id": "e3a7f37e4e4c",
-   "d": "2026-12-09",
-   "titre": "Free Pro s’invite sur la scène du cloud souverain - ITforBusiness.fr",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYVpQQmVNc3l6VjZ5M1R0OEFQS1Ftc09NejUxUS1CZ2NXaWxDb001VE45V2RaQklZTWhrTVpFT051eXpfODlBa29hSlhlSnpkNkUxRHNaVUF5TkVWQi1BTHV0em42MTRYcld1NW4xMGpZTzIta2dYYUxZQUhJczBKWmViSFJFOHhkUzRCSQ?oc=5",
-   "source": "ITforBusiness.fr",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "1efe858959b2",
    "d": "2026-12-09",
    "titre": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance - ZDNET",
@@ -134,18 +122,6 @@
    "auto": true
   },
   {
-   "id": "2bc6ce52ffc4",
-   "d": "2026-12-07",
-   "titre": "Cloud souverain : l’État alloue 75 millions d’euros à OVHcloud, Scaleway et Cloud Temple - ChannelNews",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJrY1dlRWJNRVEyNmFPMVRFaDBIa3g4TTB1UjBnN0pZRWlQaUxDTURlYlMydEctdWNVaGMxSDE1N3V5VVBsM29ZaTZZdUVocFRGekFUbHRhT19vSkJoS2N3T1FFdXB4S0dJWmQ2aTF1Vm9reVlnNGFaaG8wVUFHY2VzQjJmbDlQTHhWaXRGb3BxNlhUeGh6NnZNTGNGSFNoX1BzN3FqY3psZHlHVFlYM29HTWNmRXBf?oc=5",
-   "source": "ChannelNews",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "96ddf14c3d26",
    "d": "2026-12-07",
    "titre": "IBM déploie Maximo sur le cloud SecNumCloud de S3NS - ChannelBiz |",
@@ -163,6 +139,18 @@
    "titre": "Cloud Temple, OVHcloud, Scaleway : la France veut donner un coup d’accélérateur à ses champions du cloud souverain - L'Usine Digitale",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQdVVTQldlbFFyVFRYT0ZFQmNzR1ItUDNBRGZnRm8xaXd1cFlSLUFqVFRaeTdpUGl5cV8xcGdZVVV4cUVoTlBKWk9XRzlmSVBTenBxeUdCQm1TdktjMVZYQnZyalZGVi1OVWZ5UUFHZnI1Tzl0MmZQS3RKa2tNV21NWmNBVlc4cGNJY2VjSDdZaGtXSTh2WFctNHVvNVNGTlF3YmYzZ09BaWNMQW1CR29VSVI0VnhHOWJPczRBeXZVNTR0NGk0dXBsUktKMWlVbEdEQzJSUXFJMm05TGo0Z2lqYVRQeHQ2TDNyQVZJLXM4Q2NtYzZESVdwcm9lT3F1c2hjUkJ2YjZ4Sm91U3VjRnE4OXhYSzloQWZ2N0E?oc=5",
    "source": "L'Usine Digitale",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "2bc6ce52ffc4",
+   "d": "2026-12-07",
+   "titre": "Cloud souverain : l’État alloue 75 millions d’euros à OVHcloud, Scaleway et Cloud Temple - ChannelNews",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJrY1dlRWJNRVEyNmFPMVRFaDBIa3g4TTB1UjBnN0pZRWlQaUxDTURlYlMydEctdWNVaGMxSDE1N3V5VVBsM29ZaTZZdUVocFRGekFUbHRhT19vSkJoS2N3T1FFdXB4S0dJWmQ2aTF1Vm9reVlnNGFaaG8wVUFHY2VzQjJmbDlQTHhWaXRGb3BxNlhUeGh6NnZNTGNGSFNoX1BzN3FqY3psZHlHVFlYM29HTWNmRXBf?oc=5",
+   "source": "ChannelNews",
    "type": "presse",
    "produits": [
     "cloud"
@@ -199,6 +187,18 @@
    "titre": "Analyser les données de capteurs industriels dans un cloud souverain : IBM rend Maximo, sa suite de maintenance prédictive, disponible sur le cloud SecNumCloud de S3NS - L'Usine Digitale",
    "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQb1ZsVXZlS1BCTFAxb0o4VnIzbS1KaWtQelVCUDVjUXhHSDFIYjlRNVlyelVmLXFzbUY4ZU11MV9Ja1pUMVJTTTF6WWlId0hFejdpSFlnWlBhZGlTLXZnQkFzQjhzNDM0MWN6aGVWNWlmU3lfMnZjekpmR1lnN1ZsREUtZEJTRXU0MnBGV1lVc25TR3ZwTFIxcS1vc2V5bjI2MUswM1BTUVhDaGtlN1JJTjlVTkFfMEI1cHRpT0F1NVd4R1BwYXQ3bDh2NlVSR3RVbVJCOXM1UWc0RXpNaFZhMWVFSWI3aklkTjdYTHd0UThxbUtwYnNZbUltNUlWdVpFT3F1QnkyamJGWHRVTlpreXhOVVNTMkwyclNPUmlqMlpTV2NmX2tMUkJhR3RoTVFpc1dUOGRXb1pMeXhSQTBTRFNHNmxMQmhHQVBMVnU3MV9xdTZ2VHhYX0hrT1dxQXlFYUE?oc=5",
    "source": "L'Usine Digitale",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "93f7e08e0202",
+   "d": "2026-12-04",
+   "titre": "Open Bee bénéficie de la qualification SecNumCloud Clou - Orange Business",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORkUzVVQ1LVNIMnZqcnZISGpQZmNGWXVSUVp5el96RmxnLVNBSURCZ2dodnVQSFJoYUU4N0NpNkJLYWNhYVdsam5wS095YV9OVTFNS3dmX2ktRDZRcXlRWGJweFZYRFk4SG1YYnpDaW9WVDJ1aWJZejBOUDdoRnZ0QmtTeVhYRUM0T1lwdDFNd2duQkJlTlFKSkVEUTdtUnZfaC1oXzAySEd6TU91eGpCU3BnMFVNUDY0dm5tX2FaaXBhNzdtemZF?oc=5",
+   "source": "Orange Business",
    "type": "presse",
    "produits": [
     "cloud"
@@ -302,11 +302,11 @@
    "auto": true
   },
   {
-   "id": "2f98fb2cb8e8",
+   "id": "228676594212",
    "d": "2026-12-01",
-   "titre": "Il veut héberger les données les plus sensibles : Free Pro décroche la qualification SecNumCloud pour son cloud privé - L'Usine Digitale",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOcTQzcDRhNEw5am9tT3c3NDhydEtpenU2ZkYzYWVNSXFLLTlNZHdpM2ctemhudXNZNGtQMXZQSXNfZE9iS2pwMmc0Tjh0YWEyMXA0cF9hVnBoWlVNZXkyaHpyX09Yb3dMeGFuYWhLN29yaWFadXRRd3RIR2dQeE9QWGgwMjN6dHk2Rkpmc2tPelVJMVJvMlBqZlFGZ0JQZ3U5MDdGMU03VHpJaWhlS3o2MVVLcExBaldxZnp3ZFlLYmltb1lxQU5ISlBVT0tnVEhHLUpkT3lyMFR0SUc2MFd3ampBLWtITzBXdVpmeVFXdEtlWGJ1Rm5NWm9kVmZFOFZQR3pzRTVnQktUUmYyendxZUhpNTZfc0VHM2o0UHJTeU81UQ?oc=5",
-   "source": "L'Usine Digitale",
+   "titre": "Free Pro décroche SecNumCloud et veut démocratiser l'hébergement souverain - Alliancy",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUllvR2MzOENKV0E0UDdRTVVwdGhqUVNMNkdTNWdQcjAtQ0dQRHB4dDNFRjA2dE84VnhENkZoQWZoNk5LQ2pSMUU5eV9BVVdNb1dNZUZQVURleWhsbDQwdTV2Y0FObC1OcnAyMEtuRDBRMG1TQzFud0lTSXZsdWx0VEM3bjlmODVOYmI2OVJLNDltTUdBbkdMUVVjb0FDWncyNUhOMlRqUmI5d3B4bzk3QTdRSmRQNmhBeEVGZVE4OVUwX29tOTR1Znpn?oc=5",
+   "source": "Alliancy",
    "type": "presse",
    "produits": [
     "cloud"
@@ -314,11 +314,11 @@
    "auto": true
   },
   {
-   "id": "228676594212",
+   "id": "2f98fb2cb8e8",
    "d": "2026-12-01",
-   "titre": "Free Pro décroche SecNumCloud et veut démocratiser l'hébergement souverain - Alliancy",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUllvR2MzOENKV0E0UDdRTVVwdGhqUVNMNkdTNWdQcjAtQ0dQRHB4dDNFRjA2dE84VnhENkZoQWZoNk5LQ2pSMUU5eV9BVVdNb1dNZUZQVURleWhsbDQwdTV2Y0FObC1OcnAyMEtuRDBRMG1TQzFud0lTSXZsdWx0VEM3bjlmODVOYmI2OVJLNDltTUdBbkdMUVVjb0FDWncyNUhOMlRqUmI5d3B4bzk3QTdRSmRQNmhBeEVGZVE4OVUwX29tOTR1Znpn?oc=5",
-   "source": "Alliancy",
+   "titre": "Il veut héberger les données les plus sensibles : Free Pro décroche la qualification SecNumCloud pour son cloud privé - L'Usine Digitale",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOcTQzcDRhNEw5am9tT3c3NDhydEtpenU2ZkYzYWVNSXFLLTlNZHdpM2ctemhudXNZNGtQMXZQSXNfZE9iS2pwMmc0Tjh0YWEyMXA0cF9hVnBoWlVNZXkyaHpyX09Yb3dMeGFuYWhLN29yaWFadXRRd3RIR2dQeE9QWGgwMjN6dHk2Rkpmc2tPelVJMVJvMlBqZlFGZ0JQZ3U5MDdGMU03VHpJaWhlS3o2MVVLcExBaldxZnp3ZFlLYmltb1lxQU5ISlBVT0tnVEhHLUpkT3lyMFR0SUc2MFd3ampBLWtITzBXdVpmeVFXdEtlWGJ1Rm5NWm9kVmZFOFZQR3pzRTVnQktUUmYyendxZUhpNTZfc0VHM2o0UHJTeU81UQ?oc=5",
+   "source": "L'Usine Digitale",
    "type": "presse",
    "produits": [
     "cloud"
@@ -338,11 +338,11 @@
    "auto": true
   },
   {
-   "id": "8c9b6e4e9d07",
+   "id": "36d48350845c",
    "d": "2026-12-01",
-   "titre": "Free Pro franchit un cap majeur dans le cloud souverain et part à la conquête des grandes entreprises et des administrations - Univers Freebox",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOE83cWYtMkRmTHB0ZW03a1YwdWd6QV8xUmtyN0J0R0E5UTQ0MjJlSVBEeGVFRWgxV1pPMjdSVDZaQ05lWXpxN0g4MTM4VDJZN1JGSElPTlpvMzYxcy1kSFhSWFFKcmlqTXlLN21FalBMT2xYNDlCaGRCUDgxQ3FNRVN0QTRQWTVvXzJiWXlWTk5tSC1DUFR4UHRWa3RoYlYzMy1FMXpzWjhWei1KS1MwWnR5eDlFSDJSQTlQN29QSndvQldvNFp4RXd5TXdUVkRKZE1nQzV5NENjYzZFUGhhT25IV19ZdnF4cWZtLVpPV04xa2ZjVi0tbE1vOWhGOEHSAYQCQVVfeXFMTkxIeWd3S3JGVjlueW5HSkcxbTFQd2ZxY2poS1p4Qk5nYkU4cDhCU1M2REVlLWN5ME82bVJDZlBBRG0xT3NxOWc1Vlg2N0NubGpvLUNOS0Y4YXBrX0I1UlpiSlNyelRhU2FDN0tlUnVvdVZfa1otWHBfWmR4YjA1ZEVCQTU1TkVxOE03WGpCVThzSmpxcTByNGVGY0o4eTNXVXpQWEgwVXpkWVBxYVNNT0xiY081MEdxaEhaVTVzbFJROWZYb1draG54VWhYWTBYbnJaTlpjN0VwejJjUEFTaG02QnJfcTFnY29aN1dZSTYycGtfZ1Rsek5iRDZoX3QyQ09kcFc?oc=5",
-   "source": "Univers Freebox",
+   "titre": "Données sensibles : Free Pro entre dans la bataille du cloud de confiance - Freenews",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tc0d0anA3UHloOFhXZUg0OHVMN0k0UEVsckkwT1E0ZUhBcGZabkFZTkFwY2NuaGRINnJjbC10S0dIZDVIZkFJS1dlVG5pdHhvS3lyX1B6Q0NXWlBlZ1g0QzNYN3JxVXhkbjEtVy1LUzl4WFHSAXhBVV95cUxOcUJtTFZjZXNPU0c0VG9tRVdHVFgwVWNDS1YzbHVjVmdkQWlTMmRlRDF5X0RwRWFIdHhGZzF5TlZsRmRnTkk2YW9wM1RWdzFBZU1tY3I4cUl6M2lpYjZaRC1zLXZuNXdxM3hqYkl1RG9yZFBUVmpOQng?oc=5",
+   "source": "Freenews",
    "type": "presse",
    "produits": [
     "cloud"
@@ -350,11 +350,11 @@
    "auto": true
   },
   {
-   "id": "36d48350845c",
+   "id": "8c9b6e4e9d07",
    "d": "2026-12-01",
-   "titre": "Données sensibles : Free Pro entre dans la bataille du cloud de confiance - Freenews",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tc0d0anA3UHloOFhXZUg0OHVMN0k0UEVsckkwT1E0ZUhBcGZabkFZTkFwY2NuaGRINnJjbC10S0dIZDVIZkFJS1dlVG5pdHhvS3lyX1B6Q0NXWlBlZ1g0QzNYN3JxVXhkbjEtVy1LUzl4WFHSAXhBVV95cUxOcUJtTFZjZXNPU0c0VG9tRVdHVFgwVWNDS1YzbHVjVmdkQWlTMmRlRDF5X0RwRWFIdHhGZzF5TlZsRmRnTkk2YW9wM1RWdzFBZU1tY3I4cUl6M2lpYjZaRC1zLXZuNXdxM3hqYkl1RG9yZFBUVmpOQng?oc=5",
-   "source": "Freenews",
+   "titre": "Free Pro franchit un cap majeur dans le cloud souverain et part à la conquête des grandes entreprises et des administrations - Univers Freebox",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOE83cWYtMkRmTHB0ZW03a1YwdWd6QV8xUmtyN0J0R0E5UTQ0MjJlSVBEeGVFRWgxV1pPMjdSVDZaQ05lWXpxN0g4MTM4VDJZN1JGSElPTlpvMzYxcy1kSFhSWFFKcmlqTXlLN21FalBMT2xYNDlCaGRCUDgxQ3FNRVN0QTRQWTVvXzJiWXlWTk5tSC1DUFR4UHRWa3RoYlYzMy1FMXpzWjhWei1KS1MwWnR5eDlFSDJSQTlQN29QSndvQldvNFp4RXd5TXdUVkRKZE1nQzV5NENjYzZFUGhhT25IV19ZdnF4cWZtLVpPV04xa2ZjVi0tbE1vOWhGOEHSAYQCQVVfeXFMTkxIeWd3S3JGVjlueW5HSkcxbTFQd2ZxY2poS1p4Qk5nYkU4cDhCU1M2REVlLWN5ME82bVJDZlBBRG0xT3NxOWc1Vlg2N0NubGpvLUNOS0Y4YXBrX0I1UlpiSlNyelRhU2FDN0tlUnVvdVZfa1otWHBfWmR4YjA1ZEVCQTU1TkVxOE03WGpCVThzSmpxcTByNGVGY0o4eTNXVXpQWEgwVXpkWVBxYVNNT0xiY081MEdxaEhaVTVzbFJROWZYb1draG54VWhYWTBYbnJaTlpjN0VwejJjUEFTaG02QnJfcTFnY29aN1dZSTYycGtfZ1Rsek5iRDZoX3QyQ09kcFc?oc=5",
+   "source": "Univers Freebox",
    "type": "presse",
    "produits": [
     "cloud"
@@ -394,18 +394,6 @@
    "type": "presse",
    "produits": [
     "antimoine"
-   ],
-   "auto": true
-  },
-  {
-   "id": "239c9688749f",
-   "d": "2026-11-30",
-   "titre": "La Chine suspend ses exportations de gallium vers les États-Unis - The Portugal News",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONVFyT2pOY2N1eUJGc3Aya252S1RfNWlPeU5ZQ0lQUnNDLVRrV281dHVsSWozVHlYNEZTaHZlTi00Y01XdHpCQU5MbG1UY2dWTGdHcEZlNGJWQlNyOVFPNF92TGNIb1BlYm8zY1RRSUU4cVFlb240NXpOSFB5dGZOQl9ud3h2cjRtYUY4ZDlXdzM3ancxdWRYR1dRM1g2RmJEWEEzMHk0ZHI0b1d5LVdtUFg3cWZIaWFvVDJ0eXdPUVNteUpCTUY4?oc=5",
-   "source": "The Portugal News",
-   "type": "presse",
-   "produits": [
-    "gallium"
    ],
    "auto": true
   },

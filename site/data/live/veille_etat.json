@@ -10,7 +10,7 @@
   "nom": "Google Actualités : métaux critiques",
   "erreurs": 0,
   "statut": "ok",
-  "items": 66,
+  "items": 64,
   "derniere": "2026-12-12"
  },
  "gn-medicaments": {
@@ -31,7 +31,7 @@
   "nom": "Google Actualités : semi-conducteurs",
   "erreurs": 0,
   "statut": "ok",
-  "items": 81,
+  "items": 84,
   "derniere": "2026-12-12"
  },
  "gn-numerique": {
@@ -52,7 +52,7 @@
   "nom": "Google Actualités : munitions et industrie de défense",
   "erreurs": 0,
   "statut": "ok",
-  "items": 61,
+  "items": 62,
   "derniere": "2026-12-12"
  },
  "gn-agri": {
