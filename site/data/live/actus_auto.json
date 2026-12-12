@@ -1,15 +1,39 @@
 {
- "maj": "2026-12-11T00:13+00:00",
+ "maj": "2026-12-12T00:31+00:00",
  "items": [
   {
-   "id": "f7e0e37ed0bc",
-   "d": "2026-12-10",
-   "titre": "Après le Rwanda, le tungstène ougandais attire Washington - AGENCE ECOFIN",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORDNhZ3dFR3ZEdVNwa1gxWGFNZ3YyQ1cxXzJZZi05YnFpcGx1b2dhYW82eGxWM1Y5dzBreGt1QjhHOGZlcHR0SGhxZUNrck9jQUNwcnlsZHRKM3JfRzJnNTdFdUE3d2F0RWR3a0ZzbktuWjMtSUg4R3BNOEdXaERVdTBuYXlQcVBsU3Jvb2pELXI2WTZNMjVCUU1RNDlwLUhqTEIyaUZVbWtyYjZPQkFRVzNrUDFUUW5ZTU9n?oc=5",
-   "source": "AGENCE ECOFIN",
+   "id": "b5ff6eef3fc7",
+   "d": "2026-12-11",
+   "titre": "Souveraineté numérique : entre nécessité d'élargir l'offre SecNumCloud et menace d'obligations strictes - Banque des Territoires",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGgwR2NIOFlUZm4zV3o4NXNxZnZGRnFhTmU5YTVuM3gyWUJLd0lqdXRKdWEzN3VKZ1hJRExoXzBnNlNHSEhWZHpkRFBhMTQ0Qm1ZZjBGTmozNjQ2UldDZTFweFpJRk9TVFB3cWNyY04yZVo5dFV3RG5WbVp3YmdweUVaSE5RWFJGV2dBTGY1WUVPZWNhaWRtc3ZnVEJNRjJ4WjV6eVA5UWhEVWh1RXRCdWRiVjVIVkZVaTY3cjNONnoxYjFFcEVCX1c3UDFWSzQ?oc=5",
+   "source": "Banque des Territoires",
    "type": "presse",
    "produits": [
-    "tungstene"
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "5e4305f42ab0",
+   "d": "2026-12-11",
+   "titre": "Cloud souverain : OVHcloud intègre le processeur d’inférence Jotunn8 du français VSORA - Revue économique de France",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHZzVXp0NXlkR1dXXzFIVnM5SlR0aTg5TXpTNjhGdWtjNElybmdXQTRVbGhBQjdSNDdFVXphZjJZYjkwQnhGS1lWZjNsX1dmbExLenVuWDAzNFVPTTFlcjdxUW1ZM0ZQanRpWDdwUy1ITE93YjJCcW1xWUFWSkhKUEFad0lNanZPZm01RDdpaVlhRzJGNXB5ZHJJNDJpYWRHNnA1clRhTQ?oc=5",
+   "source": "Revue économique de France",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "da5911f2b156",
+   "d": "2026-12-10",
+   "titre": "Choix d’un fournisseur d’IA : la réutilisation des données inquiète deux fois plus les agents publics que le Cloud Act - Solutions-Numeriques",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObEt2Q01POE1UcC0tZk1KS3p0NFVOSzVfMGZoZjZoLTA1Vkg4QzIzd0JyRzhCZldRNGRzYldmenJUdlVTS0lVaFJiRFBRdjVEczM0MFdjNXNXQ2syZnllNUpMYkFRRTJNSGJGY0ppY0FHb2JubHRHeEdDQjJfT010WHE3QWx0cl9vTmM4R2RGWjVVUUhCcjdDeHVqWldsSm9RaHlTa1h5aHFqSHpaUm41a3F3cXBRdzhIY1RVSlZoeHhEUmZhRFdQVWRqcHdQRWR4amY0M2dtNjBwb3dvLVJqbFZ2YkdSelE?oc=5",
+   "source": "Solutions-Numeriques",
+   "type": "presse",
+   "produits": [
+    "cloud"
    ],
    "auto": true
   },
@@ -19,6 +43,18 @@
    "titre": "Rahhou et l’ambassadeur américain discutent cloud souverain et superintelligence - La Nouvelle Tribune",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHYwdmRYZkp2bnZNeWo1WGlJMGljekt5TGNVYUo1bGMzWm51RjlvTnhQYm56cXAyQW5Rd0MzaWV0MVQtYi1aUGtiMzNjcG1Dd2V0bEtrZDhzZTlpaHNQTE5Mc1M4V0VJYWQxRzRMSVQ2RHIxdkYyRmVuVUR3bTRCNFpNd1dsVmRtUnVwZ2xXOXVVN3MybU93NzAyQQ?oc=5",
    "source": "La Nouvelle Tribune",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "52bbee082079",
+   "d": "2026-12-10",
+   "titre": "Proton Pass : le gestionnaire de mots de passe qui échappe à la Big Tech et au CLOUD Act - Frandroid",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNEFBVGtvdDB5MXc2ZGEwWVdWSzQ3U3p2QnV3SVlmUFMzc0xaQWJBM3ZJRS1WcWRrQ3lDZ2dvRlZyQlE4M2Q4MTZVcUwyUWNiTWZBNXdwZmQ5YmREQXR5RkFBTUlHUk1fZFhZQ3ZSSEhEQ0Q2NjhoU2NsMGtwSV94TzFNSkdFbkVnMDBCVzc3WGg1ZnV1b1ZlWWdxNkl5c0JlVmhETGhOMG82QUVkdGNDVS1DV0RzUklGeFJYNjdwaGRZWF9rUE9r?oc=5",
+   "source": "Frandroid",
    "type": "presse",
    "produits": [
     "cloud"
@@ -218,18 +254,6 @@
    "auto": true
   },
   {
-   "id": "05028d195fa2",
-   "d": "2026-12-02",
-   "titre": "Free Pro obtient SecNumCloud 3.2 pour son cloud privé - ChannelBiz |",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOUEyMnFWNGNZRnFydnptbWJOSEJrUzZmM2pFeDBOaWpwa3pSSjRyUDRobTdoOC1BQS00TDJWUFJwMGpaT240UkxRX1FQZWtkYm9SbERRdFliTWZjTWZ6aTNXYWxaT0FzU0xIb3NfeEI3MHE2LVdGWERseHp1TGo4VGhadFU5YzRMWllJeU4tZzl3SV81WWfSAZsBQVVfeXFMTzU4ZU1zVk1qcTAzVUk4UlBaUTFCN2QtSUJfVnpTMUN3RnRnZGdZYml5R3p3LW9qYl9MNF9IUlc2N3FUY1F0SEJrd1Jka2c1MXdLSjZRTjktb3o0Q3dLRHNkSGx4T3RmV0VaRVBJdmFwOWNyZ3M5OWxmUzloZ08xOUlFUzJfWmowSXAyMjFMbXZETXR2UHBSSEVkQkE?oc=5",
-   "source": "ChannelBiz |",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "58ef9f7d8771",
    "d": "2026-12-02",
    "titre": "Free Pro (Marseille) obtient le label SecNumCloud 3.2 de l’Anssi pour son cloud privé - Gomet",
@@ -350,6 +374,18 @@
    "auto": true
   },
   {
+   "id": "23011b8db28c",
+   "d": "2026-12-01",
+   "titre": "États-Unis : Washington veut surtaxer de 15 % les produits de l’UE, l’acier déjà taxé jusqu’à 50 - Yahoo Actualités",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjV2QnRSakYyck1DVmZoN3pFYUxmU3h4QzFzQVFpMldNeXc0c2Q5aDZZa2NGNHJOcE5BcGJTcnd4V0h0X0thdGpQeVJjaG1ValNaeW13dkpKaFYxRkpMSl9zNEl3ejhTblR4cWpmdVVobUdJVFRpNU1zcGdyTXFjR1dSQTRSb1hia3JIV1kyZ1Y?oc=5",
+   "source": "Yahoo Actualités",
+   "type": "presse",
+   "produits": [
+    "acier"
+   ],
+   "auto": true
+  },
+  {
    "id": "fac283aaad32",
    "d": "2026-11-30",
    "titre": "Tchad : un guichet unique pour centraliser les exportations d'or, d'argent, de diamant et d’antimoine - EcoMatin",
@@ -374,18 +410,6 @@
    "auto": true
   },
   {
-   "id": "3b705a04d28c",
-   "d": "2026-11-30",
-   "titre": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain - LeMagIT",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXpiWms2a0s2Tk9acks1d3Uxa1VmTHNYMDZlamRDcndBVnVyLXp4V3dQYlpUdkZDbFVkMzFlMENzTEp0ckJuQlM1dUg5eW1CLWZQeXRDTGVqSUpMR1U2TUdqRV9lQ0tiTXUxNFZsWmdMRldQazlURHV6NHBqZ29yTkk0Nkh2NmRWQk0taVNmM0p6ZlN1eEJhQWRwcGltSEFJM3pYamhFR1JwQ0hSX0NpY29acWFKQQ?oc=5",
-   "source": "LeMagIT",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "b9ecad7c7004",
    "d": "2026-11-30",
    "titre": "AVIS D’EXPERT – Cloud souverain : reprendre la maîtrise de ses dépendances - Solutions-Numeriques",
@@ -398,35 +422,23 @@
    "auto": true
   },
   {
+   "id": "3b705a04d28c",
+   "d": "2026-11-30",
+   "titre": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain - LeMagIT",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXpiWms2a0s2Tk9acks1d3Uxa1VmTHNYMDZlamRDcndBVnVyLXp4V3dQYlpUdkZDbFVkMzFlMENzTEp0ckJuQlM1dUg5eW1CLWZQeXRDTGVqSUpMR1U2TUdqRV9lQ0tiTXUxNFZsWmdMRldQazlURHV6NHBqZ29yTkk0Nkh2NmRWQk0taVNmM0p6ZlN1eEJhQWRwcGltSEFJM3pYamhFR1JwQ0hSX0NpY29acWFKQQ?oc=5",
+   "source": "LeMagIT",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "4137446993e6",
    "d": "2026-11-30",
    "titre": "re:Invent 2026 : cloud souverain AWS et agents IA - shattered.io",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkVHRrN2haZENjYTBOTVloV2IyazMybUFWVTR1LXJ4QmVUZFluR0hLTDRKM2RhdkFTZG02c0xvR2RFTFhaS2tOajMwaGNSZ3h1cHFWNlV2alFIbjZYS3NFMC1wd1ozR1NBYTUtUFppaDFOMkRhVkVhTjY2YXV3UGVB?oc=5",
    "source": "shattered.io",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "95b7a98c3736",
-   "d": "2026-11-27",
-   "titre": "Entrepôts de données de santé hospitaliers : la Cour des comptes réclame un cap, et pose la question de SecNumCloud - Solutions-Numeriques",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMHVpdnphc3hxUjMyVFNpWTRWdTkyaUowOERvQWxhTUFTN0c5R2tTelZPNWpZNEx4aHZma1BjaV93eEhVNlNwS21YYlR4UGdnTU9lRXJNNm10YkJ1RGJXalc5N0pzZEhRNlFiNGs5d294OWtuZXdQRHZQU1BiMEh2QXYxSGd2aDVGVlhmVFlrY25Db3J4TFIzODFwdHBheEJyMWpXbmZ0LTlzcGo0ZW5uS0E0d1dQc3FEZEV2NW5LNzM2MTFTbzZvNGxoVFgwQlRoQ19JbGpjZy1ibW9HVVljZzg3cWw?oc=5",
-   "source": "Solutions-Numeriques",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "f5666059c92e",
-   "d": "2026-11-27",
-   "titre": "Cloud souverain : Atos retient Scaleway pour déployer sa suite d’IA Genesis Intelligence - Revue économique de France",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX3FLWGtob1lEak9qUmRINUtseDJqbjRYS3I1STR4LXRwQkhwUzk4aXJMd3FOeThSZXd6RlZCb2oxLWN2VVBZcWpMTzgycFJNcDRzUXRBSFZ2WDdVNHNlYmI3YTVZc2xEWnpmam5HMEdBOC0yb3pSQTc3Skp1cE1nY0pybkcwMndTN2FBdlJrR3RfZEo5RXFOYWxfUFFBWlpSSXBIOWN2MkRKZw?oc=5",
-   "source": "Revue économique de France",
    "type": "presse",
    "produits": [
     "cloud"

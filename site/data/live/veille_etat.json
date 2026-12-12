@@ -4,56 +4,56 @@
   "erreurs": 0,
   "statut": "ok",
   "items": 100,
-  "derniere": "2026-12-11"
+  "derniere": "2026-12-12"
  },
  "gn-metaux": {
   "nom": "Google Actualités : métaux critiques",
   "erreurs": 0,
   "statut": "ok",
-  "items": 68,
-  "derniere": "2026-12-11"
+  "items": 66,
+  "derniere": "2026-12-12"
  },
  "gn-medicaments": {
   "nom": "Google Actualités : pénuries de médicaments",
   "erreurs": 0,
   "statut": "ok",
   "items": 100,
-  "derniere": "2026-12-11"
+  "derniere": "2026-12-12"
  },
  "gn-energie": {
   "nom": "Google Actualités : gaz, GNL, uranium",
   "erreurs": 0,
   "statut": "ok",
-  "items": 47,
-  "derniere": "2026-12-11"
+  "items": 48,
+  "derniere": "2026-12-12"
  },
  "gn-puces": {
   "nom": "Google Actualités : semi-conducteurs",
   "erreurs": 0,
   "statut": "ok",
-  "items": 84,
-  "derniere": "2026-12-11"
+  "items": 81,
+  "derniere": "2026-12-12"
  },
  "gn-numerique": {
   "nom": "Google Actualités : cloud et souveraineté numérique",
   "erreurs": 0,
   "statut": "ok",
   "items": 100,
-  "derniere": "2026-12-11"
+  "derniere": "2026-12-12"
  },
  "gn-commerce": {
   "nom": "Google Actualités : droits de douane UE",
   "erreurs": 0,
   "statut": "ok",
   "items": 100,
-  "derniere": "2026-12-11"
+  "derniere": "2026-12-12"
  },
  "gn-defense": {
   "nom": "Google Actualités : munitions et industrie de défense",
   "erreurs": 0,
   "statut": "ok",
-  "items": 62,
-  "derniere": "2026-12-11"
+  "items": 61,
+  "derniere": "2026-12-12"
  },
  "gn-agri": {
   "nom": "Google Actualités : engrais et souveraineté alimentaire",
@@ -77,6 +77,6 @@
   "erreurs": 0,
   "statut": "ok",
   "items": 40,
-  "derniere": "2026-12-11"
+  "derniere": "2026-12-12"
  }
 }
