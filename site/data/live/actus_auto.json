@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-12T23:07+00:00",
+ "maj": "2026-12-13T22:52+00:00",
  "items": [
   {
-   "id": "603317262ea1",
-   "d": "2026-12-12",
-   "titre": "Cloud Act : définition, risques et cloud souverain en France - Revue économique de France",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE82U29fcE9JQkxlQzFtdUNBazVtUlc0VUNoNkQ5bE1YczRVZV9JTmVwcGZxWEQ5ai1wMlBKb2V2SVZVYUhC?oc=5",
-   "source": "Revue économique de France",
+   "id": "9d2d1197e9f4",
+   "d": "2026-12-13",
+   "titre": "Interview ArkiaSuite : le cloud souverain à taille humaine, codé avec l'IA en Savoie - Clubic.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xNm1ZclYtMnBueFIzQnBvLUw3WEJ3a2N4U0lTSXdVLV9RTDdGcEh0S2lJU1hjdVNDV3VUOGFlQklpWmlFZEtQamtiZVlLTWlRdzFmMV9IT2lmcDdrZUFFZWd4U1oxU3hWVUtHcXc2RXc?oc=5",
+   "source": "Clubic.com",
    "type": "presse",
    "produits": [
     "cloud"
@@ -26,6 +26,18 @@
    "auto": true
   },
   {
+   "id": "5e4305f42ab0",
+   "d": "2026-12-11",
+   "titre": "Cloud souverain : OVHcloud intègre le processeur d’inférence Jotunn8 du français VSORA - Revue économique de France",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHZzVXp0NXlkR1dXXzFIVnM5SlR0aTg5TXpTNjhGdWtjNElybmdXQTRVbGhBQjdSNDdFVXphZjJZYjkwQnhGS1lWZjNsX1dmbExLenVuWDAzNFVPTTFlcjdxUW1ZM0ZQanRpWDdwUy1ITE93YjJCcW1xWUFWSkhKUEFad0lNanZPZm01RDdpaVlhRzJGNXB5ZHJJNDJpYWRHNnA1clRhTQ?oc=5",
+   "source": "Revue économique de France",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "da5911f2b156",
    "d": "2026-12-10",
    "titre": "Choix d’un fournisseur d’IA : la réutilisation des données inquiète deux fois plus les agents publics que le Cloud Act - Solutions-Numeriques",
@@ -38,23 +50,11 @@
    "auto": true
   },
   {
-   "id": "9996e3ad4bfc",
+   "id": "5cbcbb707a79",
    "d": "2026-12-10",
-   "titre": "Rahhou et l’ambassadeur américain discutent cloud souverain et superintelligence - La Nouvelle Tribune",
+   "titre": "Rahhou et l’ambassadeur américain discutent cloud souverain et superintelligence - lnt.ma",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHYwdmRYZkp2bnZNeWo1WGlJMGljekt5TGNVYUo1bGMzWm51RjlvTnhQYm56cXAyQW5Rd0MzaWV0MVQtYi1aUGtiMzNjcG1Dd2V0bEtrZDhzZTlpaHNQTE5Mc1M4V0VJYWQxRzRMSVQ2RHIxdkYyRmVuVUR3bTRCNFpNd1dsVmRtUnVwZ2xXOXVVN3MybU93NzAyQQ?oc=5",
-   "source": "La Nouvelle Tribune",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "52bbee082079",
-   "d": "2026-12-10",
-   "titre": "Proton Pass : le gestionnaire de mots de passe qui échappe à la Big Tech et au CLOUD Act - Frandroid",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNEFBVGtvdDB5MXc2ZGEwWVdWSzQ3U3p2QnV3SVlmUFMzc0xaQWJBM3ZJRS1WcWRrQ3lDZ2dvRlZyQlE4M2Q4MTZVcUwyUWNiTWZBNXdwZmQ5YmREQXR5RkFBTUlHUk1fZFhZQ3ZSSEhEQ0Q2NjhoU2NsMGtwSV94TzFNSkdFbkVnMDBCVzc3WGg1ZnV1b1ZlWWdxNkl5c0JlVmhETGhOMG82QUVkdGNDVS1DV0RzUklGeFJYNjdwaGRZWF9rUE9r?oc=5",
-   "source": "Frandroid",
+   "source": "lnt.ma",
    "type": "presse",
    "produits": [
     "cloud"
@@ -134,18 +134,6 @@
    "auto": true
   },
   {
-   "id": "a2c4dc224577",
-   "d": "2026-12-07",
-   "titre": "Cloud Temple, OVHcloud, Scaleway : la France veut donner un coup d’accélérateur à ses champions du cloud souverain - L'Usine Digitale",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQdVVTQldlbFFyVFRYT0ZFQmNzR1ItUDNBRGZnRm8xaXd1cFlSLUFqVFRaeTdpUGl5cV8xcGdZVVV4cUVoTlBKWk9XRzlmSVBTenBxeUdCQm1TdktjMVZYQnZyalZGVi1OVWZ5UUFHZnI1Tzl0MmZQS3RKa2tNV21NWmNBVlc4cGNJY2VjSDdZaGtXSTh2WFctNHVvNVNGTlF3YmYzZ09BaWNMQW1CR29VSVI0VnhHOWJPczRBeXZVNTR0NGk0dXBsUktKMWlVbEdEQzJSUXFJMm05TGo0Z2lqYVRQeHQ2TDNyQVZJLXM4Q2NtYzZESVdwcm9lT3F1c2hjUkJ2YjZ4Sm91U3VjRnE4OXhYSzloQWZ2N0E?oc=5",
-   "source": "L'Usine Digitale",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "2bc6ce52ffc4",
    "d": "2026-12-07",
    "titre": "Cloud souverain : l’État alloue 75 millions d’euros à OVHcloud, Scaleway et Cloud Temple - ChannelNews",
@@ -158,11 +146,11 @@
    "auto": true
   },
   {
-   "id": "0a6c32579c3f",
+   "id": "a2c4dc224577",
    "d": "2026-12-07",
-   "titre": "CHEOPS TECHNOLOGY mise sur HPE pour un cloud souverain multiplateforme - Yahoo Finance France",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb1IxYUFHaXNvZ3lJaEY0ZWV0a1Vua0thalVmanBySmc1V2FnaWZoT1doUlJOa2h3ZXRwUDZfbnhkcDdQWVp2ZUlrMVgxYzdIXzQzcE51RjVmVDdJSVl5dmpVLXNYR0pmY00yZ21KMEw0bkkweUZjUjQ5cW1Dck1Zd2swRW9OQ3ZNOXhGaXVaV0w?oc=5",
-   "source": "Yahoo Finance France",
+   "titre": "Cloud Temple, OVHcloud, Scaleway : la France veut donner un coup d’accélérateur à ses champions du cloud souverain - L'Usine Digitale",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQdVVTQldlbFFyVFRYT0ZFQmNzR1ItUDNBRGZnRm8xaXd1cFlSLUFqVFRaeTdpUGl5cV8xcGdZVVV4cUVoTlBKWk9XRzlmSVBTenBxeUdCQm1TdktjMVZYQnZyalZGVi1OVWZ5UUFHZnI1Tzl0MmZQS3RKa2tNV21NWmNBVlc4cGNJY2VjSDdZaGtXSTh2WFctNHVvNVNGTlF3YmYzZ09BaWNMQW1CR29VSVI0VnhHOWJPczRBeXZVNTR0NGk0dXBsUktKMWlVbEdEQzJSUXFJMm05TGo0Z2lqYVRQeHQ2TDNyQVZJLXM4Q2NtYzZESVdwcm9lT3F1c2hjUkJ2YjZ4Sm91U3VjRnE4OXhYSzloQWZ2N0E?oc=5",
+   "source": "L'Usine Digitale",
    "type": "presse",
    "produits": [
     "cloud"
@@ -350,23 +338,11 @@
    "auto": true
   },
   {
-   "id": "8c9b6e4e9d07",
-   "d": "2026-12-01",
-   "titre": "Free Pro franchit un cap majeur dans le cloud souverain et part à la conquête des grandes entreprises et des administrations - Univers Freebox",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOE83cWYtMkRmTHB0ZW03a1YwdWd6QV8xUmtyN0J0R0E5UTQ0MjJlSVBEeGVFRWgxV1pPMjdSVDZaQ05lWXpxN0g4MTM4VDJZN1JGSElPTlpvMzYxcy1kSFhSWFFKcmlqTXlLN21FalBMT2xYNDlCaGRCUDgxQ3FNRVN0QTRQWTVvXzJiWXlWTk5tSC1DUFR4UHRWa3RoYlYzMy1FMXpzWjhWei1KS1MwWnR5eDlFSDJSQTlQN29QSndvQldvNFp4RXd5TXdUVkRKZE1nQzV5NENjYzZFUGhhT25IV19ZdnF4cWZtLVpPV04xa2ZjVi0tbE1vOWhGOEHSAYQCQVVfeXFMTkxIeWd3S3JGVjlueW5HSkcxbTFQd2ZxY2poS1p4Qk5nYkU4cDhCU1M2REVlLWN5ME82bVJDZlBBRG0xT3NxOWc1Vlg2N0NubGpvLUNOS0Y4YXBrX0I1UlpiSlNyelRhU2FDN0tlUnVvdVZfa1otWHBfWmR4YjA1ZEVCQTU1TkVxOE03WGpCVThzSmpxcTByNGVGY0o4eTNXVXpQWEgwVXpkWVBxYVNNT0xiY081MEdxaEhaVTVzbFJROWZYb1draG54VWhYWTBYbnJaTlpjN0VwejJjUEFTaG02QnJfcTFnY29aN1dZSTYycGtfZ1Rsek5iRDZoX3QyQ09kcFc?oc=5",
-   "source": "Univers Freebox",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "5e43396b17cc",
    "d": "2026-12-01",
-   "titre": "États-Unis : Washington veut surtaxer de 15 % les produits de l’UE, l’acier déjà taxé jusqu’à 50 - Euronews.com",
+   "titre": "États-Unis : Washington veut surtaxer de 15 % les produits de l’UE, l’acier déjà taxé jusqu’à 50 - Euronews",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3YtQ294T3hpN3h4NW4weWdkbEY3UUlKNmc0VXVjMVppeXByNTBRSmdRbGlhZ21BcWFqbVkyZzFoZW9xbHBEbXJoN1BEdTZnX0Fhc0dIOFNPcGlHQWZwNkthZHMyLTZfNkJsSVRQQzBvdGdkeEJrVzkyS3kxYXhLZjNWNlAyYy1MNmRZVlpXUnlNcVlPUzBrMGU4bDJLZ0ZubWdQT2VLSWc0NmwxbWRtOHROYTdnQWFBSWk0UWdiek0?oc=5",
-   "source": "Euronews.com",
+   "source": "Euronews",
    "type": "presse",
    "produits": [
     "acier"
@@ -415,18 +391,6 @@
    "titre": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain - LeMagIT",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXpiWms2a0s2Tk9acks1d3Uxa1VmTHNYMDZlamRDcndBVnVyLXp4V3dQYlpUdkZDbFVkMzFlMENzTEp0ckJuQlM1dUg5eW1CLWZQeXRDTGVqSUpMR1U2TUdqRV9lQ0tiTXUxNFZsWmdMRldQazlURHV6NHBqZ29yTkk0Nkh2NmRWQk0taVNmM0p6ZlN1eEJhQWRwcGltSEFJM3pYamhFR1JwQ0hSX0NpY29acWFKQQ?oc=5",
    "source": "LeMagIT",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "4137446993e6",
-   "d": "2026-11-30",
-   "titre": "re:Invent 2026 : cloud souverain AWS et agents IA - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkVHRrN2haZENjYTBOTVloV2IyazMybUFWVTR1LXJ4QmVUZFluR0hLTDRKM2RhdkFTZG02c0xvR2RFTFhaS2tOajMwaGNSZ3h1cHFWNlV2alFIbjZYS3NFMC1wd1ozR1NBYTUtUFppaDFOMkRhVkVhTjY2YXV3UGVB?oc=5",
-   "source": "shattered.io",
    "type": "presse",
    "produits": [
     "cloud"
