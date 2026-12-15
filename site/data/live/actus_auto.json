@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T23:18+00:00",
+ "maj": "2026-12-15T03:40+00:00",
  "items": [
   {
    "id": "102221b16abe",
@@ -19,18 +19,6 @@
    "titre": "Cloud souverain : Core42 renforce son partenariat avec le français Scality aux Émirats - Lepetitjournal.com",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeWJzTlhkMEw3ZmtTMzhIcW9nbmd4OHo5YlpyTXg2Mm5nQkVqald2MzN5a0NhWVpqU24wOGE4TFJQTTVTd1dvTk02UGg3aWx3UVJlXzJVeUpUWHNpaHo5NjM4ZXpzY2RxLTZfNmdtTEdGbzhFSGNhTnNKN3RjVnNmb1Fpci1NeU1aTFlRaHE3QnZSVW5pazdhbmJocldveGFPMW1GazB2d3lTVTYwSVYzQ2ZyNmJvOVhUb1FB?oc=5",
    "source": "Lepetitjournal.com",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "bd615efa7226",
-   "d": "2026-12-14",
-   "titre": "Cloud SecNumCloud : OUTSCALE sur AWS Marketplace en 2027 - lebigdata.fr",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43QlVXeXZMZUE5NzZ6bjZiZDNQZkVzMGFoc09TQ05OdERZVEdyTnR1SG9oZU9XUFhjLTZQYnYyTVZnMFcxRkdmTlN1T1ZhNlkwamlpdnVPSjRaMjB6THFDdGJrMHp5QQ?oc=5",
-   "source": "lebigdata.fr",
    "type": "presse",
    "produits": [
     "cloud"
@@ -182,30 +170,6 @@
    "auto": true
   },
   {
-   "id": "1a9923dc684b",
-   "d": "2026-12-08",
-   "titre": "UiPath s’associe à S3NS pour l’automatisation en cloud souverain en France - Investing.com France",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLXhTdVVqV25xWExOZ0NtTkpuRnpYSnByMm1TYVJnY0VJZkdQWHJvU2VWLVNMQWJybEQ1MWhNeS1PU3FHZWRsVV82OV92OUVrLXJWQ2hBa2FfNFgzOG9TVVhUaHpOZ0Rub0FzUEN0cVVjWXdXTEN1VjFpTzREWVpIN09mRVlkWXc0TnFHMi1UazJhdkJaQTY4aTRfSjdRdmNRamJjQzBqTGRnWlZKWjlrSURfSTVuVW9zakV2d3ZPVElsVkNLM1VZ?oc=5",
-   "source": "Investing.com France",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "96ddf14c3d26",
-   "d": "2026-12-07",
-   "titre": "IBM déploie Maximo sur le cloud SecNumCloud de S3NS - ChannelBiz |",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTWRUdXFpTjNDVkFLR3Q1Z0FTajB1S3kwQmFqNWFtdGhUbGR0ell4bXhfV2t2aHVnbGcteDA5U3dNeVFpaUpOVURNdTZlME1XVGZTcm1zVURKR0ZiMW5PVUJPUnYxVmdwNXlzUVpfU0xtS2RnNE1mdFowUWh0ejQyZTNocFBPdnZWVU10bnRUejZKOG_SAZgBQVVfeXFMTkFQcW5SVGttQVJuOS1SMFMwQkdPbUVpNFEwRzN0ME9HQWRzcXRGc29jMjQtVHVjckR6VmhsNTZuX1kwcnpkMjlhMzB3bkJhTWJ1amZjSmU1eTdTRHNXNm9yeDFCY1BhNzNlWkhpbFBHZTNDZUJ6cjg2eXVhdG8wbHFmci01dEhHbFdqWm9TN0cxeEt1czJreGU?oc=5",
-   "source": "ChannelBiz |",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "a2c4dc224577",
    "d": "2026-12-07",
    "titre": "Cloud Temple, OVHcloud, Scaleway : la France veut donner un coup d’accélérateur à ses champions du cloud souverain - L'Usine Digitale",
@@ -326,11 +290,11 @@
    "auto": true
   },
   {
-   "id": "37126fb68688",
+   "id": "d4c32891e1cc",
    "d": "2026-12-01",
-   "titre": "« On a encore tout à conquérir » : Free Pro décroche la certification SecNumCloud 3.2 et veut bousculer le marché sur le rapport qualité-prix - La Tribune",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV0Y5RS0xM0FZTWZQUG5qYXh4VlV5ZFFOMUpHRHBsMnplTXY0MmVjV29BajRPR1RnclI2c2l1YnNsTTBxREd0ZnVITFhlWWxJc01rWDcxcHFkRTlfTmFobWJxeWFKdF9LTXZBTzNOaGZuZTZOLXFlREp4S1Y1UVB5VGhISFA1SEtlSVQ0d2pGN0RrRlpjUmdqcVhHcjd2LUo1bGF2emlBVXZhYi1WUi1yZHgxbjBYOVFKOTc4MGVENUhoTzVYV1gzNEcwYjVBUlZCZ3BiQ1h3?oc=5",
-   "source": "La Tribune",
+   "titre": "Cloud souverain : Free Pro décroche le précieux sésame pour entrer sur le marché des données sensibles - Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaW14Y05kN1BHUHNJZUtxeHU4enJ4eXEzRjlIaHVnaWlzVXB1YURiY1c5VFIwZlYzb3NhNS1NS2hJeHJ1ZUFoY0xJdWFiVVY1YVpoU0lzUlJIRXcwZUMtMi1KS3BHZ1NmbVZGeERLMVQxRlJ1X29lRld0M0psTFBRUmVmUDVzMERkX0VRaDl0QktZNmd3Sm9IWjYyb3BZcExkd2VZZGhXM0FpMnlIejQxM0JnRzE0aU9FeGFOZDBWLW1JbGR0REVrelVVNDE1WlNDNFNzdGFCZzMzak9vcHFBclEtVHIwcjVP?oc=5",
+   "source": "Les Echos",
    "type": "presse",
    "produits": [
     "cloud"
@@ -338,11 +302,11 @@
    "auto": true
   },
   {
-   "id": "d4c32891e1cc",
+   "id": "37126fb68688",
    "d": "2026-12-01",
-   "titre": "Cloud souverain : Free Pro décroche le précieux sésame pour entrer sur le marché des données sensibles - Les Echos",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaW14Y05kN1BHUHNJZUtxeHU4enJ4eXEzRjlIaHVnaWlzVXB1YURiY1c5VFIwZlYzb3NhNS1NS2hJeHJ1ZUFoY0xJdWFiVVY1YVpoU0lzUlJIRXcwZUMtMi1KS3BHZ1NmbVZGeERLMVQxRlJ1X29lRld0M0psTFBRUmVmUDVzMERkX0VRaDl0QktZNmd3Sm9IWjYyb3BZcExkd2VZZGhXM0FpMnlIejQxM0JnRzE0aU9FeGFOZDBWLW1JbGR0REVrelVVNDE1WlNDNFNzdGFCZzMzak9vcHFBclEtVHIwcjVP?oc=5",
-   "source": "Les Echos",
+   "titre": "« On a encore tout à conquérir » : Free Pro décroche la certification SecNumCloud 3.2 et veut bousculer le marché sur le rapport qualité-prix - La Tribune",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV0Y5RS0xM0FZTWZQUG5qYXh4VlV5ZFFOMUpHRHBsMnplTXY0MmVjV29BajRPR1RnclI2c2l1YnNsTTBxREd0ZnVITFhlWWxJc01rWDcxcHFkRTlfTmFobWJxeWFKdF9LTXZBTzNOaGZuZTZOLXFlREp4S1Y1UVB5VGhISFA1SEtlSVQ0d2pGN0RrRlpjUmdqcVhHcjd2LUo1bGF2emlBVXZhYi1WUi1yZHgxbjBYOVFKOTc4MGVENUhoTzVYV1gzNEcwYjVBUlZCZ3BiQ1h3?oc=5",
+   "source": "La Tribune",
    "type": "presse",
    "produits": [
     "cloud"
@@ -388,9 +352,9 @@
   {
    "id": "364633edf168",
    "d": "2026-12-01",
-   "titre": "Après quatre ans, Free Pro obtient sa qualification SecNumCloud 3.2 de l’ANSSI - Next.ink",
+   "titre": "Après quatre ans, Free Pro obtient sa qualification SecNumCloud 3.2 de l’ANSSI - next.ink",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcVpvT2N3X3pQTTVWYVMxY3ZRTmxPTDYyZjN1dUZXSVNNSzdlRHVDM25YWGo2NnJ4VlB3U05memRqUDdhU3ZocXhrMy1QODE5aXF4ZS1uT0gtWExsSktka1VXR09QOENka1hYTHdMcXkweThrUWU2eEtMYTI2RzNMVjZPTnhtbHNsRjhEZUJqWGFNWFZEcV9QcXFTaFBOa0JYeG1EVnI5M2lIVDNu?oc=5",
-   "source": "Next.ink",
+   "source": "next.ink",
    "type": "presse",
    "produits": [
     "cloud"
@@ -442,54 +406,6 @@
    "type": "presse",
    "produits": [
     "acier"
-   ],
-   "auto": true
-  },
-  {
-   "id": "fac283aaad32",
-   "d": "2026-11-30",
-   "titre": "Tchad : un guichet unique pour centraliser les exportations d'or, d'argent, de diamant et d’antimoine - EcoMatin",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPelI0dmdkeHp4ZjV1TzNJV2gxUDVyQXdqMHlGV0ZWN0VrM0Y2WV9RWFFLZUJxNTF4M2gxMGEzLVpYTmJYSFRkZE9EdWJRbWVMak1jeV9SSmNMc1Q5UFJFQ1BwM2RtNXBQN2lkZmdSQnJ2dG1SdG5RRUNOMzYxc3czQ2RfOGtzTFZzQjE2ZmZuMWdId3NFRngtWmxaMk9VWk8xVlI3NUNZbXhTeWhzd0Eyb3dZZU5TUQ?oc=5",
-   "source": "EcoMatin",
-   "type": "presse",
-   "produits": [
-    "antimoine"
-   ],
-   "auto": true
-  },
-  {
-   "id": "b9ecad7c7004",
-   "d": "2026-11-30",
-   "titre": "AVIS D’EXPERT – Cloud souverain : reprendre la maîtrise de ses dépendances - Solutions-Numeriques",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM3IyVTQ5aTBUWk8xdndmdy1CRkhPcFlQNFpfSWlfQ3ZWemttRlBxUnBkQ3JWTHNlZDY0QXR2MWFVSERBOG1kWUFfWTAtZzB1MHVrbkpWbE4zVWVfWWZySWR0YTZydERVU1RKMkEwZDVnWmJ5Yy1SWlVGODBqRWJlWWE0Yy15S1htcnlpLWhuTXFqOUtDNGxvbnMweDRJOFdwWnpmNURkWGRCZWs?oc=5",
-   "source": "Solutions-Numeriques",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "3b705a04d28c",
-   "d": "2026-11-30",
-   "titre": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain - LeMagIT",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXpiWms2a0s2Tk9acks1d3Uxa1VmTHNYMDZlamRDcndBVnVyLXp4V3dQYlpUdkZDbFVkMzFlMENzTEp0ckJuQlM1dUg5eW1CLWZQeXRDTGVqSUpMR1U2TUdqRV9lQ0tiTXUxNFZsWmdMRldQazlURHV6NHBqZ29yTkk0Nkh2NmRWQk0taVNmM0p6ZlN1eEJhQWRwcGltSEFJM3pYamhFR1JwQ0hSX0NpY29acWFKQQ?oc=5",
-   "source": "LeMagIT",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "4137446993e6",
-   "d": "2026-11-30",
-   "titre": "re:Invent 2026 : cloud souverain AWS et agents IA - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUpkVHRrN2haZENjYTBOTVloV2IyazMybUFWVTR1LXJ4QmVUZFluR0hLTDRKM2RhdkFTZG02c0xvR2RFTFhaS2tOajMwaGNSZ3h1cHFWNlV2alFIbjZYS3NFMC1wd1ozR1NBYTUtUFppaDFOMkRhVkVhTjY2YXV3UGVB?oc=5",
-   "source": "shattered.io",
-   "type": "presse",
-   "produits": [
-    "cloud"
    ],
    "auto": true
   }
