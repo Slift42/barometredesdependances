@@ -1,6 +1,31 @@
 {
- "maj": "2026-12-15T03:40+00:00",
+ "maj": "2026-12-16T02:57+00:00",
  "items": [
+  {
+   "id": "9d9f0d3b5a87",
+   "d": "2026-12-15",
+   "titre": "Outscale référencé par AWS - L'Informaticien",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNUNtcmNsSElEYzZoYWF6RzRVY1lDVFppSzRBd2R3TnFSLU5qVzhHcXlLX2dtMmEtX2gxSUl4UFdXR0RNa1AyQ05iTUhXR2FEWUJBUFZXdGVQXzFIaDFKOHBuQ1BGX0xRRU9Mc3BnNWx0UDVDWkMtM2FSYU5pWWRSZ0NFQjVRT3lDbWxJ?oc=5",
+   "source": "L'Informaticien",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "f1a1a788588b",
+   "d": "2026-12-14",
+   "titre": "L'industrie indienne des terres rares peine à rivaliser avec la Chine. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZURRNl9CN0ZkME5OVC1MR2xRM3FsQlg3aDdEVVVpSTc3M1pHNUpzYzJUYmNyY1VPZ3B5MURDaVFGbGpneW5JeFIySm9wazJFSVRpcVR3WlN0X3Zla09KMTRkOVA0MDlJZ2lXLTdVOUNsTl9lUzlzQVNudzMtUFhCelNYTlF6cEhHN3M2eWN5Q0JGZw?oc=5",
+   "source": "Vietnam.vn",
+   "type": "presse",
+   "produits": [
+    "tr-legeres",
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
   {
    "id": "102221b16abe",
    "d": "2026-12-14",
@@ -14,11 +39,11 @@
    "auto": true
   },
   {
-   "id": "fe0786cb7912",
+   "id": "bd615efa7226",
    "d": "2026-12-14",
-   "titre": "Cloud souverain : Core42 renforce son partenariat avec le français Scality aux Émirats - Lepetitjournal.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeWJzTlhkMEw3ZmtTMzhIcW9nbmd4OHo5YlpyTXg2Mm5nQkVqald2MzN5a0NhWVpqU24wOGE4TFJQTTVTd1dvTk02UGg3aWx3UVJlXzJVeUpUWHNpaHo5NjM4ZXpzY2RxLTZfNmdtTEdGbzhFSGNhTnNKN3RjVnNmb1Fpci1NeU1aTFlRaHE3QnZSVW5pazdhbmJocldveGFPMW1GazB2d3lTVTYwSVYzQ2ZyNmJvOVhUb1FB?oc=5",
-   "source": "Lepetitjournal.com",
+   "titre": "Cloud SecNumCloud : OUTSCALE sur AWS Marketplace en 2027 - lebigdata.fr",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43QlVXeXZMZUE5NzZ6bjZiZDNQZkVzMGFoc09TQ05OdERZVEdyTnR1SG9oZU9XUFhjLTZQYnYyTVZnMFcxRkdmTlN1T1ZhNlkwamlpdnVPSjRaMjB6THFDdGJrMHp5QQ?oc=5",
+   "source": "lebigdata.fr",
    "type": "presse",
    "produits": [
     "cloud"
@@ -26,11 +51,11 @@
    "auto": true
   },
   {
-   "id": "bbadf5307b63",
+   "id": "fe0786cb7912",
    "d": "2026-12-14",
-   "titre": "FISA 702 et SecNumCloud : surveillance américaine et cloud de confiance - Revue économique de France",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nVFIzUkwwYzQ5SUhPUDhpV1JKUDRRYy1sWUZrSmIxWlR4VDNHMElubFV3QWhWRzR1T3Y5ZkVVaDN4dEtHeVNMeS1hV1J6T1FHeU5Z?oc=5",
-   "source": "Revue économique de France",
+   "titre": "Cloud souverain : Core42 renforce son partenariat avec le français Scality aux Émirats - Lepetitjournal.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeWJzTlhkMEw3ZmtTMzhIcW9nbmd4OHo5YlpyTXg2Mm5nQkVqald2MzN5a0NhWVpqU24wOGE4TFJQTTVTd1dvTk02UGg3aWx3UVJlXzJVeUpUWHNpaHo5NjM4ZXpzY2RxLTZfNmdtTEdGbzhFSGNhTnNKN3RjVnNmb1Fpci1NeU1aTFlRaHE3QnZSVW5pazdhbmJocldveGFPMW1GazB2d3lTVTYwSVYzQ2ZyNmJvOVhUb1FB?oc=5",
+   "source": "Lepetitjournal.com",
    "type": "presse",
    "produits": [
     "cloud"
@@ -98,18 +123,6 @@
    "auto": true
   },
   {
-   "id": "5cbcbb707a79",
-   "d": "2026-12-10",
-   "titre": "Rahhou et l’ambassadeur américain discutent cloud souverain et superintelligence - lnt.ma",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHYwdmRYZkp2bnZNeWo1WGlJMGljekt5TGNVYUo1bGMzWm51RjlvTnhQYm56cXAyQW5Rd0MzaWV0MVQtYi1aUGtiMzNjcG1Dd2V0bEtrZDhzZTlpaHNQTE5Mc1M4V0VJYWQxRzRMSVQ2RHIxdkYyRmVuVUR3bTRCNFpNd1dsVmRtUnVwZ2xXOXVVN3MybU93NzAyQQ?oc=5",
-   "source": "lnt.ma",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "52bbee082079",
    "d": "2026-12-10",
    "titre": "Proton Pass : le gestionnaire de mots de passe qui échappe à la Big Tech et au CLOUD Act - Frandroid",
@@ -122,14 +135,14 @@
    "auto": true
   },
   {
-   "id": "5a5ccb192d90",
-   "d": "2026-12-10",
-   "titre": "L’affaire Nvidia, un « game changer » pour l’Europe : comment le scandale d’espionnage bouleverse les relations avec Washington et Pékin - Challenges",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWGtOVDQxQ0NXTUJVbFE0Vlh4S0d1WUVNNHhjV0hXcWhmMzlDMUh6WGdhNXMtOVZGNDV4NVpJbzhtM1VmN2ZUb0hCSm80T09lUzlGVmU1a2xVVTVIYXlfem93S081bFdSelZaWWdDT25BRnNUaXg0WHFmdVZoMDd4Ry1YXzREZjlqVEwxNDE4Tng2eUEzQWtBVGdOZFJJU2c4S1dlV3dtd1p2cU1GckdadUtSUHNtY3ltd1RNLUQ2TVBicEwzRDBFbldlS0tNZFZSSVJPbFE2d3U2aXVwSzRhcDRSM3ZYa3Fzbm0wbnN0WU96VzJNeFhDQw?oc=5",
-   "source": "Challenges",
+   "id": "ffb5a4257738",
+   "d": "2026-12-09",
+   "titre": "SecNumCloud : pour la rentrée, la qualification de l'Anssi s'impose comme une évidence - ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRWlyc0pOR1lTSW41VnlKRTVvSlBjU1d0OU1mby1xX21jcDdwQmdJZ19fOVNxcm1fTFdjS2M3NG5OU0lhMXRVbm1fR3cybVdjQ2JmTEtraE41cEttcWM1X0p6R3FnbHdSZFpWUGRLY3J5STk3N1ItX1p5RFl6ZXA4aHQ1Ty1LWnAwZHVNQ2FjaHl0YVZtdUxBS0ZadjNZZkhiTW5tQ1BqNmJIWklrTUY3V21tNEJYZmdjVjdhTzJqaXI3UQ?oc=5",
+   "source": "ZDNET",
    "type": "presse",
    "produits": [
-    "gpu-ia"
+    "cloud"
    ],
    "auto": true
   },
@@ -170,11 +183,11 @@
    "auto": true
   },
   {
-   "id": "a2c4dc224577",
+   "id": "2bc6ce52ffc4",
    "d": "2026-12-07",
-   "titre": "Cloud Temple, OVHcloud, Scaleway : la France veut donner un coup d’accélérateur à ses champions du cloud souverain - L'Usine Digitale",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQdVVTQldlbFFyVFRYT0ZFQmNzR1ItUDNBRGZnRm8xaXd1cFlSLUFqVFRaeTdpUGl5cV8xcGdZVVV4cUVoTlBKWk9XRzlmSVBTenBxeUdCQm1TdktjMVZYQnZyalZGVi1OVWZ5UUFHZnI1Tzl0MmZQS3RKa2tNV21NWmNBVlc4cGNJY2VjSDdZaGtXSTh2WFctNHVvNVNGTlF3YmYzZ09BaWNMQW1CR29VSVI0VnhHOWJPczRBeXZVNTR0NGk0dXBsUktKMWlVbEdEQzJSUXFJMm05TGo0Z2lqYVRQeHQ2TDNyQVZJLXM4Q2NtYzZESVdwcm9lT3F1c2hjUkJ2YjZ4Sm91U3VjRnE4OXhYSzloQWZ2N0E?oc=5",
-   "source": "L'Usine Digitale",
+   "titre": "Cloud souverain : l’État alloue 75 millions d’euros à OVHcloud, Scaleway et Cloud Temple - ChannelNews",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJrY1dlRWJNRVEyNmFPMVRFaDBIa3g4TTB1UjBnN0pZRWlQaUxDTURlYlMydEctdWNVaGMxSDE1N3V5VVBsM29ZaTZZdUVocFRGekFUbHRhT19vSkJoS2N3T1FFdXB4S0dJWmQ2aTF1Vm9reVlnNGFaaG8wVUFHY2VzQjJmbDlQTHhWaXRGb3BxNlhUeGh6NnZNTGNGSFNoX1BzN3FqY3psZHlHVFlYM29HTWNmRXBf?oc=5",
+   "source": "ChannelNews",
    "type": "presse",
    "produits": [
     "cloud"
@@ -182,11 +195,11 @@
    "auto": true
   },
   {
-   "id": "2bc6ce52ffc4",
+   "id": "a2c4dc224577",
    "d": "2026-12-07",
-   "titre": "Cloud souverain : l’État alloue 75 millions d’euros à OVHcloud, Scaleway et Cloud Temple - ChannelNews",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJrY1dlRWJNRVEyNmFPMVRFaDBIa3g4TTB1UjBnN0pZRWlQaUxDTURlYlMydEctdWNVaGMxSDE1N3V5VVBsM29ZaTZZdUVocFRGekFUbHRhT19vSkJoS2N3T1FFdXB4S0dJWmQ2aTF1Vm9reVlnNGFaaG8wVUFHY2VzQjJmbDlQTHhWaXRGb3BxNlhUeGh6NnZNTGNGSFNoX1BzN3FqY3psZHlHVFlYM29HTWNmRXBf?oc=5",
-   "source": "ChannelNews",
+   "titre": "Cloud Temple, OVHcloud, Scaleway : la France veut donner un coup d’accélérateur à ses champions du cloud souverain - L'Usine Digitale",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQdVVTQldlbFFyVFRYT0ZFQmNzR1ItUDNBRGZnRm8xaXd1cFlSLUFqVFRaeTdpUGl5cV8xcGdZVVV4cUVoTlBKWk9XRzlmSVBTenBxeUdCQm1TdktjMVZYQnZyalZGVi1OVWZ5UUFHZnI1Tzl0MmZQS3RKa2tNV21NWmNBVlc4cGNJY2VjSDdZaGtXSTh2WFctNHVvNVNGTlF3YmYzZ09BaWNMQW1CR29VSVI0VnhHOWJPczRBeXZVNTR0NGk0dXBsUktKMWlVbEdEQzJSUXFJMm05TGo0Z2lqYVRQeHQ2TDNyQVZJLXM4Q2NtYzZESVdwcm9lT3F1c2hjUkJ2YjZ4Sm91U3VjRnE4OXhYSzloQWZ2N0E?oc=5",
+   "source": "L'Usine Digitale",
    "type": "presse",
    "produits": [
     "cloud"
@@ -286,126 +299,6 @@
    "type": "presse",
    "produits": [
     "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "d4c32891e1cc",
-   "d": "2026-12-01",
-   "titre": "Cloud souverain : Free Pro décroche le précieux sésame pour entrer sur le marché des données sensibles - Les Echos",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaW14Y05kN1BHUHNJZUtxeHU4enJ4eXEzRjlIaHVnaWlzVXB1YURiY1c5VFIwZlYzb3NhNS1NS2hJeHJ1ZUFoY0xJdWFiVVY1YVpoU0lzUlJIRXcwZUMtMi1KS3BHZ1NmbVZGeERLMVQxRlJ1X29lRld0M0psTFBRUmVmUDVzMERkX0VRaDl0QktZNmd3Sm9IWjYyb3BZcExkd2VZZGhXM0FpMnlIejQxM0JnRzE0aU9FeGFOZDBWLW1JbGR0REVrelVVNDE1WlNDNFNzdGFCZzMzak9vcHFBclEtVHIwcjVP?oc=5",
-   "source": "Les Echos",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "37126fb68688",
-   "d": "2026-12-01",
-   "titre": "« On a encore tout à conquérir » : Free Pro décroche la certification SecNumCloud 3.2 et veut bousculer le marché sur le rapport qualité-prix - La Tribune",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV0Y5RS0xM0FZTWZQUG5qYXh4VlV5ZFFOMUpHRHBsMnplTXY0MmVjV29BajRPR1RnclI2c2l1YnNsTTBxREd0ZnVITFhlWWxJc01rWDcxcHFkRTlfTmFobWJxeWFKdF9LTXZBTzNOaGZuZTZOLXFlREp4S1Y1UVB5VGhISFA1SEtlSVQ0d2pGN0RrRlpjUmdqcVhHcjd2LUo1bGF2emlBVXZhYi1WUi1yZHgxbjBYOVFKOTc4MGVENUhoTzVYV1gzNEcwYjVBUlZCZ3BiQ1h3?oc=5",
-   "source": "La Tribune",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "aebbea6045f6",
-   "d": "2026-12-01",
-   "titre": "Free Pro décroche la qualification SecNumCloud - ChannelNews",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYWFFbWpkNldpTFhtb3BYSXJaYmE3czZ6Z0hKTll2TUxfUTBONXFOSEVGOGMwOEJkNWNqSTU5dzhPQXVXM3lQNGVibUJqT2VpR0xXbTVuRXVIT0hSdXlxX3ZYYnNnZVRINXd4SklCb0NDVDNVQU81d0diY2R3aEZwbDFGUmZmQ0k?oc=5",
-   "source": "ChannelNews",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "228676594212",
-   "d": "2026-12-01",
-   "titre": "Free Pro décroche SecNumCloud et veut démocratiser l'hébergement souverain - Alliancy",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUllvR2MzOENKV0E0UDdRTVVwdGhqUVNMNkdTNWdQcjAtQ0dQRHB4dDNFRjA2dE84VnhENkZoQWZoNk5LQ2pSMUU5eV9BVVdNb1dNZUZQVURleWhsbDQwdTV2Y0FObC1OcnAyMEtuRDBRMG1TQzFud0lTSXZsdWx0VEM3bjlmODVOYmI2OVJLNDltTUdBbkdMUVVjb0FDWncyNUhOMlRqUmI5d3B4bzk3QTdRSmRQNmhBeEVGZVE4OVUwX29tOTR1Znpn?oc=5",
-   "source": "Alliancy",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "2f98fb2cb8e8",
-   "d": "2026-12-01",
-   "titre": "Il veut héberger les données les plus sensibles : Free Pro décroche la qualification SecNumCloud pour son cloud privé - L'Usine Digitale",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOcTQzcDRhNEw5am9tT3c3NDhydEtpenU2ZkYzYWVNSXFLLTlNZHdpM2ctemhudXNZNGtQMXZQSXNfZE9iS2pwMmc0Tjh0YWEyMXA0cF9hVnBoWlVNZXkyaHpyX09Yb3dMeGFuYWhLN29yaWFadXRRd3RIR2dQeE9QWGgwMjN6dHk2Rkpmc2tPelVJMVJvMlBqZlFGZ0JQZ3U5MDdGMU03VHpJaWhlS3o2MVVLcExBaldxZnp3ZFlLYmltb1lxQU5ISlBVT0tnVEhHLUpkT3lyMFR0SUc2MFd3ampBLWtITzBXdVpmeVFXdEtlWGJ1Rm5NWm9kVmZFOFZQR3pzRTVnQktUUmYyendxZUhpNTZfc0VHM2o0UHJTeU81UQ?oc=5",
-   "source": "L'Usine Digitale",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "364633edf168",
-   "d": "2026-12-01",
-   "titre": "Après quatre ans, Free Pro obtient sa qualification SecNumCloud 3.2 de l’ANSSI - next.ink",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcVpvT2N3X3pQTTVWYVMxY3ZRTmxPTDYyZjN1dUZXSVNNSzdlRHVDM25YWGo2NnJ4VlB3U05memRqUDdhU3ZocXhrMy1QODE5aXF4ZS1uT0gtWExsSktka1VXR09QOENka1hYTHdMcXkweThrUWU2eEtMYTI2RzNMVjZPTnhtbHNsRjhEZUJqWGFNWFZEcV9QcXFTaFBOa0JYeG1EVnI5M2lIVDNu?oc=5",
-   "source": "next.ink",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "36d48350845c",
-   "d": "2026-12-01",
-   "titre": "Données sensibles : Free Pro entre dans la bataille du cloud de confiance - Freenews",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tc0d0anA3UHloOFhXZUg0OHVMN0k0UEVsckkwT1E0ZUhBcGZabkFZTkFwY2NuaGRINnJjbC10S0dIZDVIZkFJS1dlVG5pdHhvS3lyX1B6Q0NXWlBlZ1g0QzNYN3JxVXhkbjEtVy1LUzl4WFHSAXhBVV95cUxOcUJtTFZjZXNPU0c0VG9tRVdHVFgwVWNDS1YzbHVjVmdkQWlTMmRlRDF5X0RwRWFIdHhGZzF5TlZsRmRnTkk2YW9wM1RWdzFBZU1tY3I4cUl6M2lpYjZaRC1zLXZuNXdxM3hqYkl1RG9yZFBUVmpOQng?oc=5",
-   "source": "Freenews",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "4f85234b2e97",
-   "d": "2026-12-01",
-   "titre": "Pourquoi NIS2 pourrait ouvrir de nouvelles perspectives au cloud de Free Pro - Freenews",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6V2o4U2p0X1Z0VGNRRkJXV0hGUlNYcmgwTGVDakhxMk5kVkdNU3BuNGt1Y2pmODdjd2dKWER1UVF6cWFzTDlTeVA4RkRHV256akdJRm5EUm11M0NONHVJeUtWZ0U5ZDVtdU84Q04yN2p3c2cyMk1pUzZsYmpwRkHSAYQBQVVfeXFMTTc4b0Q3T2gwdUNQMVljVG5JUXhTY0NwM3YtcjFTaVpJbzR0VFQ5aTYxcWVNbHpTN19kd1ZRQU1xaUdnYzVRMnRUNkdtRVhQWU4yMTQ0TkRHanZ6Y011SExsa0hwRmVTbnRSeEpNZEhEMUNSNGZNVnBlZDJxWkNTTUVVZVc5?oc=5",
-   "source": "Freenews",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "5e43396b17cc",
-   "d": "2026-12-01",
-   "titre": "États-Unis : Washington veut surtaxer de 15 % les produits de l’UE, l’acier déjà taxé jusqu’à 50 - Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3YtQ294T3hpN3h4NW4weWdkbEY3UUlKNmc0VXVjMVppeXByNTBRSmdRbGlhZ21BcWFqbVkyZzFoZW9xbHBEbXJoN1BEdTZnX0Fhc0dIOFNPcGlHQWZwNkthZHMyLTZfNkJsSVRQQzBvdGdkeEJrVzkyS3kxYXhLZjNWNlAyYy1MNmRZVlpXUnlNcVlPUzBrMGU4bDJLZ0ZubWdQT2VLSWc0NmwxbWRtOHROYTdnQWFBSWk0UWdiek0?oc=5",
-   "source": "Euronews.com",
-   "type": "presse",
-   "produits": [
-    "acier"
-   ],
-   "auto": true
-  },
-  {
-   "id": "23011b8db28c",
-   "d": "2026-12-01",
-   "titre": "États-Unis : Washington veut surtaxer de 15 % les produits de l’UE, l’acier déjà taxé jusqu’à 50 - Yahoo Actualités",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjV2QnRSakYyck1DVmZoN3pFYUxmU3h4QzFzQVFpMldNeXc0c2Q5aDZZa2NGNHJOcE5BcGJTcnd4V0h0X0thdGpQeVJjaG1ValNaeW13dkpKaFYxRkpMSl9zNEl3ejhTblR4cWpmdVVobUdJVFRpNU1zcGdyTXFjR1dSQTRSb1hia3JIV1kyZ1Y?oc=5",
-   "source": "Yahoo Actualités",
-   "type": "presse",
-   "produits": [
-    "acier"
    ],
    "auto": true
   }
