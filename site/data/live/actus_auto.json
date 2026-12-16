@@ -1,6 +1,30 @@
 {
- "maj": "2026-12-16T02:57+00:00",
+ "maj": "2026-12-16T17:58+00:00",
  "items": [
+  {
+   "id": "6204c946713c",
+   "d": "2026-12-16",
+   "titre": "Thales exporte son cloud souverain en Allemagne - l'Opinion",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYk43SDdBTDlja2hiYmNMTUg1TzJMdWZXdTBIS2N4T293NlFBTVJuRjEzbThlUk05ZHNiSkdIVW82UFozYWhRZnBrY2xVTTNFRUJjeTg0QkdCemxZb3B1RWt3NDdqZndYXzFXLTdmVElUX0JBWEJ2UDUtRTh2cDRYR1daOWYweEU?oc=5",
+   "source": "l'Opinion",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "6176095b465b",
+   "d": "2026-12-16",
+   "titre": "S3NS et Thales lancent le cloud souverain européen en Allemagne - Revue économique de France",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNejVqT3hVcGlDcjV0UE9LOWR2SnVUakh2dktpaTc3eDJ0TVFvQlZoRW1laUx1R2x0YlpyTmRfZkl5RF94cUhOTDZpdTJFZ0xuM2FWQjFDTEN0aWNiRERacnh3c2pVX3pXS3dlcWl1eTRDdXBQVUJvQm1nUm8ySFJqUmhfdi13Z2czQ3pXWg?oc=5",
+   "source": "Revue économique de France",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
   {
    "id": "9d9f0d3b5a87",
    "d": "2026-12-15",
@@ -10,19 +34,6 @@
    "type": "presse",
    "produits": [
     "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "f1a1a788588b",
-   "d": "2026-12-14",
-   "titre": "L'industrie indienne des terres rares peine à rivaliser avec la Chine. - Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZURRNl9CN0ZkME5OVC1MR2xRM3FsQlg3aDdEVVVpSTc3M1pHNUpzYzJUYmNyY1VPZ3B5MURDaVFGbGpneW5JeFIySm9wazJFSVRpcVR3WlN0X3Zla09KMTRkOVA0MDlJZ2lXLTdVOUNsTl9lUzlzQVNudzMtUFhCelNYTlF6cEhHN3M2eWN5Q0JGZw?oc=5",
-   "source": "Vietnam.vn",
-   "type": "presse",
-   "produits": [
-    "tr-legeres",
-    "tr-lourdes"
    ],
    "auto": true
   },
@@ -39,11 +50,11 @@
    "auto": true
   },
   {
-   "id": "bd615efa7226",
+   "id": "fe0786cb7912",
    "d": "2026-12-14",
-   "titre": "Cloud SecNumCloud : OUTSCALE sur AWS Marketplace en 2027 - lebigdata.fr",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43QlVXeXZMZUE5NzZ6bjZiZDNQZkVzMGFoc09TQ05OdERZVEdyTnR1SG9oZU9XUFhjLTZQYnYyTVZnMFcxRkdmTlN1T1ZhNlkwamlpdnVPSjRaMjB6THFDdGJrMHp5QQ?oc=5",
-   "source": "lebigdata.fr",
+   "titre": "Cloud souverain : Core42 renforce son partenariat avec le français Scality aux Émirats - Lepetitjournal.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeWJzTlhkMEw3ZmtTMzhIcW9nbmd4OHo5YlpyTXg2Mm5nQkVqald2MzN5a0NhWVpqU24wOGE4TFJQTTVTd1dvTk02UGg3aWx3UVJlXzJVeUpUWHNpaHo5NjM4ZXpzY2RxLTZfNmdtTEdGbzhFSGNhTnNKN3RjVnNmb1Fpci1NeU1aTFlRaHE3QnZSVW5pazdhbmJocldveGFPMW1GazB2d3lTVTYwSVYzQ2ZyNmJvOVhUb1FB?oc=5",
+   "source": "Lepetitjournal.com",
    "type": "presse",
    "produits": [
     "cloud"
@@ -51,11 +62,11 @@
    "auto": true
   },
   {
-   "id": "fe0786cb7912",
+   "id": "bd615efa7226",
    "d": "2026-12-14",
-   "titre": "Cloud souverain : Core42 renforce son partenariat avec le français Scality aux Émirats - Lepetitjournal.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeWJzTlhkMEw3ZmtTMzhIcW9nbmd4OHo5YlpyTXg2Mm5nQkVqald2MzN5a0NhWVpqU24wOGE4TFJQTTVTd1dvTk02UGg3aWx3UVJlXzJVeUpUWHNpaHo5NjM4ZXpzY2RxLTZfNmdtTEdGbzhFSGNhTnNKN3RjVnNmb1Fpci1NeU1aTFlRaHE3QnZSVW5pazdhbmJocldveGFPMW1GazB2d3lTVTYwSVYzQ2ZyNmJvOVhUb1FB?oc=5",
-   "source": "Lepetitjournal.com",
+   "titre": "Cloud SecNumCloud : OUTSCALE sur AWS Marketplace en 2027 - lebigdata.fr",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43QlVXeXZMZUE5NzZ6bjZiZDNQZkVzMGFoc09TQ05OdERZVEdyTnR1SG9oZU9XUFhjLTZQYnYyTVZnMFcxRkdmTlN1T1ZhNlkwamlpdnVPSjRaMjB6THFDdGJrMHp5QQ?oc=5",
+   "source": "lebigdata.fr",
    "type": "presse",
    "produits": [
     "cloud"
@@ -171,11 +182,11 @@
    "auto": true
   },
   {
-   "id": "05a424a0d100",
-   "d": "2026-12-08",
-   "titre": "Scality renforce son partenariat avec Core42 dans le cloud souverain aux Émirats - Le Monde Informatique",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUGtnN21yWk83WGdZdGstRVVMY3pSVGlFSVUwLTZlTk5SNlo1SkdLODZONDQwNGlGMXF2VkJXTVFEczFPRzBSdU5BcXdEdTlZM19ueFVXcDhkUjNaaGFyNGRGQzB2Y1F6OUJoeG02OWNyZ3pCY21WQmtQV3RoaXZFZFgtQmJkaWU1UERLYVMzeDJSWW1FdGtBWl9hS1A2QTgtWk5DbmoxdndZVjZXLXNkMEF5NWl0U3ZjZ3J5QWR2aVlJSnZ6TzZSMnZvTGFraDU5S0E?oc=5",
-   "source": "Le Monde Informatique",
+   "id": "a2c4dc224577",
+   "d": "2026-12-07",
+   "titre": "Cloud Temple, OVHcloud, Scaleway : la France veut donner un coup d’accélérateur à ses champions du cloud souverain - L'Usine Digitale",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQdVVTQldlbFFyVFRYT0ZFQmNzR1ItUDNBRGZnRm8xaXd1cFlSLUFqVFRaeTdpUGl5cV8xcGdZVVV4cUVoTlBKWk9XRzlmSVBTenBxeUdCQm1TdktjMVZYQnZyalZGVi1OVWZ5UUFHZnI1Tzl0MmZQS3RKa2tNV21NWmNBVlc4cGNJY2VjSDdZaGtXSTh2WFctNHVvNVNGTlF3YmYzZ09BaWNMQW1CR29VSVI0VnhHOWJPczRBeXZVNTR0NGk0dXBsUktKMWlVbEdEQzJSUXFJMm05TGo0Z2lqYVRQeHQ2TDNyQVZJLXM4Q2NtYzZESVdwcm9lT3F1c2hjUkJ2YjZ4Sm91U3VjRnE4OXhYSzloQWZ2N0E?oc=5",
+   "source": "L'Usine Digitale",
    "type": "presse",
    "produits": [
     "cloud"
@@ -188,18 +199,6 @@
    "titre": "Cloud souverain : l’État alloue 75 millions d’euros à OVHcloud, Scaleway et Cloud Temple - ChannelNews",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJrY1dlRWJNRVEyNmFPMVRFaDBIa3g4TTB1UjBnN0pZRWlQaUxDTURlYlMydEctdWNVaGMxSDE1N3V5VVBsM29ZaTZZdUVocFRGekFUbHRhT19vSkJoS2N3T1FFdXB4S0dJWmQ2aTF1Vm9reVlnNGFaaG8wVUFHY2VzQjJmbDlQTHhWaXRGb3BxNlhUeGh6NnZNTGNGSFNoX1BzN3FqY3psZHlHVFlYM29HTWNmRXBf?oc=5",
    "source": "ChannelNews",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "a2c4dc224577",
-   "d": "2026-12-07",
-   "titre": "Cloud Temple, OVHcloud, Scaleway : la France veut donner un coup d’accélérateur à ses champions du cloud souverain - L'Usine Digitale",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQdVVTQldlbFFyVFRYT0ZFQmNzR1ItUDNBRGZnRm8xaXd1cFlSLUFqVFRaeTdpUGl5cV8xcGdZVVV4cUVoTlBKWk9XRzlmSVBTenBxeUdCQm1TdktjMVZYQnZyalZGVi1OVWZ5UUFHZnI1Tzl0MmZQS3RKa2tNV21NWmNBVlc4cGNJY2VjSDdZaGtXSTh2WFctNHVvNVNGTlF3YmYzZ09BaWNMQW1CR29VSVI0VnhHOWJPczRBeXZVNTR0NGk0dXBsUktKMWlVbEdEQzJSUXFJMm05TGo0Z2lqYVRQeHQ2TDNyQVZJLXM4Q2NtYzZESVdwcm9lT3F1c2hjUkJ2YjZ4Sm91U3VjRnE4OXhYSzloQWZ2N0E?oc=5",
-   "source": "L'Usine Digitale",
    "type": "presse",
    "produits": [
     "cloud"
@@ -243,6 +242,18 @@
    "auto": true
   },
   {
+   "id": "bebff2afbdfb",
+   "d": "2026-12-03",
+   "titre": "Free Pro obtient la qualification SecNumCloud 3.2 de l’ANSSI pour son offre de cloud privé - DCmag",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR09ZUXJtOHJIUWI2WTdreXRyQ0d5VjN3TzN0WnYwNTIyS3RpcDUtNTkyRnhRRG02TFRNSnNHOXZ5Q3NYMm90SWdmaHVGa3phT2tEN3EtU3NiNHo0amlEU2hRSDNHeXRTZzhnanZuMUV5bE9HX2JxMTkzazhQZ3Mtc0o1VFlYRWk2NU9sMmpKSXAxUUVUN01YRjlLZnZOQ3VnUTRTekg3MG5yckE?oc=5",
+   "source": "DCmag",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "2d6c87f0fbc3",
    "d": "2026-12-03",
    "titre": "Gautier Cloix (H Company) : H Company mise sur le cloud souverain d'AWS - 03/12 - BFM",
@@ -279,11 +290,11 @@
    "auto": true
   },
   {
-   "id": "bebff2afbdfb",
+   "id": "9e4a6f6853a6",
    "d": "2026-12-02",
-   "titre": "Free Pro obtient la qualification SecNumCloud 3.2 de l’ANSSI pour son offre de cloud privé - DCmag",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR09ZUXJtOHJIUWI2WTdreXRyQ0d5VjN3TzN0WnYwNTIyS3RpcDUtNTkyRnhRRG02TFRNSnNHOXZ5Q3NYMm90SWdmaHVGa3phT2tEN3EtU3NiNHo0amlEU2hRSDNHeXRTZzhnanZuMUV5bE9HX2JxMTkzazhQZ3Mtc0o1VFlYRWk2NU9sMmpKSXAxUUVUN01YRjlLZnZOQ3VnUTRTekg3MG5yckE?oc=5",
-   "source": "DCmag",
+   "titre": "Free Pro obtient la qualification SecNumCloud 3.2 pour des services cloud à haut niveau d’exigence - AlloForfait",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb1VaUGU2RVZXRXFISDlCQ0M0eFJqQi1Td3lQa1NPbVNIZnBTSHJqWmJLNTQzS1NXOU9rZURlODlpQkozVE9xT3BHQUJmOGZnRlpDZ2FaNW9FUGJTMlVsME9KN0tROExVQjZSeTVMYmxBdXZUc2Z1NGkxR0Vjc0ZlM0cxVWQ5R0p2MzdrNWhlYkMyLTk2Y2Y4NGhDTkFHNklJeGlBa3Zpc2lwaTBqVVJpV0Z6alpWbThoVmpjemloLUMzU3ZzeDZxZmdIMy1nS3lValE?oc=5",
+   "source": "AlloForfait",
    "type": "presse",
    "produits": [
     "cloud"

@@ -10,7 +10,7 @@
   "nom": "Google Actualités : métaux critiques",
   "erreurs": 0,
   "statut": "ok",
-  "items": 59,
+  "items": 58,
   "derniere": "2026-12-16"
  },
  "gn-medicaments": {
@@ -24,14 +24,14 @@
   "nom": "Google Actualités : gaz, GNL, uranium",
   "erreurs": 0,
   "statut": "ok",
-  "items": 49,
+  "items": 48,
   "derniere": "2026-12-16"
  },
  "gn-puces": {
   "nom": "Google Actualités : semi-conducteurs",
   "erreurs": 0,
   "statut": "ok",
-  "items": 81,
+  "items": 77,
   "derniere": "2026-12-16"
  },
  "gn-numerique": {
