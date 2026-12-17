@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T17:58+00:00",
+ "maj": "2026-12-17T14:23+00:00",
  "items": [
   {
    "id": "6204c946713c",
@@ -7,6 +7,18 @@
    "titre": "Thales exporte son cloud souverain en Allemagne - l'Opinion",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYk43SDdBTDlja2hiYmNMTUg1TzJMdWZXdTBIS2N4T293NlFBTVJuRjEzbThlUk05ZHNiSkdIVW82UFozYWhRZnBrY2xVTTNFRUJjeTg0QkdCemxZb3B1RWt3NDdqZndYXzFXLTdmVElUX0JBWEJ2UDUtRTh2cDRYR1daOWYweEU?oc=5",
    "source": "l'Opinion",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "cc54948eff20",
+   "d": "2026-12-16",
+   "titre": "Thales lance sa nouvelle plateforme de cloud souverain européen en Allemagne - Boursier.com",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbk9QU29COUozMU5kNjh6UndfRUlGNnZjam96aW0yaGxGZG40VXRIV3U3N1lyN2FoYWsyM2REWjZxbkc1N2N2MmVLaHBPTFl5RThxVlZmZzl2bTdsVGwzbmZCcnpfWEhRZ1F5bW1CenVpX0ZkSjZlLUtZVGYyTHZsTVpnalBiUG1zd2dWcUNBWVg0dVhNYUhwaG5QMmQ1M1FGZ2tmdldkZ3ZCVmVpMFBCQ05KTm1pYV9CaWhiWUxYaUE4Z0ZxM2J1TjJvSDRWUHUyQ1F3Zw?oc=5",
+   "source": "Boursier.com",
    "type": "presse",
    "produits": [
     "cloud"
@@ -26,6 +38,30 @@
    "auto": true
   },
   {
+   "id": "220233e942a2",
+   "d": "2026-12-16",
+   "titre": "Hélène Bringer (S3NS) : Thales exporte son cloud souverain en Allemagne - 16/12 - Orange Actualités",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2dfYXJFZVN0bTJrSkxpWXdiLXc3WXFZRkRyS0MxcDI1d1JzWW9VZHIySV9UUjB5amFuU0RNb1JnM3dxdGhoYldTb2d0RDIzSzhWWmtHQ2c5a0lmMDROTkgta3gzOWhBcEZvc21oc2NlclpnUzhWa0QtWV9yVzNEXzFsb0F2TmtCSTA3VlVnWkI5M0JmZ1V6N3Bla2VkRk91Nm8tRThSdGNJQW45ZkZZQXdnMnA0Y0tEdDEyeVRPZXRscjdSNXdlVjVtRW0?oc=5",
+   "source": "Orange Actualités",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "6bb8ff84df1a",
+   "d": "2026-12-16",
+   "titre": "BT devient le premier partenaire cloud souverain de ServiceNow au Royaume-Uni - Investing.com France",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ3ByWWhJdll2R25qY0RpSXVSZnJGWkFIUmUzNGhPVlpaNHN0SlJNS3QxT1ZBTkt4YUdXMkNwSGhpN01wbnd5TnVvb0dSN0d6dzhuMXNpbzY2NHFoTnAyUGpKUWU3V1A2VThRSVpwcEVQek9Ydkt4MW9PSFJXbmtTd3BjUGNEczl5akQtdmRtejRreXZBYVFWaXdqdXp1bG1BOVY5NGZCRW5ZRkRaVlJIT0pOY0lqNnhQcFllLXFsSTJsYWtBUXczaDNtXzc?oc=5",
+   "source": "Investing.com France",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "9d9f0d3b5a87",
    "d": "2026-12-15",
    "titre": "Outscale référencé par AWS - L'Informaticien",
@@ -34,6 +70,19 @@
    "type": "presse",
    "produits": [
     "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "f1a1a788588b",
+   "d": "2026-12-14",
+   "titre": "L'industrie indienne des terres rares peine à rivaliser avec la Chine. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZURRNl9CN0ZkME5OVC1MR2xRM3FsQlg3aDdEVVVpSTc3M1pHNUpzYzJUYmNyY1VPZ3B5MURDaVFGbGpneW5JeFIySm9wazJFSVRpcVR3WlN0X3Zla09KMTRkOVA0MDlJZ2lXLTdVOUNsTl9lUzlzQVNudzMtUFhCelNYTlF6cEhHN3M2eWN5Q0JGZw?oc=5",
+   "source": "Vietnam.vn",
+   "type": "presse",
+   "produits": [
+    "tr-legeres",
+    "tr-lourdes"
    ],
    "auto": true
   },
@@ -134,11 +183,11 @@
    "auto": true
   },
   {
-   "id": "52bbee082079",
-   "d": "2026-12-10",
-   "titre": "Proton Pass : le gestionnaire de mots de passe qui échappe à la Big Tech et au CLOUD Act - Frandroid",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNEFBVGtvdDB5MXc2ZGEwWVdWSzQ3U3p2QnV3SVlmUFMzc0xaQWJBM3ZJRS1WcWRrQ3lDZ2dvRlZyQlE4M2Q4MTZVcUwyUWNiTWZBNXdwZmQ5YmREQXR5RkFBTUlHUk1fZFhZQ3ZSSEhEQ0Q2NjhoU2NsMGtwSV94TzFNSkdFbkVnMDBCVzc3WGg1ZnV1b1ZlWWdxNkl5c0JlVmhETGhOMG82QUVkdGNDVS1DV0RzUklGeFJYNjdwaGRZWF9rUE9r?oc=5",
-   "source": "Frandroid",
+   "id": "3fda9925da9d",
+   "d": "2026-12-09",
+   "titre": "La France poursuit son inlassable croisade du cloud souverain sous le regard circonspect du secteur - Contexte",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOHBka0c4Mk51TVEwaGNvY0RyRkNlcUxKREtqQTMwbFFRSmJtdGdXcmtEa1hldGgtZW1VMUtmam1UeVNnTHpxRkxzWGZSamdNOWpsa2JRRlFjanRlVnEwWmdnX0JQRV81QTk4TGttbXdNRzAteF9Zcl9MV3NKTEZTa0oxUThjbld2TmdULXdEU1JWOERKTjlJMzRLNUV0bjEwVjJRc1JMWEk3dG14UHpGSHdneXB5Qm5VN2VIVVVxS1hNTHFGanlmN0JfR3pnQ2Q4QVhveHpWbmIyNDVqTnJ0VA?oc=5",
+   "source": "Contexte",
    "type": "presse",
    "produits": [
     "cloud"
@@ -182,11 +231,11 @@
    "auto": true
   },
   {
-   "id": "a2c4dc224577",
+   "id": "96ddf14c3d26",
    "d": "2026-12-07",
-   "titre": "Cloud Temple, OVHcloud, Scaleway : la France veut donner un coup d’accélérateur à ses champions du cloud souverain - L'Usine Digitale",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQdVVTQldlbFFyVFRYT0ZFQmNzR1ItUDNBRGZnRm8xaXd1cFlSLUFqVFRaeTdpUGl5cV8xcGdZVVV4cUVoTlBKWk9XRzlmSVBTenBxeUdCQm1TdktjMVZYQnZyalZGVi1OVWZ5UUFHZnI1Tzl0MmZQS3RKa2tNV21NWmNBVlc4cGNJY2VjSDdZaGtXSTh2WFctNHVvNVNGTlF3YmYzZ09BaWNMQW1CR29VSVI0VnhHOWJPczRBeXZVNTR0NGk0dXBsUktKMWlVbEdEQzJSUXFJMm05TGo0Z2lqYVRQeHQ2TDNyQVZJLXM4Q2NtYzZESVdwcm9lT3F1c2hjUkJ2YjZ4Sm91U3VjRnE4OXhYSzloQWZ2N0E?oc=5",
-   "source": "L'Usine Digitale",
+   "titre": "IBM déploie Maximo sur le cloud SecNumCloud de S3NS - ChannelBiz |",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTWRUdXFpTjNDVkFLR3Q1Z0FTajB1S3kwQmFqNWFtdGhUbGR0ell4bXhfV2t2aHVnbGcteDA5U3dNeVFpaUpOVURNdTZlME1XVGZTcm1zVURKR0ZiMW5PVUJPUnYxVmdwNXlzUVpfU0xtS2RnNE1mdFowUWh0ejQyZTNocFBPdnZWVU10bnRUejZKOG_SAZgBQVVfeXFMTkFQcW5SVGttQVJuOS1SMFMwQkdPbUVpNFEwRzN0ME9HQWRzcXRGc29jMjQtVHVjckR6VmhsNTZuX1kwcnpkMjlhMzB3bkJhTWJ1amZjSmU1eTdTRHNXNm9yeDFCY1BhNzNlWkhpbFBHZTNDZUJ6cjg2eXVhdG8wbHFmci01dEhHbFdqWm9TN0cxeEt1czJreGU?oc=5",
+   "source": "ChannelBiz |",
    "type": "presse",
    "produits": [
     "cloud"
@@ -199,6 +248,18 @@
    "titre": "Cloud souverain : l’État alloue 75 millions d’euros à OVHcloud, Scaleway et Cloud Temple - ChannelNews",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJrY1dlRWJNRVEyNmFPMVRFaDBIa3g4TTB1UjBnN0pZRWlQaUxDTURlYlMydEctdWNVaGMxSDE1N3V5VVBsM29ZaTZZdUVocFRGekFUbHRhT19vSkJoS2N3T1FFdXB4S0dJWmQ2aTF1Vm9reVlnNGFaaG8wVUFHY2VzQjJmbDlQTHhWaXRGb3BxNlhUeGh6NnZNTGNGSFNoX1BzN3FqY3psZHlHVFlYM29HTWNmRXBf?oc=5",
    "source": "ChannelNews",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "a2c4dc224577",
+   "d": "2026-12-07",
+   "titre": "Cloud Temple, OVHcloud, Scaleway : la France veut donner un coup d’accélérateur à ses champions du cloud souverain - L'Usine Digitale",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQdVVTQldlbFFyVFRYT0ZFQmNzR1ItUDNBRGZnRm8xaXd1cFlSLUFqVFRaeTdpUGl5cV8xcGdZVVV4cUVoTlBKWk9XRzlmSVBTenBxeUdCQm1TdktjMVZYQnZyalZGVi1OVWZ5UUFHZnI1Tzl0MmZQS3RKa2tNV21NWmNBVlc4cGNJY2VjSDdZaGtXSTh2WFctNHVvNVNGTlF3YmYzZ09BaWNMQW1CR29VSVI0VnhHOWJPczRBeXZVNTR0NGk0dXBsUktKMWlVbEdEQzJSUXFJMm05TGo0Z2lqYVRQeHQ2TDNyQVZJLXM4Q2NtYzZESVdwcm9lT3F1c2hjUkJ2YjZ4Sm91U3VjRnE4OXhYSzloQWZ2N0E?oc=5",
+   "source": "L'Usine Digitale",
    "type": "presse",
    "produits": [
     "cloud"
@@ -259,54 +320,6 @@
    "titre": "Gautier Cloix (H Company) : H Company mise sur le cloud souverain d'AWS - 03/12 - BFM",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQVZxblNzanFibFNEbVNleUpuNHZwODVrWEx3bzhxWmZXdnpYVE16a2FYTWJhWUhBUXM2c1ZPVS1tQXpnQkc5c1JhaHRLOHZLQTRFNEczbnd5Qkk5Vk9qcUJhYWhvRUcwd0VyU1hpeGF3QklqaWc1N29mZFNVcnN5ZldJOE1SSm1WOU9QQi0xdm5QR2E3eTlxaVZZb2t3ckZIVno0ZUtkOHRQV015S0FZcnNrbERWYXZEeVpVNXMyZHgwdHEweUc3QkJ1aEZKaVJiTHZGbEFpMzZkREdTWTR1c0lIVW9hTWVNSUlGRnBVUGJRZw?oc=5",
    "source": "BFM",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "f7aa77a74e48",
-   "d": "2026-12-02",
-   "titre": "SecNumCloud 3.2 : Free Pro peut-il faire baisser le prix de la souveraineté numérique ? - InformatiqueNews",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONHREZG5iUGpyaWZWRURRdXAzSmtCa2FFT3RiTDdFUzJmTVRwU0l3VTEwMllnUEdtWkRGX05udnM1WndqRHdWLUROOUhyUE5nQTc0ODRkZC04X2FJTlRnZHhSOWtQMnFhWGZCMWl4UUtldzN2ckJoU3ZXcGppSlk0eg?oc=5",
-   "source": "InformatiqueNews",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "fd581cfd2356",
-   "d": "2026-12-02",
-   "titre": "Free Pro décroche la certification SecNumCloud 3.2 - incyber news",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMks4cGpxcmV4RnRRVVZzQlFwV3kzSDJBR1FDdFFHNnB3NEFIdDNPQ2Y4dkNkOEs1Unp4MjFvUEpqaFhTcUFoUS1GRHhCaFU5MEpQb05MeTZzeHM1WEFHeVBmdFlFbHpneGZybENWU01kemdBQVlvUXFGckk2UW5jVHJ3?oc=5",
-   "source": "incyber news",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "9e4a6f6853a6",
-   "d": "2026-12-02",
-   "titre": "Free Pro obtient la qualification SecNumCloud 3.2 pour des services cloud à haut niveau d’exigence - AlloForfait",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb1VaUGU2RVZXRXFISDlCQ0M0eFJqQi1Td3lQa1NPbVNIZnBTSHJqWmJLNTQzS1NXOU9rZURlODlpQkozVE9xT3BHQUJmOGZnRlpDZ2FaNW9FUGJTMlVsME9KN0tROExVQjZSeTVMYmxBdXZUc2Z1NGkxR0Vjc0ZlM0cxVWQ5R0p2MzdrNWhlYkMyLTk2Y2Y4NGhDTkFHNklJeGlBa3Zpc2lwaTBqVVJpV0Z6alpWbThoVmpjemloLUMzU3ZzeDZxZmdIMy1nS3lValE?oc=5",
-   "source": "AlloForfait",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "58ef9f7d8771",
-   "d": "2026-12-02",
-   "titre": "Free Pro (Marseille) obtient le label SecNumCloud 3.2 de l’Anssi pour son cloud privé - Gomet",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93RUQzYUxhN2NWNnFtY2ZpMEdPdFNURERQWC1GNkF4eUZmY2EtUktEYVdGeGI3dVRXS3NkcHY4a19DWUFMT3JpdVlWX284NGxFWDU3TU5XRWNraTBBWHhmSXNVbkNkT3pXeEFQUzA1TWs3aTdYWWNB?oc=5",
-   "source": "Gomet",
    "type": "presse",
    "produits": [
     "cloud"
