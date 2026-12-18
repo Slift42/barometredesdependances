@@ -1,6 +1,42 @@
 {
- "maj": "2026-12-17T14:23+00:00",
+ "maj": "2026-12-18T13:55+00:00",
  "items": [
+  {
+   "id": "3637afbfadf6",
+   "d": "2026-12-17",
+   "titre": "AWS et OUTSCALE annoncent une collaboration pour élargi l’accès aux services qualifiés SecNumCloud en France - Acteurs Publics",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcnNSY2pYUVhhc2dMWmIyM2tFTmdTY01UbVlkUi1GYXcyLUlYek1keDk3M0plLWd0VlowQUxXOW1zSDg0WjNlYVd5UWFzb2dmT291OEFXOWxnS2p5YXVSWUN3ZlZnTGY4QWNrVkY1T0MzOW9LZVNDTWR1WUE5WkJJQjIxYTFKcnUzck1qNjA5a2UweVFud3hUVWFvcC1uSnVwV2lhYkVEelVubXBmVXRUNElRMFhqTjRvSHByY3JEWFBKeE5ZQ2s1cmVZb1VjN2ZONjN6U2s4VWh0cG8?oc=5",
+   "source": "Acteurs Publics",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "00bdc2285a85",
+   "d": "2026-12-17",
+   "titre": "Acheter français, payer AWS : Avec Outscale, l’hyperscaler américain mise sur la distribution pour répondre aux exigences de souveraineté de ses clients - L'Usine Digitale",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPc29YajNEUmpGTWlQVGV0Mm5pQmE4bnRhSUxXZlQ5MTlfbzhXcEFCUktFbnM4aDlXRlpRV3BRYVV0UXlEM0psNTJKd05Zejh6RlgyUUZmcnB5MkI5cWl6aVRienVnbC1qdktHSjVZamU4T2tvZkU3VlVKWDcwcDc2bnlaY1VDLXN2S2gwbUMzci1HU1BLd3JvRkZYVUtINi02SmJzWkJ1MEt4Z25WMzZyNlZGVnU2eldOZW5GUm4xWFlYV1RMOEZROHB6aTdSSWRGOElJdXFPVnJBWk5EcWUtOXRzWjYtNGgtTWNyWFFlay1YUEVUSUFVMWJwUGs4a1pESTJjLXBVbTJ4NU5TNDFpYUZseWs1ekpsWnVLa25PVWFWaHMtQnduMmhSS29sMmk0ZUI4Q0F3czBaUWRmb0VFU2dNa0UwSVhiSmIzNw?oc=5",
+   "source": "L'Usine Digitale",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "5c907af9030b",
+   "d": "2026-12-17",
+   "titre": "Avec Outscale, AWS met la souveraineté française dans son panier - InformatiqueNews",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQamtFYkNUeTJEeGNHZEdYQW5tWmVJYnF5eEFZZkIzczJiWktMaEQwX3M5MEt0aUN3cVJFWGF6V2FzcTUxVlZzT054eGhoVk9zNlh5TG9pTXR2V2RYSkdxXzJLSEY3YjZoT21vbGN5Njh0SnJvZkZpVDNlcmpZWDhES0VMSlRoQ0k?oc=5",
+   "source": "InformatiqueNews",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
   {
    "id": "6204c946713c",
    "d": "2026-12-16",
@@ -14,11 +50,23 @@
    "auto": true
   },
   {
-   "id": "cc54948eff20",
+   "id": "d15356694b2e",
    "d": "2026-12-16",
-   "titre": "Thales lance sa nouvelle plateforme de cloud souverain européen en Allemagne - Boursier.com",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbk9QU29COUozMU5kNjh6UndfRUlGNnZjam96aW0yaGxGZG40VXRIV3U3N1lyN2FoYWsyM2REWjZxbkc1N2N2MmVLaHBPTFl5RThxVlZmZzl2bTdsVGwzbmZCcnpfWEhRZ1F5bW1CenVpX0ZkSjZlLUtZVGYyTHZsTVpnalBiUG1zd2dWcUNBWVg0dVhNYUhwaG5QMmQ1M1FGZ2tmdldkZ3ZCVmVpMFBCQ05KTm1pYV9CaWhiWUxYaUE4Z0ZxM2J1TjJvSDRWUHUyQ1F3Zw?oc=5",
-   "source": "Boursier.com",
+   "titre": "Thales lance sa nouvelle plateforme de cloud souverain européen en Allemagne... - Fortuneo",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUnRGTTVPWWJaZERyWUFsSTRSakFIRE56ZzhEQzlOdzN3Qm1oWVd2Z2xfYXFEeXpYb3o5UXk0OXFCWEg1ZlBGMnN2ZzhTSlJXT1VJQnFrR2Jhd3lTTnE1Y2VXeFpxUkkwR3YxQ1c0UURGcUpGalpOcmdKQ2RadFRLVDY2RTc2Mk9CdWtyRF9qTVkyV2lkWnVpdEI0RlVya1MyLVRFcW4yQXFFUUUzNU5DbVd1NV9vYVBVcW1Cc0s1MNIBxAFBVV95cUxOT1RSZkQxZG5Gc3Z5UnE4MjRWaHZNMDU0bkFDQ3pWNlZLUXFNNktMR1lCN1lIWEU4QXQ2b0dNYmYzbWFEWDZRUkxlWTl2cHQ2eThOd19UT3JuQTl5UFY4WE8tWXFEUGd6X0RxS0I3bmZmeXhZNWc4OXBzM21wZGpRaXBoMDQxMkNEQ0Q5TTE4U1Q0QkJyMVNRQklNUUd1NTdhSW5XdVR1ZDMzRk5feEY2T1FDcFpTRnVnUjdrQTF6X2pHQkJG?oc=5",
+   "source": "Fortuneo",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "aed009a6c1b7",
+   "d": "2026-12-16",
+   "titre": "Hélène Bringer (S3NS) : Thales exporte son cloud souverain en Allemagne - 16/12 - BFM",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTndMU1pFX1JTa1RabWdEbE1kYXlYUEo0djNUSW9fOGlaVnEtQnRsMGdNZ2ZHdV9vZHVNZlBBcVhuZk9sLXZZeEQxVmxIRHVWUGRHNHpQcGR3c2xybGVUMi1SMjFHc2xieGJoc25kSWZCcGtQQUctTElYMFNMZ2t2dXRscWtvY0REUl83SlFIekEzWTc0VzFUcWZYMkZVdVdWNnhZX3ZRNzVtYjc2dDlxdXZhbHhhU2RiRFVXVlFqVE5IcDViRDQ4WWR6UjF6Z21OekpqWkNkV3RQREdwb3gzdVBoT1BwRWtaVWxWTFF0anJhdw?oc=5",
+   "source": "BFM",
    "type": "presse",
    "produits": [
     "cloud"
@@ -31,18 +79,6 @@
    "titre": "S3NS et Thales lancent le cloud souverain européen en Allemagne - Revue économique de France",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNejVqT3hVcGlDcjV0UE9LOWR2SnVUakh2dktpaTc3eDJ0TVFvQlZoRW1laUx1R2x0YlpyTmRfZkl5RF94cUhOTDZpdTJFZ0xuM2FWQjFDTEN0aWNiRERacnh3c2pVX3pXS3dlcWl1eTRDdXBQVUJvQm1nUm8ySFJqUmhfdi13Z2czQ3pXWg?oc=5",
    "source": "Revue économique de France",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "220233e942a2",
-   "d": "2026-12-16",
-   "titre": "Hélène Bringer (S3NS) : Thales exporte son cloud souverain en Allemagne - 16/12 - Orange Actualités",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2dfYXJFZVN0bTJrSkxpWXdiLXc3WXFZRkRyS0MxcDI1d1JzWW9VZHIySV9UUjB5amFuU0RNb1JnM3dxdGhoYldTb2d0RDIzSzhWWmtHQ2c5a0lmMDROTkgta3gzOWhBcEZvc21oc2NlclpnUzhWa0QtWV9yVzNEXzFsb0F2TmtCSTA3VlVnWkI5M0JmZ1V6N3Bla2VkRk91Nm8tRThSdGNJQW45ZkZZQXdnMnA0Y0tEdDEyeVRPZXRscjdSNXdlVjVtRW0?oc=5",
-   "source": "Orange Actualités",
    "type": "presse",
    "produits": [
     "cloud"
@@ -159,18 +195,6 @@
    "auto": true
   },
   {
-   "id": "5e4305f42ab0",
-   "d": "2026-12-11",
-   "titre": "Cloud souverain : OVHcloud intègre le processeur d’inférence Jotunn8 du français VSORA - Revue économique de France",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHZzVXp0NXlkR1dXXzFIVnM5SlR0aTg5TXpTNjhGdWtjNElybmdXQTRVbGhBQjdSNDdFVXphZjJZYjkwQnhGS1lWZjNsX1dmbExLenVuWDAzNFVPTTFlcjdxUW1ZM0ZQanRpWDdwUy1ITE93YjJCcW1xWUFWSkhKUEFad0lNanZPZm01RDdpaVlhRzJGNXB5ZHJJNDJpYWRHNnA1clRhTQ?oc=5",
-   "source": "Revue économique de France",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "da5911f2b156",
    "d": "2026-12-10",
    "titre": "Choix d’un fournisseur d’IA : la réutilisation des données inquiète deux fois plus les agents publics que le Cloud Act - Solutions-Numeriques",
@@ -219,11 +243,11 @@
    "auto": true
   },
   {
-   "id": "b02805b21c70",
-   "d": "2026-12-09",
-   "titre": "Cloud souverain, greffons 3D... Quelles sont les six start-up couronnées par Occitanie Angels ? - La Gazette du Midi",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNW5FaFFES1gxcUdyeTJKLW45cDgya2NFT3RUSzhoZ3BDbFZnNHBjNFZocUdUdDc4SXJQTDA5WkNXWWZPNzRjQVpwekhFS2EzZlRjdEkyaEdmeXFRVF9mSGF3Z0FGSVd2aUFpM0MtX3JWNWJtWUtiUEpQN3NUMGlLM3B6aEJhQ2lxbDhENjF2UWhvdEMwNVJFUnVYdzFqLUV5cGVGcGpnWllxcXhheElMZW0xTG5sWGtZRFB3aHByVEc?oc=5",
-   "source": "La Gazette du Midi",
+   "id": "05a424a0d100",
+   "d": "2026-12-08",
+   "titre": "Scality renforce son partenariat avec Core42 dans le cloud souverain aux Émirats - Le Monde Informatique",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUGtnN21yWk83WGdZdGstRVVMY3pSVGlFSVUwLTZlTk5SNlo1SkdLODZONDQwNGlGMXF2VkJXTVFEczFPRzBSdU5BcXdEdTlZM19ueFVXcDhkUjNaaGFyNGRGQzB2Y1F6OUJoeG02OWNyZ3pCY21WQmtQV3RoaXZFZFgtQmJkaWU1UERLYVMzeDJSWW1FdGtBWl9hS1A2QTgtWk5DbmoxdndZVjZXLXNkMEF5NWl0U3ZjZ3J5QWR2aVlJSnZ6TzZSMnZvTGFraDU5S0E?oc=5",
+   "source": "Le Monde Informatique",
    "type": "presse",
    "produits": [
     "cloud"
@@ -296,30 +320,6 @@
    "titre": "Open Bee bénéficie de la qualification SecNumCloud Clou - Orange Business",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORkUzVVQ1LVNIMnZqcnZISGpQZmNGWXVSUVp5el96RmxnLVNBSURCZ2dodnVQSFJoYUU4N0NpNkJLYWNhYVdsam5wS095YV9OVTFNS3dmX2ktRDZRcXlRWGJweFZYRFk4SG1YYnpDaW9WVDJ1aWJZejBOUDdoRnZ0QmtTeVhYRUM0T1lwdDFNd2duQkJlTlFKSkVEUTdtUnZfaC1oXzAySEd6TU91eGpCU3BnMFVNUDY0dm5tX2FaaXBhNzdtemZF?oc=5",
    "source": "Orange Business",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "bebff2afbdfb",
-   "d": "2026-12-03",
-   "titre": "Free Pro obtient la qualification SecNumCloud 3.2 de l’ANSSI pour son offre de cloud privé - DCmag",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR09ZUXJtOHJIUWI2WTdreXRyQ0d5VjN3TzN0WnYwNTIyS3RpcDUtNTkyRnhRRG02TFRNSnNHOXZ5Q3NYMm90SWdmaHVGa3phT2tEN3EtU3NiNHo0amlEU2hRSDNHeXRTZzhnanZuMUV5bE9HX2JxMTkzazhQZ3Mtc0o1VFlYRWk2NU9sMmpKSXAxUUVUN01YRjlLZnZOQ3VnUTRTekg3MG5yckE?oc=5",
-   "source": "DCmag",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "2d6c87f0fbc3",
-   "d": "2026-12-03",
-   "titre": "Gautier Cloix (H Company) : H Company mise sur le cloud souverain d'AWS - 03/12 - BFM",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQVZxblNzanFibFNEbVNleUpuNHZwODVrWEx3bzhxWmZXdnpYVE16a2FYTWJhWUhBUXM2c1ZPVS1tQXpnQkc5c1JhaHRLOHZLQTRFNEczbnd5Qkk5Vk9qcUJhYWhvRUcwd0VyU1hpeGF3QklqaWc1N29mZFNVcnN5ZldJOE1SSm1WOU9QQi0xdm5QR2E3eTlxaVZZb2t3ckZIVno0ZUtkOHRQV015S0FZcnNrbERWYXZEeVpVNXMyZHgwdHEweUc3QkJ1aEZKaVJiTHZGbEFpMzZkREdTWTR1c0lIVW9hTWVNSUlGRnBVUGJRZw?oc=5",
-   "source": "BFM",
    "type": "presse",
    "produits": [
     "cloud"
