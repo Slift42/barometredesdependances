@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T13:55+00:00",
+ "maj": "2026-12-19T13:15+00:00",
  "items": [
   {
    "id": "3637afbfadf6",
@@ -14,11 +14,11 @@
    "auto": true
   },
   {
-   "id": "00bdc2285a85",
+   "id": "5c907af9030b",
    "d": "2026-12-17",
-   "titre": "Acheter français, payer AWS : Avec Outscale, l’hyperscaler américain mise sur la distribution pour répondre aux exigences de souveraineté de ses clients - L'Usine Digitale",
-   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPc29YajNEUmpGTWlQVGV0Mm5pQmE4bnRhSUxXZlQ5MTlfbzhXcEFCUktFbnM4aDlXRlpRV3BRYVV0UXlEM0psNTJKd05Zejh6RlgyUUZmcnB5MkI5cWl6aVRienVnbC1qdktHSjVZamU4T2tvZkU3VlVKWDcwcDc2bnlaY1VDLXN2S2gwbUMzci1HU1BLd3JvRkZYVUtINi02SmJzWkJ1MEt4Z25WMzZyNlZGVnU2eldOZW5GUm4xWFlYV1RMOEZROHB6aTdSSWRGOElJdXFPVnJBWk5EcWUtOXRzWjYtNGgtTWNyWFFlay1YUEVUSUFVMWJwUGs4a1pESTJjLXBVbTJ4NU5TNDFpYUZseWs1ekpsWnVLa25PVWFWaHMtQnduMmhSS29sMmk0ZUI4Q0F3czBaUWRmb0VFU2dNa0UwSVhiSmIzNw?oc=5",
-   "source": "L'Usine Digitale",
+   "titre": "Avec Outscale, AWS met la souveraineté française dans son panier - InformatiqueNews",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQamtFYkNUeTJEeGNHZEdYQW5tWmVJYnF5eEFZZkIzczJiWktMaEQwX3M5MEt0aUN3cVJFWGF6V2FzcTUxVlZzT054eGhoVk9zNlh5TG9pTXR2V2RYSkdxXzJLSEY3YjZoT21vbGN5Njh0SnJvZkZpVDNlcmpZWDhES0VMSlRoQ0k?oc=5",
+   "source": "InformatiqueNews",
    "type": "presse",
    "produits": [
     "cloud"
@@ -26,11 +26,11 @@
    "auto": true
   },
   {
-   "id": "5c907af9030b",
+   "id": "00bdc2285a85",
    "d": "2026-12-17",
-   "titre": "Avec Outscale, AWS met la souveraineté française dans son panier - InformatiqueNews",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQamtFYkNUeTJEeGNHZEdYQW5tWmVJYnF5eEFZZkIzczJiWktMaEQwX3M5MEt0aUN3cVJFWGF6V2FzcTUxVlZzT054eGhoVk9zNlh5TG9pTXR2V2RYSkdxXzJLSEY3YjZoT21vbGN5Njh0SnJvZkZpVDNlcmpZWDhES0VMSlRoQ0k?oc=5",
-   "source": "InformatiqueNews",
+   "titre": "Acheter français, payer AWS : Avec Outscale, l’hyperscaler américain mise sur la distribution pour répondre aux exigences de souveraineté de ses clients - L'Usine Digitale",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPc29YajNEUmpGTWlQVGV0Mm5pQmE4bnRhSUxXZlQ5MTlfbzhXcEFCUktFbnM4aDlXRlpRV3BRYVV0UXlEM0psNTJKd05Zejh6RlgyUUZmcnB5MkI5cWl6aVRienVnbC1qdktHSjVZamU4T2tvZkU3VlVKWDcwcDc2bnlaY1VDLXN2S2gwbUMzci1HU1BLd3JvRkZYVUtINi02SmJzWkJ1MEt4Z25WMzZyNlZGVnU2eldOZW5GUm4xWFlYV1RMOEZROHB6aTdSSWRGOElJdXFPVnJBWk5EcWUtOXRzWjYtNGgtTWNyWFFlay1YUEVUSUFVMWJwUGs4a1pESTJjLXBVbTJ4NU5TNDFpYUZseWs1ekpsWnVLa25PVWFWaHMtQnduMmhSS29sMmk0ZUI4Q0F3czBaUWRmb0VFU2dNa0UwSVhiSmIzNw?oc=5",
+   "source": "L'Usine Digitale",
    "type": "presse",
    "produits": [
     "cloud"
@@ -147,18 +147,6 @@
    "auto": true
   },
   {
-   "id": "bd615efa7226",
-   "d": "2026-12-14",
-   "titre": "Cloud SecNumCloud : OUTSCALE sur AWS Marketplace en 2027 - lebigdata.fr",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43QlVXeXZMZUE5NzZ6bjZiZDNQZkVzMGFoc09TQ05OdERZVEdyTnR1SG9oZU9XUFhjLTZQYnYyTVZnMFcxRkdmTlN1T1ZhNlkwamlpdnVPSjRaMjB6THFDdGJrMHp5QQ?oc=5",
-   "source": "lebigdata.fr",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "9d2d1197e9f4",
    "d": "2026-12-13",
    "titre": "Interview ArkiaSuite : le cloud souverain à taille humaine, codé avec l'IA en Savoie - Clubic.com",
@@ -195,11 +183,35 @@
    "auto": true
   },
   {
+   "id": "5e4305f42ab0",
+   "d": "2026-12-11",
+   "titre": "Cloud souverain : OVHcloud intègre le processeur d’inférence Jotunn8 du français VSORA - Revue économique de France",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHZzVXp0NXlkR1dXXzFIVnM5SlR0aTg5TXpTNjhGdWtjNElybmdXQTRVbGhBQjdSNDdFVXphZjJZYjkwQnhGS1lWZjNsX1dmbExLenVuWDAzNFVPTTFlcjdxUW1ZM0ZQanRpWDdwUy1ITE93YjJCcW1xWUFWSkhKUEFad0lNanZPZm01RDdpaVlhRzJGNXB5ZHJJNDJpYWRHNnA1clRhTQ?oc=5",
+   "source": "Revue économique de France",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "da5911f2b156",
    "d": "2026-12-10",
    "titre": "Choix d’un fournisseur d’IA : la réutilisation des données inquiète deux fois plus les agents publics que le Cloud Act - Solutions-Numeriques",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObEt2Q01POE1UcC0tZk1KS3p0NFVOSzVfMGZoZjZoLTA1Vkg4QzIzd0JyRzhCZldRNGRzYldmenJUdlVTS0lVaFJiRFBRdjVEczM0MFdjNXNXQ2syZnllNUpMYkFRRTJNSGJGY0ppY0FHb2JubHRHeEdDQjJfT010WHE3QWx0cl9vTmM4R2RGWjVVUUhCcjdDeHVqWldsSm9RaHlTa1h5aHFqSHpaUm41a3F3cXBRdzhIY1RVSlZoeHhEUmZhRFdQVWRqcHdQRWR4amY0M2dtNjBwb3dvLVJqbFZ2YkdSelE?oc=5",
    "source": "Solutions-Numeriques",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "9996e3ad4bfc",
+   "d": "2026-12-10",
+   "titre": "Rahhou et l’ambassadeur américain discutent cloud souverain et superintelligence - La Nouvelle Tribune",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHYwdmRYZkp2bnZNeWo1WGlJMGljekt5TGNVYUo1bGMzWm51RjlvTnhQYm56cXAyQW5Rd0MzaWV0MVQtYi1aUGtiMzNjcG1Dd2V0bEtrZDhzZTlpaHNQTE5Mc1M4V0VJYWQxRzRMSVQ2RHIxdkYyRmVuVUR3bTRCNFpNd1dsVmRtUnVwZ2xXOXVVN3MybU93NzAyQQ?oc=5",
+   "source": "La Nouvelle Tribune",
    "type": "presse",
    "produits": [
     "cloud"
@@ -219,6 +231,18 @@
    "auto": true
   },
   {
+   "id": "1efe858959b2",
+   "d": "2026-12-09",
+   "titre": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance - ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSl8tdThjeERNTl9RYnRhSVZnZ0tTSC12dk11ckg4SjhYVmJFVmRvY2pBWEtNLUx3UHVaT0dfSG4tS25yVHZfbzZWYXlGVnotYU54V1NSOUdoM01vSFRkanVaVnM3U3ZUMUJZVnJZUE5YXy1yTTFZa3hiVDZTSmUyOUtFQWdXQWFGTDI1NzQzTW1TT0hBNTlMRk5jSWlFNWlnZk5nSUFEaWlOcGtLMHMw?oc=5",
+   "source": "ZDNET",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "ffb5a4257738",
    "d": "2026-12-09",
    "titre": "SecNumCloud : pour la rentrée, la qualification de l'Anssi s'impose comme une évidence - ZDNET",
@@ -231,11 +255,11 @@
    "auto": true
   },
   {
-   "id": "1efe858959b2",
+   "id": "b02805b21c70",
    "d": "2026-12-09",
-   "titre": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance - ZDNET",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSl8tdThjeERNTl9RYnRhSVZnZ0tTSC12dk11ckg4SjhYVmJFVmRvY2pBWEtNLUx3UHVaT0dfSG4tS25yVHZfbzZWYXlGVnotYU54V1NSOUdoM01vSFRkanVaVnM3U3ZUMUJZVnJZUE5YXy1yTTFZa3hiVDZTSmUyOUtFQWdXQWFGTDI1NzQzTW1TT0hBNTlMRk5jSWlFNWlnZk5nSUFEaWlOcGtLMHMw?oc=5",
-   "source": "ZDNET",
+   "titre": "Cloud souverain, greffons 3D... Quelles sont les six start-up couronnées par Occitanie Angels ? - La Gazette du Midi",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNW5FaFFES1gxcUdyeTJKLW45cDgya2NFT3RUSzhoZ3BDbFZnNHBjNFZocUdUdDc4SXJQTDA5WkNXWWZPNzRjQVpwekhFS2EzZlRjdEkyaEdmeXFRVF9mSGF3Z0FGSVd2aUFpM0MtX3JWNWJtWUtiUEpQN3NUMGlLM3B6aEJhQ2lxbDhENjF2UWhvdEMwNVJFUnVYdzFqLUV5cGVGcGpnWllxcXhheElMZW0xTG5sWGtZRFB3aHByVEc?oc=5",
+   "source": "La Gazette du Midi",
    "type": "presse",
    "produits": [
     "cloud"
@@ -255,11 +279,11 @@
    "auto": true
   },
   {
-   "id": "96ddf14c3d26",
+   "id": "2bc6ce52ffc4",
    "d": "2026-12-07",
-   "titre": "IBM déploie Maximo sur le cloud SecNumCloud de S3NS - ChannelBiz |",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTWRUdXFpTjNDVkFLR3Q1Z0FTajB1S3kwQmFqNWFtdGhUbGR0ell4bXhfV2t2aHVnbGcteDA5U3dNeVFpaUpOVURNdTZlME1XVGZTcm1zVURKR0ZiMW5PVUJPUnYxVmdwNXlzUVpfU0xtS2RnNE1mdFowUWh0ejQyZTNocFBPdnZWVU10bnRUejZKOG_SAZgBQVVfeXFMTkFQcW5SVGttQVJuOS1SMFMwQkdPbUVpNFEwRzN0ME9HQWRzcXRGc29jMjQtVHVjckR6VmhsNTZuX1kwcnpkMjlhMzB3bkJhTWJ1amZjSmU1eTdTRHNXNm9yeDFCY1BhNzNlWkhpbFBHZTNDZUJ6cjg2eXVhdG8wbHFmci01dEhHbFdqWm9TN0cxeEt1czJreGU?oc=5",
-   "source": "ChannelBiz |",
+   "titre": "Cloud souverain : l’État alloue 75 millions d’euros à OVHcloud, Scaleway et Cloud Temple - ChannelNews",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJrY1dlRWJNRVEyNmFPMVRFaDBIa3g4TTB1UjBnN0pZRWlQaUxDTURlYlMydEctdWNVaGMxSDE1N3V5VVBsM29ZaTZZdUVocFRGekFUbHRhT19vSkJoS2N3T1FFdXB4S0dJWmQ2aTF1Vm9reVlnNGFaaG8wVUFHY2VzQjJmbDlQTHhWaXRGb3BxNlhUeGh6NnZNTGNGSFNoX1BzN3FqY3psZHlHVFlYM29HTWNmRXBf?oc=5",
+   "source": "ChannelNews",
    "type": "presse",
    "produits": [
     "cloud"
@@ -267,11 +291,11 @@
    "auto": true
   },
   {
-   "id": "2bc6ce52ffc4",
+   "id": "96ddf14c3d26",
    "d": "2026-12-07",
-   "titre": "Cloud souverain : l’État alloue 75 millions d’euros à OVHcloud, Scaleway et Cloud Temple - ChannelNews",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJrY1dlRWJNRVEyNmFPMVRFaDBIa3g4TTB1UjBnN0pZRWlQaUxDTURlYlMydEctdWNVaGMxSDE1N3V5VVBsM29ZaTZZdUVocFRGekFUbHRhT19vSkJoS2N3T1FFdXB4S0dJWmQ2aTF1Vm9reVlnNGFaaG8wVUFHY2VzQjJmbDlQTHhWaXRGb3BxNlhUeGh6NnZNTGNGSFNoX1BzN3FqY3psZHlHVFlYM29HTWNmRXBf?oc=5",
-   "source": "ChannelNews",
+   "titre": "IBM déploie Maximo sur le cloud SecNumCloud de S3NS - ChannelBiz |",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTWRUdXFpTjNDVkFLR3Q1Z0FTajB1S3kwQmFqNWFtdGhUbGR0ell4bXhfV2t2aHVnbGcteDA5U3dNeVFpaUpOVURNdTZlME1XVGZTcm1zVURKR0ZiMW5PVUJPUnYxVmdwNXlzUVpfU0xtS2RnNE1mdFowUWh0ejQyZTNocFBPdnZWVU10bnRUejZKOG_SAZgBQVVfeXFMTkFQcW5SVGttQVJuOS1SMFMwQkdPbUVpNFEwRzN0ME9HQWRzcXRGc29jMjQtVHVjckR6VmhsNTZuX1kwcnpkMjlhMzB3bkJhTWJ1amZjSmU1eTdTRHNXNm9yeDFCY1BhNzNlWkhpbFBHZTNDZUJ6cjg2eXVhdG8wbHFmci01dEhHbFdqWm9TN0cxeEt1czJreGU?oc=5",
+   "source": "ChannelBiz |",
    "type": "presse",
    "produits": [
     "cloud"
@@ -291,35 +315,23 @@
    "auto": true
   },
   {
+   "id": "0a6c32579c3f",
+   "d": "2026-12-07",
+   "titre": "CHEOPS TECHNOLOGY mise sur HPE pour un cloud souverain multiplateforme - Yahoo Finance France",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb1IxYUFHaXNvZ3lJaEY0ZWV0a1Vua0thalVmanBySmc1V2FnaWZoT1doUlJOa2h3ZXRwUDZfbnhkcDdQWVp2ZUlrMVgxYzdIXzQzcE51RjVmVDdJSVl5dmpVLXNYR0pmY00yZ21KMEw0bkkweUZjUjQ5cW1Dck1Zd2swRW9OQ3ZNOXhGaXVaV0w?oc=5",
+   "source": "Yahoo Finance France",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "a70df66ea177",
    "d": "2026-12-07",
    "titre": "OVHcloud, Scaleway et Cloud Temple décrochent 75 millions d'euros pour bâtir le cloud souverain français - Clubic.com",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLUpYaENmc3ZmMUFLRFBNQkdCZTNDUHdibl9RX0tNMlplQUNSWVFiLTRZRHYwM2tTcWhUQ3ZKYTNpelNIWkZTWDF0V1ZNd0pqU1ZYN3pwZ2JkdFdjT2NRaS02a2lhYkJVdFcwbzZUY1BXM3NieHpqdkFJbXJwdWRKb0JLNkVLWTVJR0llMmw4WUo0WGJJSVNVX3RzTjU3Y3ZqVkJjNEN4ZVNCYmc1WVUyczRHZkJpRnQ4bnJfRFQ5eUk3dXFNSUM5R2t4VXVGWGkwbGVJYWdKUjVsS2FPLW0zcW93?oc=5",
    "source": "Clubic.com",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "ef0a51ddb03d",
-   "d": "2026-12-04",
-   "titre": "Analyser les données de capteurs industriels dans un cloud souverain : IBM rend Maximo, sa suite de maintenance prédictive, disponible sur le cloud SecNumCloud de S3NS - L'Usine Digitale",
-   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQb1ZsVXZlS1BCTFAxb0o4VnIzbS1KaWtQelVCUDVjUXhHSDFIYjlRNVlyelVmLXFzbUY4ZU11MV9Ja1pUMVJTTTF6WWlId0hFejdpSFlnWlBhZGlTLXZnQkFzQjhzNDM0MWN6aGVWNWlmU3lfMnZjekpmR1lnN1ZsREUtZEJTRXU0MnBGV1lVc25TR3ZwTFIxcS1vc2V5bjI2MUswM1BTUVhDaGtlN1JJTjlVTkFfMEI1cHRpT0F1NVd4R1BwYXQ3bDh2NlVSR3RVbVJCOXM1UWc0RXpNaFZhMWVFSWI3aklkTjdYTHd0UThxbUtwYnNZbUltNUlWdVpFT3F1QnkyamJGWHRVTlpreXhOVVNTMkwyclNPUmlqMlpTV2NmX2tMUkJhR3RoTVFpc1dUOGRXb1pMeXhSQTBTRFNHNmxMQmhHQVBMVnU3MV9xdTZ2VHhYX0hrT1dxQXlFYUE?oc=5",
-   "source": "L'Usine Digitale",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "93f7e08e0202",
-   "d": "2026-12-04",
-   "titre": "Open Bee bénéficie de la qualification SecNumCloud Clou - Orange Business",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORkUzVVQ1LVNIMnZqcnZISGpQZmNGWXVSUVp5el96RmxnLVNBSURCZ2dodnVQSFJoYUU4N0NpNkJLYWNhYVdsam5wS095YV9OVTFNS3dmX2ktRDZRcXlRWGJweFZYRFk4SG1YYnpDaW9WVDJ1aWJZejBOUDdoRnZ0QmtTeVhYRUM0T1lwdDFNd2duQkJlTlFKSkVEUTdtUnZfaC1oXzAySEd6TU91eGpCU3BnMFVNUDY0dm5tX2FaaXBhNzdtemZF?oc=5",
-   "source": "Orange Business",
    "type": "presse",
    "produits": [
     "cloud"
