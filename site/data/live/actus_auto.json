@@ -1,6 +1,30 @@
 {
- "maj": "2026-12-19T13:15+00:00",
+ "maj": "2026-12-20T13:21+00:00",
  "items": [
+  {
+   "id": "d9640e63c382",
+   "d": "2026-12-20",
+   "titre": "La Chine reprend ses exportations de gallium vers les États-Unis - Investing.com France",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUjNadWpoV2VSa0RpYTU3M1JEMDdZd1VVZDJONDlub080ZVlKR21CRjZ0Z0huSmdFcDZ1dldGNjZKTWJFSmRoME5MNFB6RXd5X2EtMEtuN0hPOHZXQy1xVTB1emhRUk5waGNtVm9pSHl3WDk0ajhPZ2h0VTZFWno0Umlpd2RmR1BrOG00RGdWU0FQYjBSV0dVNkpfRkRxTG1rbHZSTVEwTFJWempPWE9GWnNXeU8?oc=5",
+   "source": "Investing.com France",
+   "type": "presse",
+   "produits": [
+    "gallium"
+   ],
+   "auto": true
+  },
+  {
+   "id": "364941cbf852",
+   "d": "2026-12-20",
+   "titre": "Un cloud moins cher, hébergé en Europe sans répondre du Cloud Act américain : c'est possible - JeChange",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcThpUDhYTFhvWVcwNVhYc3V0Mm9kWmlLcU8wWEwtLVRPM3RfV2RnU0lLM0xoVUpsN2g3UWI5SEhqWEpSeV9IdnFzWXRVdDRZNnBhWDl6R0tFSmxCX2xCUVZLRmZPaWdlVGVoLXpjaW45QU1sVUk2aS1vX3B0SGF5VHpVZTg2YzRvX0RLZF9HYVZvMlpBcVp3X3YxU0dQS2hFRk1jcQ?oc=5",
+   "source": "JeChange",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
   {
    "id": "3637afbfadf6",
    "d": "2026-12-17",
@@ -147,6 +171,18 @@
    "auto": true
   },
   {
+   "id": "bbadf5307b63",
+   "d": "2026-12-14",
+   "titre": "FISA 702 et SecNumCloud : surveillance américaine et cloud de confiance - Revue économique de France",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nVFIzUkwwYzQ5SUhPUDhpV1JKUDRRYy1sWUZrSmIxWlR4VDNHMElubFV3QWhWRzR1T3Y5ZkVVaDN4dEtHeVNMeS1hV1J6T1FHeU5Z?oc=5",
+   "source": "Revue économique de France",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "9d2d1197e9f4",
    "d": "2026-12-13",
    "titre": "Interview ArkiaSuite : le cloud souverain à taille humaine, codé avec l'IA en Savoie - Clubic.com",
@@ -207,30 +243,6 @@
    "auto": true
   },
   {
-   "id": "9996e3ad4bfc",
-   "d": "2026-12-10",
-   "titre": "Rahhou et l’ambassadeur américain discutent cloud souverain et superintelligence - La Nouvelle Tribune",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHYwdmRYZkp2bnZNeWo1WGlJMGljekt5TGNVYUo1bGMzWm51RjlvTnhQYm56cXAyQW5Rd0MzaWV0MVQtYi1aUGtiMzNjcG1Dd2V0bEtrZDhzZTlpaHNQTE5Mc1M4V0VJYWQxRzRMSVQ2RHIxdkYyRmVuVUR3bTRCNFpNd1dsVmRtUnVwZ2xXOXVVN3MybU93NzAyQQ?oc=5",
-   "source": "La Nouvelle Tribune",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "3fda9925da9d",
-   "d": "2026-12-09",
-   "titre": "La France poursuit son inlassable croisade du cloud souverain sous le regard circonspect du secteur - Contexte",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOHBka0c4Mk51TVEwaGNvY0RyRkNlcUxKREtqQTMwbFFRSmJtdGdXcmtEa1hldGgtZW1VMUtmam1UeVNnTHpxRkxzWGZSamdNOWpsa2JRRlFjanRlVnEwWmdnX0JQRV81QTk4TGttbXdNRzAteF9Zcl9MV3NKTEZTa0oxUThjbld2TmdULXdEU1JWOERKTjlJMzRLNUV0bjEwVjJRc1JMWEk3dG14UHpGSHdneXB5Qm5VN2VIVVVxS1hNTHFGanlmN0JfR3pnQ2Q4QVhveHpWbmIyNDVqTnJ0VA?oc=5",
-   "source": "Contexte",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "1efe858959b2",
    "d": "2026-12-09",
    "titre": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance - ZDNET",
@@ -243,47 +255,11 @@
    "auto": true
   },
   {
-   "id": "ffb5a4257738",
-   "d": "2026-12-09",
-   "titre": "SecNumCloud : pour la rentrée, la qualification de l'Anssi s'impose comme une évidence - ZDNET",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRWlyc0pOR1lTSW41VnlKRTVvSlBjU1d0OU1mby1xX21jcDdwQmdJZ19fOVNxcm1fTFdjS2M3NG5OU0lhMXRVbm1fR3cybVdjQ2JmTEtraE41cEttcWM1X0p6R3FnbHdSZFpWUGRLY3J5STk3N1ItX1p5RFl6ZXA4aHQ1Ty1LWnAwZHVNQ2FjaHl0YVZtdUxBS0ZadjNZZkhiTW5tQ1BqNmJIWklrTUY3V21tNEJYZmdjVjdhTzJqaXI3UQ?oc=5",
-   "source": "ZDNET",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "b02805b21c70",
-   "d": "2026-12-09",
-   "titre": "Cloud souverain, greffons 3D... Quelles sont les six start-up couronnées par Occitanie Angels ? - La Gazette du Midi",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNW5FaFFES1gxcUdyeTJKLW45cDgya2NFT3RUSzhoZ3BDbFZnNHBjNFZocUdUdDc4SXJQTDA5WkNXWWZPNzRjQVpwekhFS2EzZlRjdEkyaEdmeXFRVF9mSGF3Z0FGSVd2aUFpM0MtX3JWNWJtWUtiUEpQN3NUMGlLM3B6aEJhQ2lxbDhENjF2UWhvdEMwNVJFUnVYdzFqLUV5cGVGcGpnWllxcXhheElMZW0xTG5sWGtZRFB3aHByVEc?oc=5",
-   "source": "La Gazette du Midi",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "05a424a0d100",
    "d": "2026-12-08",
    "titre": "Scality renforce son partenariat avec Core42 dans le cloud souverain aux Émirats - Le Monde Informatique",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUGtnN21yWk83WGdZdGstRVVMY3pSVGlFSVUwLTZlTk5SNlo1SkdLODZONDQwNGlGMXF2VkJXTVFEczFPRzBSdU5BcXdEdTlZM19ueFVXcDhkUjNaaGFyNGRGQzB2Y1F6OUJoeG02OWNyZ3pCY21WQmtQV3RoaXZFZFgtQmJkaWU1UERLYVMzeDJSWW1FdGtBWl9hS1A2QTgtWk5DbmoxdndZVjZXLXNkMEF5NWl0U3ZjZ3J5QWR2aVlJSnZ6TzZSMnZvTGFraDU5S0E?oc=5",
    "source": "Le Monde Informatique",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "2bc6ce52ffc4",
-   "d": "2026-12-07",
-   "titre": "Cloud souverain : l’État alloue 75 millions d’euros à OVHcloud, Scaleway et Cloud Temple - ChannelNews",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJrY1dlRWJNRVEyNmFPMVRFaDBIa3g4TTB1UjBnN0pZRWlQaUxDTURlYlMydEctdWNVaGMxSDE1N3V5VVBsM29ZaTZZdUVocFRGekFUbHRhT19vSkJoS2N3T1FFdXB4S0dJWmQ2aTF1Vm9reVlnNGFaaG8wVUFHY2VzQjJmbDlQTHhWaXRGb3BxNlhUeGh6NnZNTGNGSFNoX1BzN3FqY3psZHlHVFlYM29HTWNmRXBf?oc=5",
-   "source": "ChannelNews",
    "type": "presse",
    "produits": [
     "cloud"
@@ -308,6 +284,18 @@
    "titre": "Cloud Temple, OVHcloud, Scaleway : la France veut donner un coup d’accélérateur à ses champions du cloud souverain - L'Usine Digitale",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQdVVTQldlbFFyVFRYT0ZFQmNzR1ItUDNBRGZnRm8xaXd1cFlSLUFqVFRaeTdpUGl5cV8xcGdZVVV4cUVoTlBKWk9XRzlmSVBTenBxeUdCQm1TdktjMVZYQnZyalZGVi1OVWZ5UUFHZnI1Tzl0MmZQS3RKa2tNV21NWmNBVlc4cGNJY2VjSDdZaGtXSTh2WFctNHVvNVNGTlF3YmYzZ09BaWNMQW1CR29VSVI0VnhHOWJPczRBeXZVNTR0NGk0dXBsUktKMWlVbEdEQzJSUXFJMm05TGo0Z2lqYVRQeHQ2TDNyQVZJLXM4Q2NtYzZESVdwcm9lT3F1c2hjUkJ2YjZ4Sm91U3VjRnE4OXhYSzloQWZ2N0E?oc=5",
    "source": "L'Usine Digitale",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "2bc6ce52ffc4",
+   "d": "2026-12-07",
+   "titre": "Cloud souverain : l’État alloue 75 millions d’euros à OVHcloud, Scaleway et Cloud Temple - ChannelNews",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGJrY1dlRWJNRVEyNmFPMVRFaDBIa3g4TTB1UjBnN0pZRWlQaUxDTURlYlMydEctdWNVaGMxSDE1N3V5VVBsM29ZaTZZdUVocFRGekFUbHRhT19vSkJoS2N3T1FFdXB4S0dJWmQ2aTF1Vm9reVlnNGFaaG8wVUFHY2VzQjJmbDlQTHhWaXRGb3BxNlhUeGh6NnZNTGNGSFNoX1BzN3FqY3psZHlHVFlYM29HTWNmRXBf?oc=5",
+   "source": "ChannelNews",
    "type": "presse",
    "produits": [
     "cloud"
