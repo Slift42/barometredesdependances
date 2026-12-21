@@ -1,10 +1,10 @@
 {
  "source": "GIE AGSI+",
  "pays": "FR",
- "jour_gazier": "2026-12-18",
- "stock_twh": 64.6,
- "remplissage_pct": 52.1,
+ "jour_gazier": "2026-12-19",
+ "stock_twh": 65.2,
+ "remplissage_pct": 52.6,
  "conso_moyenne_twh_j": 1.0,
- "collecte": "2026-12-20T13:21:45+00:00",
+ "collecte": "2026-12-21T13:28:50+00:00",
  "url": "https://agsi.gie.eu/"
 }

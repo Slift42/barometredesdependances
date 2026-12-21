@@ -1,6 +1,18 @@
 {
- "maj": "2026-12-20T13:21+00:00",
+ "maj": "2026-12-21T13:28+00:00",
  "items": [
+  {
+   "id": "3a4477461b17",
+   "d": "2026-12-21",
+   "titre": "La Chine expédie 505 kg de gallium aux États-Unis, une première depuis 2023 - IDNFinancials",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdjJGUWk5TFJHR2RKVGU2T3p3bzg3cU82UGM4Z2ZoMVNQMW5TVjh2cllvTVJxa2FOODNsOENJQnpmekNRVVRNaUNwY0F1NHhpV1RSV0Y4eTFnS0JFSjB1Q1dUUU5VSUdNc2NlWEF5MWJCV3VwVkpsUjlWQ2g3Zjc0ZDk2cm81S0dwUG05SEdwNFpZS2stNDZ0Q0JwQ253Ri1OSlYzUy1JVEVYbHlSZTRxTEZrNGJ6b2cxLWpadmNCMVctV00ySktXWl9tWUgxZw?oc=5",
+   "source": "IDNFinancials",
+   "type": "presse",
+   "produits": [
+    "gallium"
+   ],
+   "auto": true
+  },
   {
    "id": "d9640e63c382",
    "d": "2026-12-20",
@@ -122,18 +134,6 @@
    "auto": true
   },
   {
-   "id": "9d9f0d3b5a87",
-   "d": "2026-12-15",
-   "titre": "Outscale référencé par AWS - L'Informaticien",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNUNtcmNsSElEYzZoYWF6RzRVY1lDVFppSzRBd2R3TnFSLU5qVzhHcXlLX2dtMmEtX2gxSUl4UFdXR0RNa1AyQ05iTUhXR2FEWUJBUFZXdGVQXzFIaDFKOHBuQ1BGX0xRRU9Mc3BnNWx0UDVDWkMtM2FSYU5pWWRSZ0NFQjVRT3lDbWxJ?oc=5",
-   "source": "L'Informaticien",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "f1a1a788588b",
    "d": "2026-12-14",
    "titre": "L'industrie indienne des terres rares peine à rivaliser avec la Chine. - Vietnam.vn",
@@ -195,6 +195,18 @@
    "auto": true
   },
   {
+   "id": "603317262ea1",
+   "d": "2026-12-12",
+   "titre": "Cloud Act : définition, risques et cloud souverain en France - Revue économique de France",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE82U29fcE9JQkxlQzFtdUNBazVtUlc0VUNoNkQ5bE1YczRVZV9JTmVwcGZxWEQ5ai1wMlBKb2V2SVZVYUhC?oc=5",
+   "source": "Revue économique de France",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "b56ea96071b2",
    "d": "2026-12-12",
    "titre": "Core42 et Scality consolident leur partenariat autour du cloud souverain aux Émirats - Arab News FR",
@@ -243,6 +255,18 @@
    "auto": true
   },
   {
+   "id": "3fda9925da9d",
+   "d": "2026-12-09",
+   "titre": "La France poursuit son inlassable croisade du cloud souverain sous le regard circonspect du secteur - Contexte",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOHBka0c4Mk51TVEwaGNvY0RyRkNlcUxKREtqQTMwbFFRSmJtdGdXcmtEa1hldGgtZW1VMUtmam1UeVNnTHpxRkxzWGZSamdNOWpsa2JRRlFjanRlVnEwWmdnX0JQRV81QTk4TGttbXdNRzAteF9Zcl9MV3NKTEZTa0oxUThjbld2TmdULXdEU1JWOERKTjlJMzRLNUV0bjEwVjJRc1JMWEk3dG14UHpGSHdneXB5Qm5VN2VIVVVxS1hNTHFGanlmN0JfR3pnQ2Q4QVhveHpWbmIyNDVqTnJ0VA?oc=5",
+   "source": "Contexte",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "1efe858959b2",
    "d": "2026-12-09",
    "titre": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance - ZDNET",
@@ -255,11 +279,11 @@
    "auto": true
   },
   {
-   "id": "05a424a0d100",
-   "d": "2026-12-08",
-   "titre": "Scality renforce son partenariat avec Core42 dans le cloud souverain aux Émirats - Le Monde Informatique",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUGtnN21yWk83WGdZdGstRVVMY3pSVGlFSVUwLTZlTk5SNlo1SkdLODZONDQwNGlGMXF2VkJXTVFEczFPRzBSdU5BcXdEdTlZM19ueFVXcDhkUjNaaGFyNGRGQzB2Y1F6OUJoeG02OWNyZ3pCY21WQmtQV3RoaXZFZFgtQmJkaWU1UERLYVMzeDJSWW1FdGtBWl9hS1A2QTgtWk5DbmoxdndZVjZXLXNkMEF5NWl0U3ZjZ3J5QWR2aVlJSnZ6TzZSMnZvTGFraDU5S0E?oc=5",
-   "source": "Le Monde Informatique",
+   "id": "ffb5a4257738",
+   "d": "2026-12-09",
+   "titre": "SecNumCloud : pour la rentrée, la qualification de l'Anssi s'impose comme une évidence - ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRWlyc0pOR1lTSW41VnlKRTVvSlBjU1d0OU1mby1xX21jcDdwQmdJZ19fOVNxcm1fTFdjS2M3NG5OU0lhMXRVbm1fR3cybVdjQ2JmTEtraE41cEttcWM1X0p6R3FnbHdSZFpWUGRLY3J5STk3N1ItX1p5RFl6ZXA4aHQ1Ty1LWnAwZHVNQ2FjaHl0YVZtdUxBS0ZadjNZZkhiTW5tQ1BqNmJIWklrTUY3V21tNEJYZmdjVjdhTzJqaXI3UQ?oc=5",
+   "source": "ZDNET",
    "type": "presse",
    "produits": [
     "cloud"
