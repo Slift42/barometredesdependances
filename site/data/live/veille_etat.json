@@ -1,57 +1,57 @@
 {
  "gn-terres-rares": {
   "nom": "Google Actualités : terres rares",
-  "erreurs": 0,
-  "statut": "ok",
+  "erreurs": 1,
+  "statut": "erreur : HTTP 503",
   "items": 100,
   "derniere": "2026-12-21"
  },
  "gn-metaux": {
   "nom": "Google Actualités : métaux critiques",
-  "erreurs": 0,
-  "statut": "ok",
+  "erreurs": 1,
+  "statut": "erreur : HTTP 503",
   "items": 63,
   "derniere": "2026-12-21"
  },
  "gn-medicaments": {
   "nom": "Google Actualités : pénuries de médicaments",
-  "erreurs": 0,
-  "statut": "ok",
+  "erreurs": 1,
+  "statut": "erreur : HTTP 503",
   "items": 100,
   "derniere": "2026-12-21"
  },
  "gn-energie": {
   "nom": "Google Actualités : gaz, GNL, uranium",
-  "erreurs": 0,
-  "statut": "ok",
+  "erreurs": 1,
+  "statut": "erreur : HTTP 503",
   "items": 48,
   "derniere": "2026-12-21"
  },
  "gn-puces": {
   "nom": "Google Actualités : semi-conducteurs",
-  "erreurs": 0,
-  "statut": "ok",
+  "erreurs": 1,
+  "statut": "erreur : HTTP 503",
   "items": 84,
   "derniere": "2026-12-21"
  },
  "gn-numerique": {
   "nom": "Google Actualités : cloud et souveraineté numérique",
-  "erreurs": 0,
-  "statut": "ok",
+  "erreurs": 1,
+  "statut": "erreur : HTTP 503",
   "items": 100,
   "derniere": "2026-12-21"
  },
  "gn-commerce": {
   "nom": "Google Actualités : droits de douane UE",
-  "erreurs": 0,
-  "statut": "ok",
+  "erreurs": 1,
+  "statut": "erreur : HTTP 503",
   "items": 100,
   "derniere": "2026-12-21"
  },
  "gn-defense": {
   "nom": "Google Actualités : munitions et industrie de défense",
-  "erreurs": 0,
-  "statut": "ok",
+  "erreurs": 1,
+  "statut": "erreur : HTTP 503",
   "items": 63,
   "derniere": "2026-12-21"
  },
