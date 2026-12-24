@@ -1,6 +1,120 @@
 {
- "maj": "2026-12-23T14:54+00:00",
+ "maj": "2026-12-24T14:51+00:00",
  "items": [
+  {
+   "id": "4746cd7a6c34",
+   "d": "2026-12-24",
+   "titre": "Terres rares : la Chine menace de couper le robinet face aux États-Unis, les puces et l'IA menacées - Génération NT",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUh6YmRYOVRXRzk3RFhJT0lweUxyazlibzRWRXBsQTRrWW50dzVNdWNFdW4zbjQwaFo5ek5EWE1hVkF6VVV0YVJJMkh1bHpCX1dCUnpSeFJUdjA3Uk9uZGxMTTVvbFBZMFptY2dHMkotRTI4UEtudzY1c1NmQ1BNQlltWjIyMFJnSXFXcFI1eTF3M3BiRTZ5Y0ln0gGfAUFVX3lxTFBVV2tBREtYa3ZPS2pBZjlwbER6aWZVSFRtUUs0SUVUd3BEcmM3TmdJbFNOWkM5U1B5NFJiRm91V2diRktxVFZTTktsS3Y2aUFyNzAzMU9SdDhwSjhEdjhlMm9YTU5mOFFsN0hPckxwLXFHQ0l6b0xSUlVrNERRZXNnU204a2FLTm5GMHRndWxUbk8yaUhKNkdOMEtTNkZzNA?oc=5",
+   "source": "Génération NT",
+   "type": "presse",
+   "produits": [
+    "puces-matures",
+    "tr-legeres",
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
+  {
+   "id": "f5230241358d",
+   "d": "2026-12-24",
+   "titre": "La Chine envisagerait d’interdire les exportations de terres rares, tandis que Trump doute du projet de loi sur les puces d’IA - Forbes Belgique",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45eG5TVHI3SDJsMVlzTmhUSUhNdHE5LUlMTEFBdkFWWjdWUDA5SXJCY050aGc3VXdqbGRoZ1BUbHpBWHhTaG9VaWsyZkhGN1g4UWQycmdMSmNObkdVZmhVVm5Pb08yLU9xRktIUmp3?oc=5",
+   "source": "Forbes Belgique",
+   "type": "presse",
+   "produits": [
+    "puces-matures",
+    "tr-legeres",
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
+  {
+   "id": "1a9d04db63dc",
+   "d": "2026-12-24",
+   "titre": "En riposte aux États-Unis, la Chine envisage de restreindre les exportations de terres rares - IDNFinancials",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaHpMek1jSDV4clY0bm5ZalhJcEQ2VGlMX2d3SkVPb0d2WktfdHJZejFyNVhqd0tfTXU4cDRJR1dBZk5od0lpM3BRMWZaVV9mbUYzaVRNV3o5Y3hnUU5meVVleTNzN3N3V05KS1NyeFluVkFEM2dkVGhTVEtLLU1DWmphOHl6bm5PSXNQWlFvVXRuYV92TER3NjdzQkNzZG90amFyLV8ydjJvMS1FS3B6cFpvRzdpUnVHTFI4cnZNN2plVlNOVFlCaEw2R2FyWTdYbjRYdnJEOA?oc=5",
+   "source": "IDNFinancials",
+   "type": "presse",
+   "produits": [
+    "tr-legeres",
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
+  {
+   "id": "d66ab66a91e1",
+   "d": "2026-12-24",
+   "titre": "Terres rares : un embargo chinois ? Les actions exposées - Admirals",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc3RUZ1cxY2dQcWtGek9hdy12ZHVSWEt1WGpXREsxZ1ZSMWZzQlk5eF9yeFVvNkctS1NnMjRqV1Y5djVsb3dXdGZaRWFUUzZBeXNvUXo3cXh4QWlhVEh2WDFpdGtCOGpXcjNhM1Y5NVNwRThoNkxoRXBwMTBoeHZyN1VEaXpkS0NORkVTSVhJN2EzZDIyZXlHV1NPVzZFdjRBYTFJNlZ3a2haeXE4?oc=5",
+   "source": "Admirals",
+   "type": "presse",
+   "produits": [
+    "tr-legeres",
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
+  {
+   "id": "a998e61b395d",
+   "d": "2026-12-24",
+   "titre": "USA Rare Earth Soars 19% as China Weighs Rare Earth Export Ban Over U.S. Chip Bill - TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNHBiaXYtRXB6X0htYXlnajVyOXAwVUJBclJhdGJvaUxBYU91Q2JrNG1UUVZDUVpzd0hHMWgwSURKc3hvZXRUUk8tQlBMN1l2clBLc09xckc5eGNGRzRWLTRlWHFScFdaanFoRTZBVzM1d1V0Rnp5MWJBU0R0WFl1c193aHhRakpXYW9FQVIwZTY3SnlEZ1NLVEFBNHp3WDZ6TTF2bUtsZXlhTXVSU0E?oc=5",
+   "source": "TIKR.com",
+   "type": "presse",
+   "produits": [
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
+  {
+   "id": "c962d8e95cfb",
+   "d": "2026-12-24",
+   "titre": "La Chine inflige une amende de 519 millions de yuans à deux entreprises japonaises pour exportations de gallium - IDNFinancials",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVFdIT1RuUUNReDJDRjJrSjBaaWFER00xeHkzNkVwUXkzWFZ1c3F3V09Ba0Z3b19nRl9wVmUyYVlfRVE4azN2bkZ6ME9DbmFldjhFWXZOUURkaFF4LVpGUmVDRjV5Z0FGOXlYd1gwSHJIaHloNVg0WnpfSlVJRVhXM1JyTnM1Y01UY2VmekRnWWRsUXN4d3pBeEt4ZUZFUmFRMGZpVGxlS21IMVBJOHIzLTJpS3BTREhLMXU4UGNRb0xFeG91MWZ5NThGOENURXhBTTY4ZkYydDJNT19XNjRrVVFfR3dlaFNXUHBYS21mdFhsUQ?oc=5",
+   "source": "IDNFinancials",
+   "type": "presse",
+   "produits": [
+    "gallium"
+   ],
+   "auto": true
+  },
+  {
+   "id": "2ba5bf7d0136",
+   "d": "2026-12-24",
+   "titre": "SecNumCloud et C5 sont un « pis-aller » qui fragmente l’Europe, dit le Cigref - ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdFpMRUJrR0JJOGRjU0EzZFZoeG16MS1OTDdRbjhoSm0taVc5QWtoZWhMSWswbEtWd3B4WDBBbDZrZEhfcm9QM0Z5TXZFamhXR195bVh1YmhSVnBXdWxkaTIxdWF3NWZad05kb2JubGVJOWR5LUowQmZwcVA3dzl0WHRxcm5kTkpjUkVTUGR6ZnJPSmRpSjBHVGtfRklRYjdQMTdZX09RTS1aR2xiTjYxMHdmQTR1YXpmdUxqVDExYW9uLUNyd1JmcQ?oc=5",
+   "source": "ZDNET",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "305dfac6643c",
+   "d": "2026-12-24",
+   "titre": "ZDNET Morning 24/12/2026 : Une échéance importante pour Copilot au 31 décembre, AWS intègre les offres SecNumCloud d'Outscale, GPT 6.3 Astra vs. votre déchiqueteur de documents,.... - ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPWnB6SkI1Mk1ETGJ5TFdpb1Z3ek9oeF9vcUJmRlBsM2pSekpWTTdzeDBCMk1WNktnS2RLampNdktRcmhmRTg3TkVUeGdRMkRpbmt6T3hyMktZMThBa2VZUUxCeWJKWXN5TU5CLTlDbFVXa1c1LVVZQUtrOXVOc1l3ZWlTMlN4Um1sb3VWaW5mQUdxVEIyclBsZkwyYVlRRFU0U3dLaDVxVXBTRnF6endNZlNIc3UxcktiWno5ZzduNGQ5R2trSjBsYjI5a0llMURiS2FqZkdBcnZNLUxhWWphMTdrZ29xOWJPTDdjN0tKMEQzNF9fa3dHcU45MV9BUTBCUnlqTTZWSEZhYndtRVRNTThESUJ2N1JMbTdaeGJDeG1icTlRSVNPQ3ZnSTZxRDlrVDAyRHp1YUk?oc=5",
+   "source": "ZDNET",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "5e24663dcc48",
+   "d": "2026-12-24",
+   "titre": "Chine-États-Unis : trêve prolongée, Pékin menace sur les puces - La Télé",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOS14NFZzVmE2M3pCTlJtZktvWGF5ZWFtR1B0WEt5enZKaHlSYmhlaVF1OGJYcWRFaTNCZnVZSlN2RVZubnZYaFRJX3NOT0tNX0VxVWE1ZDVlZVBDQmFZTjdHZjVJMlR6Vnp1Ymp4bDZlcTBQN1QtdVJPVUZPTGV1LWVGQm9nczlDdVhMeEx4YWVHRDR2WEE?oc=5",
+   "source": "La Télé",
+   "type": "presse",
+   "produits": [
+    "puces-matures"
+   ],
+   "auto": true
+  },
   {
    "id": "2be63badc22e",
    "d": "2026-12-23",
@@ -29,6 +143,32 @@
    "auto": true
   },
   {
+   "id": "4525f6211eb9",
+   "d": "2026-12-23",
+   "titre": "Pourquoi les actions terres rares progressent-elles aujourd’hui ? La Chine envisage un embargo sur les exportations - FinanceFeeds",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTS05cDRhWml2RHhEaDg3aEZNOU5aMl9Dc2h2VGZhdmtFVkhrTVJMVmt3U3FUMEMzOXdWa3pTSlZzVld2aXhYRlZFSG9NX3RsN0kzLXM4cE9JczNtYlZpYTdQbWZvREJ2aDl3c21QMzNCRjVNVVFlcG5MRUl1YWt1b0FB?oc=5",
+   "source": "FinanceFeeds",
+   "type": "presse",
+   "produits": [
+    "tr-legeres",
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
+  {
+   "id": "c5e522c9cdcc",
+   "d": "2026-12-23",
+   "titre": "La Chine envisage un embargo sur les terres rares. Pourquoi les mines américaines ne suffisent-elles pas ? - Économie Matin",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRHR4aktMN0U1MjdaZVdjc2lVaU5wSExjSW1iSTc5X1lkX1V3STNsei1TRGdoZW1ldTlEZ2tOOHZBamI2WGhWUlBEVjRkb0M1Rk1XcE9Xcjh4dVZMSDVoTjFUQ3paVDIyeGlmc3o2OTVhU1FheGMwYklOdG9VeWlQbzJrcGcyX0U?oc=5",
+   "source": "Économie Matin",
+   "type": "presse",
+   "produits": [
+    "tr-legeres",
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
+  {
    "id": "4d46cc6872c4",
    "d": "2026-12-23",
    "titre": "La Chine envisage d’interdire les exportations de terres rares en représailles aux États-Unis - Investing.com France",
@@ -36,6 +176,20 @@
    "source": "Investing.com France",
    "type": "presse",
    "produits": [
+    "tr-legeres",
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
+  {
+   "id": "281d4a07f357",
+   "d": "2026-12-23",
+   "titre": "La Chine envisage une interdiction des exportations de terres rares en réponse au projet de loi américain sur les puces - Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzZZSy1kbkVPZWZoYThKN0JpX29XaU42MVVQTXlyWVVxdks4UXpZNDBiYzFET3ZiWW1LSy1nU1AxdVFrOVFzRDRtelZwdmxDVGZNZGJsUzRRNlFaSVVWUlV3QnBaX2FoWXVlX2sybUF2UHcyUGlYSlI0NnFLY1duVA?oc=5",
+   "source": "Cryptopolitan",
+   "type": "presse",
+   "produits": [
+    "puces-matures",
     "tr-legeres",
     "tr-lourdes"
    ],
@@ -56,6 +210,19 @@
    "auto": true
   },
   {
+   "id": "03dd201e6389",
+   "d": "2026-12-23",
+   "titre": "USAR bondit alors que la Chine envisage d’interdire les exportations de terres rares - Investing.com France",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZnhHa0U1OU85YXlFZDZsVVNBQVFmM1VMYkhIQlRRb04zb0NBTllQMTJCQnM0X2hoTWI0QzctWmZDNXRoVGhDeXlXN0tva2wzZ1gxYlUxS20teDN3bEhhRDJ5WnliLVdDMzhueVNpZmpXYlVPZ3RnM04tckNOaWItRUVNcnQ2WjB2ZlFBaTNPTW5iV2l5OHg3Qk9RX1hUSDRzc2JLTmpsTnNTZVdGaUpaMTRCcm1WbFVzc2ttTTF2d1NTc2F6RjZfYm9INlQ0d0tXZ1JwdEJR?oc=5",
+   "source": "Investing.com France",
+   "type": "presse",
+   "produits": [
+    "tr-legeres",
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
+  {
    "id": "0427c1a68522",
    "d": "2026-12-23",
    "titre": "Les exportations chinoises de gallium vers les États-Unis reprennent, les aimants en terres rares en hausse de 20 - IDNFinancials",
@@ -70,11 +237,23 @@
    "auto": true
   },
   {
-   "id": "c5e522c9cdcc",
+   "id": "1feba5d64bd4",
    "d": "2026-12-23",
-   "titre": "La Chine envisage un embargo sur les terres rares. Pourquoi les mines américaines ne suffisent-elles pas ? - Économie Matin",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRHR4aktMN0U1MjdaZVdjc2lVaU5wSExjSW1iSTc5X1lkX1V3STNsei1TRGdoZW1ldTlEZ2tOOHZBamI2WGhWUlBEVjRkb0M1Rk1XcE9Xcjh4dVZMSDVoTjFUQ3paVDIyeGlmc3o2OTVhU1FheGMwYklOdG9VeWlQbzJrcGcyX0U?oc=5",
-   "source": "Économie Matin",
+   "titre": "Les États-Unis et la Chine prolongent la trêve commerciale jusqu'en juillet 2027, tandis que Trump examine un projet de loi sur les exportations de puces IA - Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPekkwUGxOR2NBRnpYUHRpc3RHNDB0bVNDM3NHdG1YY3RMbVpBaGxIcnd5eUlMcmlxZE1FNG1kZlM1T240QXAyV1NNVlU4Qi1FbENGTjFtRjc1NDFBUEV2M3VkWlJlTnBPYk9obFhKUzdYMUFjZHRWekFXbEJ2ZDJSdFNGaXZaYWQ0VEVLVTB5d2hsTS1abF9tT3pXb3JUTFJnRm9iRmxHdlVfUXV4ZjJyeGlOS3k?oc=5",
+   "source": "Cryptopolitan",
+   "type": "presse",
+   "produits": [
+    "puces-matures"
+   ],
+   "auto": true
+  },
+  {
+   "id": "3fb96f7e0d18",
+   "d": "2026-12-23",
+   "titre": "La Chine envisage de restreindre ses exportations de terres rares en représailles à la législation américaine sur les semi-conducteurs - Reuters - www.tmgm.com",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaVBwaDdtX1R3bHlaREp6eUtDT3ZzX2xwSDU2ZXRZWHZlbEJCSVFRbkJIVkl6SE4yX1A0YTdyUDlhUEZybFVUcDR0a3BFSGphT0ZENWVKVUxKZmZWYXBmUmtFYmtyU1JZOGVRVE1uU2lxdGt2Zm9EV3BQUlV4NmR3b0xrYVlYSXNNVnZNeG1BUTVtSUU1T3ZkZjZHbS1lTWdGMnpuU2tLcW9ua3lXVG15cTd5eTRjTHREMGFkMW5TWGdvNS16VXdtaGY4Q0pzMDVhcW1zNVNsUTJYWnhEenkybGlYSQ?oc=5",
+   "source": "www.tmgm.com",
    "type": "presse",
    "produits": [
     "tr-legeres",
@@ -95,10 +274,46 @@
    "auto": true
   },
   {
+   "id": "4a9e6a12c14b",
+   "d": "2026-12-23",
+   "titre": "La Chine a infligé une amende de plus de 77 millions de dollars à deux entreprises japonaises pour exportation illégale de gallium métallique. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ09kVU9Ic0dDRFBEVUh3elFoUmhoa2wtNk9XYUltMGZRSnVDX3ZNUW9SVGtRYnB5a1BkdkJsdldENE0zZTZhNlYtTFprbHhva0x5N2c1UDZ6TndHSzV2UENac2JUd1AxTk4ycDF5cE5DemRmU3RPdlB2d0c1Sjh3S0E4YnhhN0VWZTJCV2dzanRLQk5ZdGMxcVFmbUR0cW1uY0pYR28zc09aWDQ5aW51dTFhaHVLY28?oc=5",
+   "source": "Vietnam.vn",
+   "type": "presse",
+   "produits": [
+    "gallium"
+   ],
+   "auto": true
+  },
+  {
+   "id": "b19b49021189",
+   "d": "2026-12-23",
+   "titre": "Siimply.cloud, le cloud français qui protège les fichiers des TPE du Cloud Act - JDN",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd01xc2pzeFNOYzNhZkt6Yl81dHpCSDRXMTFYU3VieFpIc2dDaXlOMW1DV0t5b1gxdlBxTEFmT0VWX3JoSFZ1YXc1RzdSdW1xcXlhLUp1SUpzNG5mcFAxV2xfVWdJeFdMNzNGNWdjMFBMZi1hdXQ0M0RZN09QaUZ3a0pwRmVuS1NzSG5OT0IzdkkwcHFNbTJZSmxyd2FtZTBxa05NTm5aUGNMZTBZTjI5UzROTTN3NDJTdEJHNEt3?oc=5",
+   "source": "JDN",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
    "id": "526c862dd96f",
    "d": "2026-12-23",
    "titre": "Faute de SecNumCloud, AWS contourne le verrou français avec Outscale - ZDNET",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU0F1NFQ4aFgyTUNhSXpOQXZ2MHZWTGlCS2g1ZVBwYXpoc0ZaVklMZnUyVFh2YURDbVV1Tm1mdnNGQjNuQmQxalVVV1dkVUZqQXItYnN5TzBBY1VXaTZPcDZvSmZqaFZmN29CQk1icGxVY29KZkgydUtEc1h1YzZmOVVhZEh2ZUtPWkNJWjdKVE5VdU1TTzF6RjJFdmxVYTdxS2o1RmhVeEJkVElYV0ln?oc=5",
+   "source": "ZDNET",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "5735c51879cd",
+   "d": "2026-12-23",
+   "titre": "IA souveraine : Cohere absorbe Aleph Alpha mais reste flou sur le maintien des modèles allemands et SecNumCloud - ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZDlNVlVmX01qR0owN0J5Vk1uRTg5LUJZTU5xSFZEUWtVcFQ5YWV5TGVsRmZIR19rOWNzdGh1eFFjNXdQaUFUdXlsZTFFcDJCd3RTRFpxd1JaOU5aS3NvazdveFItOGliN1o3XzlFOEVrclg1eWNEM0twRFMtTGZjbTNEcHJtNEFDTVZHUnZoenpMcmlhY1RhU2Z3QVJtZG9fN1RwdUpCWUduT2ZOeHQ4UUE2d19TVWZJUmE1WDZIb1Zlb0pxSWc?oc=5",
    "source": "ZDNET",
    "type": "presse",
    "produits": [
@@ -112,6 +327,18 @@
    "titre": "En 2027, les offres SecNumCloud du Français OUTSCALE rejoindront la marketplace de l’Américain AWS - Le Mag IT",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObW54U3BoVHM0Si1WMVoxXzg0d1ljS0Z6WjVMVEMyMXNsaEotSHZSeUhZcjFXZ3Z0T3p5dkJxSjFvdWlSeWpCZUZ0akJBLXZEZUNUcnlTdnlQaUxnWEJIUmJTOTZPNVhoazhqTmdhUnlteElHbzFuNFFyQXRfd2x0TTVySFN5RXhKNlh4TzBsc21lcnVQcDVNOTVPQ09CSXZsb014a1BSVklNR0RrS0hjRm84SzlXZHhwR25oNmRIQnVrT21WZVBheUxCcldVY3djdjA1czRINA?oc=5",
    "source": "Le Mag IT",
+   "type": "presse",
+   "produits": [
+    "cloud"
+   ],
+   "auto": true
+  },
+  {
+   "id": "8145e9dbf598",
+   "d": "2026-12-22",
+   "titre": "Cloud souverain , faut-il attendre le CADA ? - incyber news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0Q3lUT0VFTjU3MVd5dUVPLUdOTnFKWUlqOUxrV3lydU9nd3ZGYV9tNVB3eG84eTJrS190bnlkeFh6dWlIVXVuNU43c1FXQ29JQnk5YVdVLURmZlVqeW83Y3lVaVhtTUdfYmF2d2E5TG5lOUg3MmlOQg?oc=5",
+   "source": "incyber news",
    "type": "presse",
    "produits": [
     "cloud"
@@ -335,18 +562,6 @@
    "auto": true
   },
   {
-   "id": "bbadf5307b63",
-   "d": "2026-12-14",
-   "titre": "FISA 702 et SecNumCloud : surveillance américaine et cloud de confiance - Revue économique de France",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nVFIzUkwwYzQ5SUhPUDhpV1JKUDRRYy1sWUZrSmIxWlR4VDNHMElubFV3QWhWRzR1T3Y5ZkVVaDN4dEtHeVNMeS1hV1J6T1FHeU5Z?oc=5",
-   "source": "Revue économique de France",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "fe0786cb7912",
    "d": "2026-12-14",
    "titre": "Cloud souverain : Core42 renforce son partenariat avec le français Scality aux Émirats - Lepetitjournal.com",
@@ -412,66 +627,6 @@
    "titre": "Choix d’un fournisseur d’IA : la réutilisation des données inquiète deux fois plus les agents publics que le Cloud Act - Solutions-Numeriques",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObEt2Q01POE1UcC0tZk1KS3p0NFVOSzVfMGZoZjZoLTA1Vkg4QzIzd0JyRzhCZldRNGRzYldmenJUdlVTS0lVaFJiRFBRdjVEczM0MFdjNXNXQ2syZnllNUpMYkFRRTJNSGJGY0ppY0FHb2JubHRHeEdDQjJfT010WHE3QWx0cl9vTmM4R2RGWjVVUUhCcjdDeHVqWldsSm9RaHlTa1h5aHFqSHpaUm41a3F3cXBRdzhIY1RVSlZoeHhEUmZhRFdQVWRqcHdQRWR4amY0M2dtNjBwb3dvLVJqbFZ2YkdSelE?oc=5",
    "source": "Solutions-Numeriques",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "3fda9925da9d",
-   "d": "2026-12-09",
-   "titre": "La France poursuit son inlassable croisade du cloud souverain sous le regard circonspect du secteur - Contexte",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOHBka0c4Mk51TVEwaGNvY0RyRkNlcUxKREtqQTMwbFFRSmJtdGdXcmtEa1hldGgtZW1VMUtmam1UeVNnTHpxRkxzWGZSamdNOWpsa2JRRlFjanRlVnEwWmdnX0JQRV81QTk4TGttbXdNRzAteF9Zcl9MV3NKTEZTa0oxUThjbld2TmdULXdEU1JWOERKTjlJMzRLNUV0bjEwVjJRc1JMWEk3dG14UHpGSHdneXB5Qm5VN2VIVVVxS1hNTHFGanlmN0JfR3pnQ2Q4QVhveHpWbmIyNDVqTnJ0VA?oc=5",
-   "source": "Contexte",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "e3a7f37e4e4c",
-   "d": "2026-12-09",
-   "titre": "Free Pro s’invite sur la scène du cloud souverain - ITforBusiness.fr",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYVpQQmVNc3l6VjZ5M1R0OEFQS1Ftc09NejUxUS1CZ2NXaWxDb001VE45V2RaQklZTWhrTVpFT051eXpfODlBa29hSlhlSnpkNkUxRHNaVUF5TkVWQi1BTHV0em42MTRYcld1NW4xMGpZTzIta2dYYUxZQUhJczBKWmViSFJFOHhkUzRCSQ?oc=5",
-   "source": "ITforBusiness.fr",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "1efe858959b2",
-   "d": "2026-12-09",
-   "titre": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance - ZDNET",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSl8tdThjeERNTl9RYnRhSVZnZ0tTSC12dk11ckg4SjhYVmJFVmRvY2pBWEtNLUx3UHVaT0dfSG4tS25yVHZfbzZWYXlGVnotYU54V1NSOUdoM01vSFRkanVaVnM3U3ZUMUJZVnJZUE5YXy1yTTFZa3hiVDZTSmUyOUtFQWdXQWFGTDI1NzQzTW1TT0hBNTlMRk5jSWlFNWlnZk5nSUFEaWlOcGtLMHMw?oc=5",
-   "source": "ZDNET",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "ffb5a4257738",
-   "d": "2026-12-09",
-   "titre": "SecNumCloud : pour la rentrée, la qualification de l'Anssi s'impose comme une évidence - ZDNET",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRWlyc0pOR1lTSW41VnlKRTVvSlBjU1d0OU1mby1xX21jcDdwQmdJZ19fOVNxcm1fTFdjS2M3NG5OU0lhMXRVbm1fR3cybVdjQ2JmTEtraE41cEttcWM1X0p6R3FnbHdSZFpWUGRLY3J5STk3N1ItX1p5RFl6ZXA4aHQ1Ty1LWnAwZHVNQ2FjaHl0YVZtdUxBS0ZadjNZZkhiTW5tQ1BqNmJIWklrTUY3V21tNEJYZmdjVjdhTzJqaXI3UQ?oc=5",
-   "source": "ZDNET",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "d69a3b54a304",
-   "d": "2026-12-09",
-   "titre": "Atos et Scaleway s’allient pour industrialiser le cloud souverain par l’IA - ZDNET",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSGlJdVJ5ZHpGTE40VG1ncDJ6QzQ1MUs0OGNRZHZKMFRDOGpfWEJZSFpJVGRvNnpZendhRkVqRFk1b09keWwwYS04ak1zbFlSZTlaVC1keXZ0VVdhVE1iMW5WRmRwdktrOXc0MTk0OGd4ZW5TUUUxcjVfRGplNnkxVjRaWkhPNW12TUprekJiemNwX2ZFTW5MeV9zWlF5c2pOU3BpSnVqcUM3VWxrZjlSNUp5bG5pQQ?oc=5",
-   "source": "ZDNET",
    "type": "presse",
    "produits": [
     "cloud"
