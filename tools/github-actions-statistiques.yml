@@ -1,0 +1,45 @@
+name: Statistiques d'audience
+
+# Chaque nuit : lit les journaux bruts de l'hébergement OVHcloud et met à jour le tableau de bord /admin.
+# Le fichier stats.json reste sur le serveur : il n'entre jamais dans le dépôt.
+# Secrets : OVH_SFTP_HOST, OVH_SFTP_USER, OVH_SFTP_PASSWORD, OVH_LOGS_USER, OVH_LOGS_PASSWORD.
+# Variable : OVH_LOGS_URL (modèle d'adresse du journal, voir DEMARRAGE.md).
+
+on:
+  schedule:
+    - cron: "35 4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: statistiques
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    if: vars.PUBLICATION == 'oui' && vars.OVH_LOGS_URL != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HOTE: ${{ secrets.OVH_SFTP_HOST }}
+      UTIL: ${{ secrets.OVH_SFTP_USER }}
+      MDP: ${{ secrets.OVH_SFTP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+      - name: Récupérer l'historique sur le serveur
+        run: |
+          mkdir -p build-stats
+          lftp -u "$UTIL,$MDP" "sftp://$HOTE" -e "set sftp:auto-confirm yes; get -O build-stats www/admin/stats.json; bye" || echo "Pas encore d'historique : il sera créé."
+      - name: Lire les journaux et compter
+        env:
+          OVH_LOGS_URL: ${{ vars.OVH_LOGS_URL }}
+          OVH_LOGS_USER: ${{ secrets.OVH_LOGS_USER }}
+          OVH_LOGS_PASSWORD: ${{ secrets.OVH_LOGS_PASSWORD }}
+          STATS_FICHIER: build-stats/stats.json
+        run: python3 collectors/stats_ovh.py
+      - name: Renvoyer le tableau de bord à jour
+        run: lftp -u "$UTIL,$MDP" "sftp://$HOTE" -e "set sftp:auto-confirm yes; put -O www/admin build-stats/stats.json; bye"

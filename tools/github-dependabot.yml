@@ -1,0 +1,7 @@
+# Met à jour automatiquement les briques des robots GitHub (actions/checkout, etc.), par demande de modification.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

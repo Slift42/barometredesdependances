@@ -5880,6 +5880,15 @@
      "Danemark"
     ],
     "txt": "Ces administrations migrent déjà hors des logiciels américains (Schleswig-Holstein, ministère danois du numérique). Nous pouvons mutualiser les migrations et les équipes."
+   },
+   {
+    "type": "commun",
+    "pays": [
+     "Allemagne",
+     "Pays-Bas",
+     "Italie"
+    ],
+    "txt": "Les logiciels libres qui font tourner les clouds peuvent être entretenus par un fonds public européen, comme le fait déjà l'Allemagne avec son fonds pour les technologies souveraines."
    }
   ],
   "pourquoi": "Un service en ligne se coupe à distance, en une seconde. D'où 0 jour. La France verse chaque année 54 milliards d'euros aux fournisseurs américains de cloud et de logiciels, et le droit américain s'applique à ces données même hébergées en Europe. En 2025, Washington a sanctionné des juges de la Cour pénale internationale, dont un Français, privé du jour au lendemain de ses comptes et de ses moyens de paiement. Le levier n'est plus théorique.",
@@ -5962,12 +5971,13 @@
   "m": "rever",
   "al": [
    {
-    "type": "codependance",
+    "type": "commun",
     "pays": [
      "Allemagne",
-     "Pays-Bas"
+     "Pays-Bas",
+     "Italie"
     ],
-    "txt": "La Suite numérique française et l'openDesk allemand sont déjà développés en commun. Ils peuvent devenir le standard des administrations européennes."
+    "txt": "La Suite numérique française et l'openDesk allemand sont déjà développés en commun. Ils peuvent devenir un seul standard libre pour les administrations européennes, porté par le consortium des communs numériques."
    }
   ],
   "pourquoi": "Messagerie, traitement de texte, documents partagés : tout passe par des suites américaines, coupables à distance. 0 jour. Visée par des sanctions de Washington, la Cour pénale internationale a tiré la leçon. Elle a annoncé en octobre 2025 quitter Microsoft Office pour la suite européenne openDesk : « nous devons réduire les dépendances », a expliqué son greffier.",
@@ -6038,12 +6048,12 @@
   ],
   "al": [
    {
-    "type": "codependance",
+    "type": "commun",
     "pays": [
      "Allemagne",
      "Danemark"
     ],
-    "txt": "Les États européens peuvent mutualiser une distribution Linux publique, sur le modèle de la Gendarmerie."
+    "txt": "Les États européens peuvent entretenir ensemble une distribution Linux publique, comme le Schleswig-Holstein qui la teste sur ses postes."
    }
   ],
   "gens": "L'ordinateur de l'école et celui du ministère tournent sous Windows.",
@@ -6107,7 +6117,7 @@
   ],
   "al": [
    {
-    "type": "redondance",
+    "type": "commun",
     "pays": [
      "Allemagne",
      "Finlande"
@@ -6177,7 +6187,7 @@
     "txt": "Les usages publics et critiques doivent passer à des modèles européens, avec une obligation de portabilité."
    },
    {
-    "type": "codependance",
+    "type": "commun",
     "pays": [
      "Inde",
      "Brésil"
@@ -6248,6 +6258,13 @@
      "Allemagne"
     ],
     "txt": "La commande publique des opérateurs vitaux doit être réservée aux produits qualifiés par l'ANSSI."
+   },
+   {
+    "type": "commun",
+    "pays": [
+     "Allemagne"
+    ],
+    "txt": "La France peut financer l'audit et la correction des failles des logiciels libres critiques, comme l'Allemagne le fait déjà."
    }
   ],
   "gens": "Ces outils protègent les hôpitaux des attaques informatiques.",
@@ -6343,7 +6360,7 @@
   ],
   "al": [
    {
-    "type": "redondance",
+    "type": "commun",
     "pays": [
      "Italie",
      "Allemagne"
@@ -6616,7 +6633,7 @@
   ],
   "al": [
    {
-    "type": "redondance",
+    "type": "commun",
     "pays": [
      "Allemagne",
      "Pays-Bas"
@@ -6685,11 +6702,11 @@
   ],
   "al": [
    {
-    "type": "redondance",
+    "type": "commun",
     "pays": [
      "Europe"
     ],
-    "txt": "L'Europe peut ouvrir ses données cartographiques publiques, sur le modèle de l'IGN."
+    "txt": "L'Europe peut ouvrir ses données cartographiques publiques, sur le modèle de l'IGN, et contribuer à OpenStreetMap, la carte libre que les services publics utilisent déjà."
    }
   ],
   "gens": "Le GPS de votre voiture s'appuie sur Galileo, la carte souvent sur Google.",
@@ -6744,7 +6761,7 @@
   ],
   "al": [
    {
-    "type": "redondance",
+    "type": "commun",
     "pays": [
      "Allemagne"
     ],

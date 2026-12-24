@@ -4,7 +4,7 @@
 (function () {
 "use strict";
 const INF = Infinity;
-const FILES = ["meta", "produits", "matrice", "atouts", "sources", "propositions", "bibliographie", "kii", "europe", "allies", "strategies", "chaines", "actus", "echeances", "zoom_armees", "carte", "partenaires", "pays"];
+const FILES = ["meta", "produits", "matrice", "atouts", "sources", "propositions", "bibliographie", "kii", "europe", "allies", "strategies", "chaines", "actus", "echeances", "zoom_armees", "carte", "partenaires", "pays", "communs"];
 const LIVE = ["gaz", "electricite", "actus_auto", "veille_etat", "sources_etat"];
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const $ = id => document.getElementById(id);
@@ -242,6 +242,8 @@ function init(D) {
     afrique: ["Comment nous calculons la part de l'Afrique", `<p>Nous additionnons les parts des pays africains détaillés par la source, la même année. Les « autres pays » que la source ne détaille pas ne sont rattachés à aucun continent : la part africaine est donc un minimum.</p><p>Le point indique la part de l'Afrique dans les réserves mondiales, quand la source les publie pays par pays.</p><p>Les décisions des gouvernements africains viennent de leurs textes officiels quand ils sont en ligne (Ghana, Zambie, Union africaine), sinon de la presse qui rapporte le conseil des ministres ou la déclaration du ministre.</p>`],
     producteurs: ["Comment nous classons les décisions", `<p>Nous relevons les décisions des pays producteurs qui changent ce que nous pourrons leur acheter : interdire l'export de minerai brut, plafonner les ventes, prendre une part du capital, exiger des usines sur place, adopter une loi ou une stratégie, construire des voies d'export, signer des contrats avec des industriels étrangers.</p><p>Chaque décision porte une date et un état : en vigueur, annoncée (pour une date future), en suspens ou abandonnée.</p><p>Nous préférons le texte officiel du pays. Quand il n'est pas en ligne, nous citons la presse qui rapporte la décision, et nous le signalons dans la source.</p>`],
     ecarts: ["Pourquoi comparer les sources", `<p>Pour comparer les pays entre eux, il faut une seule source par matière, dans la même unité : nous prenons l'institut géologique américain (USGS), qui publie chaque année les mêmes tableaux pour tous les pays. Ses chiffres de la dernière année sont des estimations, publiées en janvier.</p><p>Les gouvernements producteurs publient parfois d'autres chiffres. Nous les confrontons : quand l'écart dépasse quelques pour cent, nous le montrons et nous disons quel chiffre nous retenons, et pourquoi.</p>`],
+    signer: ["Comment nous choisissons ces pays", `<p>Pour chaque matière que nous suivons, nous prenons les partenaires possibles, en écartant la Chine, la Russie et les pays dont la production est contrôlée par l'une d'elles.</p><p>Chaque pays reçoit, pour chaque matière, le plus grand de deux nombres : sa part de la production mondiale, ou l'écart entre sa part des réserves et sa part de la production. Nous additionnons ces points sur toutes les matières et gardons les huit premiers.</p><p>Ce classement dit qui peut nous apporter le plus. Il ne dit pas qui est le plus facile : la fiche de chaque pays indique les conditions qu'il pose, comme l'obligation de transformer sur place.</p><p><a href="#partenaires">Voir les partenaires matière par matière</a></p>`],
+    communs: ["Qu'est-ce qu'un commun numérique", `<p>Un commun numérique est un logiciel, un jeu de données ou un standard dont le code ou le contenu est public, et que plusieurs acteurs entretiennent ensemble : Linux, LibreOffice, OpenStreetMap en sont des exemples.</p><p>Il réduit la dépendance d'une autre manière que la diversification : on ne cherche pas un autre fournisseur, on possède l'outil avec d'autres. Si une entreprise est rachetée ou se plie à une sanction étrangère, le code reste disponible et un autre prestataire peut le reprendre.</p><p>Un commun a un coût : il faut payer ceux qui l'entretiennent et le sécurisent. C'est pourquoi nous proposons un fonds dédié.</p>`],
     mannes: ["Comment nous repérons les gisements de demain", `<p>Un pays qui possède une grande part des réserves mondiales mais n'en extrait qu'une petite part est un partenaire d'avenir : il a de quoi produire plus.</p><p>Nous calculons, pour chaque matière, la différence entre sa part des réserves et sa part de la production, en points. Nous gardons les écarts d'au moins 4 points, hors Chine et Russie.</p><p>Les réserves sont celles que publie l'USGS : elles suivent les normes de chaque pays, qui ne sont pas toutes équivalentes.</p>`],
     couts: ["Comment nous avons chiffré", ((META.couts || {}).methode || []).map(([t, x]) => `<p><b>${esc(t)}</b> ${esc(x)}</p>`).join("")]
   };
@@ -479,8 +481,8 @@ function init(D) {
     const chip = n => { const c = codeOf(n); return `<span>${c && c !== "AFR" ? flag(c) : ""}${esc(n)}</span>`; };
     if (!p.al || !p.al.length) return `<div class="alli"><h4>Avec qui faire autrement</h4><div class="al"><p>${esc(META.pistes_alliance[p.f])}</p></div></div>`;
     return `<div class="alli"><h4>Avec qui faire autrement</h4>` + p.al.map(a => {
-      const co = a.type === "codependance";
-      return `<div class="al ${co ? "co" : "red"}"><span class="ty">${co ? "Co-dépendance : un échange où chacun a besoin de l'autre" : "Redondance : plusieurs fournisseurs, pour qu'aucun ne puisse nous priver seul"}</span><div class="pays">${a.pays.map(chip).join("")}</div><p>${esc(a.txt)}</p></div>`;
+      const T = { codependance: ["co", "Co-dépendance : un échange où chacun a besoin de l'autre"], commun: ["com", "Commun numérique : un logiciel libre entretenu à plusieurs, que personne ne peut nous retirer"], redondance: ["red", "Redondance : plusieurs fournisseurs, pour qu'aucun ne puisse nous priver seul"] }[a.type] || ["red", "Redondance : plusieurs fournisseurs, pour qu'aucun ne puisse nous priver seul"];
+      return `<div class="al ${T[0]}"><span class="ty">${T[1]}</span><div class="pays">${a.pays.map(chip).join("")}</div><p>${esc(a.txt)}</p></div>`;
     }).join("") + `</div>`;
   }
   function related(p) {
@@ -947,10 +949,10 @@ function init(D) {
     let last = "";
     const body = R.map(r => {
       const grp = r.k !== last && crossCont === "all" ? `<tr class="grp"><th scope="rowgroup" colspan="${cols.length + 1}">${esc(r.k)}</th></tr>` : ""; last = r.k;
-      return grp + `<tr${IMP.includes(r.c) ? ` class="imp" style="--c:${r.c === "CN" ? "var(--cn)" : "var(--ru)"}"` : ""}><th scope="row">${flag(r.c)}<span>${esc(nom(r.c))}</span></th>${cols.map(m => { const s = r.o[m.id] || 0, k = cellCls(s); return `<td class="h${k}">${s ? `<button type="button" data-mat="${esc(m.id)}" title="${esc(nom(r.c))}, ${esc(m.nom)} : ${pct(s)} de la production mondiale en ${m.annees[m.annees.length - 1]}">${s >= .01 ? Math.round(s * 100) : "‹1"}</button>` : ""}</td>`; }).join("")}</tr>`;
+      return grp + `<tr${IMP.includes(r.c) ? ` class="imp" style="--c:${r.c === "CN" ? "var(--cn)" : "var(--ru)"}"` : ""}><th scope="row">${flag(r.c)}<span>${esc(nom(r.c))}</span></th>${cols.map(m => { const s = r.o[m.id] || 0, k = cellCls(s); return `<td class="hm${k}">${s ? `<button type="button" data-mat="${esc(m.id)}" title="${esc(nom(r.c))}, ${esc(m.nom)} : ${pct(s)} de la production mondiale en ${m.annees[m.annees.length - 1]}">${s >= .01 ? Math.round(s * 100) : "‹1"}</button>` : ""}</td>`; }).join("")}</tr>`;
     }).join("");
     $("croise").innerHTML = `<table class="cross"><caption class="sr">Part de chaque pays dans la production mondiale de chaque matière, en pourcentage</caption><thead><tr><th scope="col"><span class="sr">Pays</span></th>${cols.map(m => `<th scope="col"><span>${esc(short(m))}</span></th>`).join("")}</tr></thead><tbody>${body}</tbody></table>
-      <div class="cross-legend"><span>Part de la production mondiale :</span>${["moins de 1 %", "1 à 5 %", "5 à 15 %", "15 à 30 %", "30 à 50 %", "plus de 50 %"].map((t, i) => `<span><i class="h${i + 1}"></i>${t}</span>`).join("")}<span><i class="ln" style="border-color:var(--cn)"></i>Chine ou Russie</span></div>`;
+      <div class="cross-legend"><span>Part de la production mondiale :</span>${["moins de 1 %", "1 à 5 %", "5 à 15 %", "15 à 30 %", "30 à 50 %", "plus de 50 %"].map((t, i) => `<span><i class="hm${i + 1}"></i>${t}</span>`).join("")}<span><i class="ln" style="border-color:var(--cn)"></i>Chine ou Russie</span></div>`;
   }
   if ($("croise")) {
     renderCross();
@@ -1017,6 +1019,51 @@ function init(D) {
     $("uePanel").innerHTML = `<h3>Les partenariats de l'Union européenne sur les matières premières</h3><p class="hint">L'Union a signé ${U.length} partenariats depuis 2021 : ${Object.entries(byC).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${n} ${k === "Europe" ? "en Europe" : k === "Afrique" ? "en Afrique" : k === "Asie" ? "en Asie" : k === "Océanie" ? "en Océanie" : "dans les " + k}`).join(", ")}. Aucun ne lie un pays d'Asie du Sud-Est, où se trouvent le nickel indonésien et la bauxite vietnamienne.</p><ol class="ue-tl">${U.map(([c, d, s]) => `<li${s ? ` class="off"` : ""}><time>${esc(one(d))}</time><span>${flag(c)} ${esc(nom(c))}${s ? ` <em>${esc(s)}</em>` : ""}</span></li>`).join("")}</ol>${refList(PY.ue_refs)}`;
   }
 
+
+  /* ======================================================================
+     ACCUEIL : avec qui signer nos prochains accords
+     ====================================================================== */
+  if ($("signCards") && MAT_ORDER.length) {
+    const SC = {};
+    MAT_ORDER.forEach(({ m, st }) => (m.partenaires || []).forEach(p => {
+      if (p.prudence || IMP.includes(p.c) || p.c === "FR") return;
+      const s = ((m.prod[p.c] || [])[st.k] || 0) / st.W;
+      const R = m.res && m.monde_res && Object.keys(m.res).length ? (m.res[p.c] || 0) / m.monde_res : null;
+      const g = R != null ? R - s : 0, v = Math.max(s, g);
+      if (v <= 0) return;
+      (SC[p.c] = SC[p.c] || { c: p.c, tot: 0, L: [] }).tot += v;
+      SC[p.c].L.push({ m, s, R, g, v });
+    }));
+    const TOP = Object.values(SC).sort((a, b) => b.tot - a.tot).slice(0, 8);
+    const COND = { brut: "interdit l'export de minerai brut", transfo: "exige des usines sur place", quota: "plafonne ses exportations", etat: "renforce la part de l'État" };
+    $("signCards").innerHTML = TOP.map((x, i) => {
+      const L = x.L.sort((a, b) => b.v - a.v).slice(0, 3);
+      const d = DOSS[x.c], conds = d ? [...new Set(d.mesures.filter(y => COND[y.type] && y.statut !== "abandonnée").map(y => COND[y.type]))] : [];
+      return `<article class="sign" style="--i:${i}"><header>${flag(x.c, "lg")}<b>${esc(nom(x.c))}</b></header>
+        <ul>${L.map(y => `<li><a href="#partenaires" data-mat="${esc(y.m.id)}">${esc(short(y.m))}</a> <span>${y.s >= y.g ? `${pct(y.s)} de la production mondiale` : `${pct(y.R)} des réserves, ${pct(y.s)} de la production`}</span></li>`).join("")}</ul>
+        <p class="cond">${UEP[x.c] ? `<span class="ue">Partenaire de l'Union depuis ${esc(year(UEP[x.c].d))}${UEP[x.c].s ? ", " + esc(UEP[x.c].s) : ""}</span>` : ""}${conds.length ? `<span>Condition posée : ${esc(conds.join(", "))}</span>` : ""}</p>
+        ${d ? `<a class="dlink" href="#pays-${esc(x.c)}" data-goto-pays="${esc(x.c)}">Ce que décide ce pays</a>` : ""}</article>`;
+    }).join("");
+    const G = [];
+    MAT_ORDER.filter(({ m }) => !m.hors_mannes).forEach(({ m, st }) => st.gaps.forEach(g => { if (IMP.includes(g.c) || g.c === "US" && m.id === "lithium") return; const d = g.rs - g.ps; if (d >= .04) G.push({ m, g, d }); }));
+    G.sort((a, b) => b.d - a.d);
+    $("signMannes").innerHTML = G.slice(0, 5).map(({ m, g, d }) => `<button type="button" class="gbar mini" data-mat="${esc(m.id)}"><span class="lab">${flag(g.c)}<span><b>${esc(nom(g.c))}</b><small>${esc(short(m))}</small></span></span><span class="gb-w"><em style="left:${g.ps * 100}%;width:${d * 100}%;background:var(--ally)"></em><i class="dot p" style="left:${g.ps * 100}%"></i><i class="dot r" style="left:${g.rs * 100}%"></i></span><span class="num"><b>+${num((d * 100).toFixed(0))} pts</b></span></button>`).join("") +
+      `<div class="gap-legend"><span><i class="dot p"></i>Production</span><span><i class="dot r"></i>Réserves</span></div>`;
+    document.querySelectorAll("#signCards, #signMannes").forEach(el => el.addEventListener("click", e => { const b = e.target.closest("button[data-mat]"); if (b) router.go("partenaires"); }));
+  }
+
+  /* ======================================================================
+     LES COMMUNS NUMÉRIQUES
+     ====================================================================== */
+  if ($("comCards") && D.communs) {
+    const CM = D.communs;
+    const numP = P.filter(p => (p.al || []).some(a => a.type === "commun"));
+    $("comIntro").textContent = `Pour ${numP.length} de nos produits numériques, notre première réponse n'est pas un autre fournisseur, mais un logiciel libre que nous entretenons avec nos voisins.`;
+    $("comDoc").innerHTML = CM.doctrine.map(t => `<p>${esc(t)}</p>`).join("");
+    $("comCards").innerHTML = CM.exemples.map(x => `<article class="com"><header>${x.c === "EU" ? `<span class="fl txt fl-lg eu">UE</span>` : x.c === "CPI" ? `<span class="fl txt fl-lg">CPI</span>` : flag(x.c, "lg")}<b>${esc(x.titre)}</b></header>
+      ${x.chiffres.length ? `<dl>${x.chiffres.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl>` : ""}<p>${esc(x.txt)}</p>${x.cit ? `<blockquote class="mcit"><span lang="en">« ${esc(x.cit)} »</span><span class="tr">${esc(x.fr)}</span></blockquote>` : ""}${refList(x.refs)}</article>`).join("");
+    $("comProps").innerHTML = `<h3>Ce que nous proposons</h3><ol class="com-pl">${CM.propositions.map(([t, x]) => `<li><b>${esc(t)}</b><p>${esc(x)}</p></li>`).join("")}</ol><p class="mat-prods">Les produits du baromètre concernés : ${tagList(numP.map(p => byId[p.id]).filter(Boolean))}</p>`;
+  }
   /* ---------- quand les sources divergent ---------- */
   if ($("ecartList") && (PY.ecarts || []).length) {
     const V = { accord: ["Les sources concordent", "ok"], ecart: ["Les sources divergent", "ko"], incomparable: ["Chiffres non comparables", "na"] };
@@ -1298,9 +1345,21 @@ function init(D) {
       }
     }
     let lastH = null;
+    // mesure d'audience sans cookie : une image d'un pixel, lue ensuite dans les journaux du serveur
+    let lastCount = "";
+    const compter = id => {
+      try {
+        if (!/^(www\.)?barometredesdependances\.com$/.test(location.hostname)) return;
+        if (navigator.doNotTrack === "1" || navigator.globalPrivacyControl) return;
+        const v = String(id || "accueil").slice(0, 60);
+        if (v === lastCount) return; lastCount = v;
+        new Image().src = "p.gif?v=" + encodeURIComponent(v) + "&n=" + Math.random().toString(36).slice(2, 8);
+      } catch (e) { /* jamais bloquant */ }
+    };
     function route(raw) {
       let h = decodeURIComponent(String(raw || "").replace(/^#/, ""));
       if (ALIAS[h]) h = ALIAS[h];
+      compter(h);
       lastH = "#" + h;
       if (h && byId[h]) {
         if (!router.cur || router.cur === "accueil") show("test");

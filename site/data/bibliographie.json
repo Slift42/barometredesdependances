@@ -2302,5 +2302,77 @@
   "titre": "Nigeria: Tinubu's mining reforms attract $800m foreign investment, says Alake",
   "url": "https://allafrica.com/stories/202505260068.html",
   "apport": "Plus de permis sans usine de transformation locale ; deux usines de lithium (600 M$ et 200 M$)."
+ },
+ {
+  "id": "localtis-libre-2025",
+  "type": "presse",
+  "auteur": "Banque des Territoires (Localtis)",
+  "date": "2025-12-12",
+  "titre": "Face à l'augmentation des licences de Microsoft, la bureautique libre pousse son avantage",
+  "url": "https://www.banquedesterritoires.fr/face-laugmentation-des-licences-de-microsoft-la-bureautique-libre-pousse-son-avantage",
+  "apport": "Hausse de Microsoft 365 jusqu'à 33 % au 1er juillet 2026 ; Lyon, Marseille et l'Île-de-France passent au libre ; Tchap compte plus de 375 000 utilisateurs actifs par mois."
+ },
+ {
+  "id": "itconnect-visio-2026",
+  "type": "presse",
+  "auteur": "IT-Connect",
+  "date": "2026-01-27",
+  "titre": "La France veut généraliser Visio, son alternative à Microsoft Teams, Google Meet et Zoom",
+  "url": "https://www.it-connect.fr/la-france-veut-generaliser-visio-son-alternative-a-microsoft-teams-google-meet-et-zoom/",
+  "apport": "Communiqué du ministre David Amiel du 26 janvier 2026 : Visio déployé à 200 000 agents, hébergé par Outscale (SecNumCloud), environ 1 M€ d'économies par an pour 100 000 utilisateurs."
+ },
+ {
+  "id": "register-sh-2025",
+  "type": "presse",
+  "auteur": "The Register",
+  "date": "2025-10-15",
+  "titre": "Schleswig-Holstein completes migration off Microsoft Exchange",
+  "url": "https://www.theregister.com/2025/10/15/schleswig_holstein_open_source/",
+  "apport": "Plus de 40 000 comptes et 100 millions de courriels et de rendez-vous migrés d'Exchange et Outlook vers Open-Xchange et Thunderbird ; Linux en test sur les postes."
+ },
+ {
+  "id": "cybernews-opendesk-2026",
+  "type": "presse",
+  "auteur": "Cybernews",
+  "date": "2026-09-24",
+  "titre": "European open-source productivity suite openDesk expands to the private sector",
+  "url": "https://cybernews.com/tech/opendesk-private-sector/",
+  "apport": "openDesk, développé par ZenDiS (propriété de l'État fédéral allemand), ouvert aux prestataires privés ; 80 % des postes du Schleswig-Holstein, plus de 15 M€ de licences économisées selon le Land ; essai suisse sur 3 000 postes (9 M CHF)."
+ },
+ {
+  "id": "computing-dk-2025",
+  "type": "presse",
+  "auteur": "Computing",
+  "date": "2025-07-09",
+  "titre": "Denmark's Digital Ministry shifts from Microsoft to LibreOffice",
+  "url": "https://www.computing.co.uk/news/2025/denmark-digital-ministry-drops-microsoft",
+  "apport": "La ministre Caroline Stage Olsen remplace Office 365 par LibreOffice ; Copenhague et Aarhus prévoient aussi de sortir des logiciels Microsoft."
+ },
+ {
+  "id": "agid-edic-2025",
+  "type": "institution",
+  "auteur": "Gouvernement italien, Dipartimento per la trasformazione digitale",
+  "date": "2025-10-29",
+  "titre": "France, Germany, Netherlands and Italy launch EU consortium for open, sovereign digital commons",
+  "url": "https://innovazione.gov.it/notizie/articoli/en/france-germany-netherlands-and-italy-launch-eu-consortium-for-open-sovereign-digital-commons/",
+  "apport": "Consortium européen des communs numériques (EDIC) approuvé le 29 octobre 2025 : France, Allemagne, Pays-Bas, Italie ; observateurs Luxembourg, Slovénie, Pologne ; IA, cloud, cybersécurité, géomatique, réseaux sociaux."
+ },
+ {
+  "id": "ec-oss-2026",
+  "type": "institution",
+  "auteur": "Commission européenne",
+  "date": "2026-06-03",
+  "titre": "Commission boosts open and interoperable digital ecosystems for public administrations",
+  "url": "https://commission.europa.eu/news-and-media/news/commission-boosts-open-and-interoperable-digital-ecosystems-public-administrations-2026-06-03_en",
+  "apport": "Stratégie de l'Union pour des écosystèmes numériques ouverts, adoptée le 3 juin 2026 : standards ouverts dans la commande publique pour éviter l'enfermement chez un fournisseur."
+ },
+ {
+  "id": "heise-stf-2024",
+  "type": "presse",
+  "auteur": "heise online",
+  "date": "2024-11",
+  "titre": "Budget 2025: Bundestag increases funding for the Sovereign Tech Fund",
+  "url": "https://heise.de/-9979095",
+  "apport": "Le fonds allemand pour les technologies souveraines passe d'environ 17 M€ (2024) à environ 19 M€ (2025) pour entretenir les logiciels libres d'infrastructure, dont 2 M€ pour corriger les failles."
  }
 ]

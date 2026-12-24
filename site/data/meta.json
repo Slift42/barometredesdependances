@@ -1,6 +1,6 @@
 {
- "version": "0.10.0",
- "maj": "2026-10-16",
+ "version": "0.13.0",
+ "maj": "2026-11-03",
  "seuil_jours": 90,
  "familles": {
   "sante": "Santé",

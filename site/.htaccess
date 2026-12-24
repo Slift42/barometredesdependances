@@ -1,0 +1,55 @@
+# Baromètre des dépendances : réglages du serveur (hébergement web OVHcloud, Apache).
+# Le robot de publication ajoute en tête, si besoin, le mot de passe de la phase de consultation.
+
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+# --- Adresse unique : HTTPS, sans « www » ---
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\.barometredesdependances\.(com|fr)$ [NC,OR]
+  RewriteCond %{HTTP_HOST} ^barometredesdependances\.fr$ [NC]
+  RewriteRule ^(.*)$ https://barometredesdependances.com/$1 [R=301,L]
+  RewriteCond %{SERVER_PORT} 80
+  RewriteRule ^(.*)$ https://barometredesdependances.com/$1 [R=301,L]
+  # fichiers de travail qui n'ont rien à faire en ligne
+  RewriteRule (^|/)\.(?!well-known/) - [F]
+  RewriteRule \.(py|md|bat|yml|log|bak)$ - [F]
+</IfModule>
+
+# --- En-têtes de sécurité ---
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  # Le site n'appelle aucun serveur tiers : tout vient de barometredesdependances.com.
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+  Header unset X-Powered-By
+  # Les données en direct ne doivent pas rester en cache plus de quelques minutes
+  <FilesMatch "\.(html|json)$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "^(index|404)\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # CSS, JS et polices portent un numéro de version dans l'adresse : on peut les garder longtemps
+  <FilesMatch "\.(css|js|woff2|svg)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+  <FilesMatch "^p\.gif$">
+    Header set Cache-Control "no-store"
+  </FilesMatch>
+</IfModule>
+
+# --- Types et compression ---
+AddType font/woff2 .woff2
+AddType application/manifest+json .webmanifest
+AddDefaultCharset utf-8
+AddCharset utf-8 .html .css .js .json .svg .webmanifest
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript text/javascript application/json image/svg+xml application/manifest+json
+</IfModule>

@@ -7,7 +7,7 @@ Même logique technique qu'Angor : un front statique, des données en JSON versi
 ## Arborescence
 
 ```
-site/                      → racine publiée (GitHub Pages ou tout hébergeur statique)
+site/                      → racine publiée (hébergement web OVHcloud ; tout hébergeur statique convient)
   index.html               → page unique
   assets/style.css         → charte v0.8 : Spectral (titres), Fira Sans (texte), 5 niveaux, une couleur par puissance, clair/sombre
   assets/app.js            → rendu par onglets (accueil, les 100 produits, analyse détaillée, puissances et carte, Europe, actualités, propositions et chiffrage, méthode, sources)
@@ -51,7 +51,7 @@ Double-cliquer sur **`demarrer.bat`**, puis suivre **[DEMARRAGE.md](DEMARRAGE.md
 
 Garde-fous de la phase de travail :
 - le site est en `noindex` et `robots.txt` bloque les moteurs de recherche ;
-- la publication GitHub Pages ne part que si la variable de dépôt `PUBLICATION` vaut `oui`.
+- la publication chez OVHcloud ne part que si la variable de dépôt `PUBLICATION` vaut `oui` (voir DEMARRAGE.md, parties 5 à 9 : consultation sous mot de passe, lancement, tableau de bord /admin, propositions de l'IA, sentinelle).
 
 Aperçu sans serveur : `python3 tools/build_artifact.py` puis ouvrir `dist/barometre-dependances.html`.
 

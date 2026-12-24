@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tableau de bord · Baromètre des dépendances</title>
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div>
+      <h1>Tableau de bord</h1>
+      <p class="sub" id="maj">Chargement des statistiques…</p>
+    </div>
+    <div class="seg" role="group" aria-label="Période">
+      <button type="button" data-p="7">7 jours</button>
+      <button type="button" data-p="30" aria-pressed="true">30 jours</button>
+      <button type="button" data-p="90">90 jours</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="tiles" id="tiles" aria-label="Chiffres clés"></section>
+  <section class="panel">
+    <h2>Visites par jour</h2>
+    <p class="hint">Un visiteur compte une fois par jour, quel que soit le nombre de pages qu'il ouvre. Survolez une barre pour lire le chiffre.</p>
+    <div id="chart" class="chart"></div>
+  </section>
+  <div class="grid">
+    <section class="panel"><h2>Ce qui est le plus lu</h2><p class="hint">Rubriques et fiches ouvertes, sur la période.</p><ol class="rank" id="vues"></ol></section>
+    <section class="panel"><h2>D'où viennent les visiteurs</h2><p class="hint">Site d'où vient le clic. « Accès direct » : adresse tapée, favori ou application.</p><ol class="rank" id="refs"></ol></section>
+    <section class="panel"><h2>Sur quels appareils</h2><div id="apps"></div><h3>Navigateurs</h3><ol class="rank" id="navs"></ol></section>
+    <section class="panel"><h2>Santé du site</h2><div id="sante"></div><h3>Pages introuvables les plus demandées</h3><ol class="rank" id="e404"></ol></section>
+  </div>
+  <section class="panel">
+    <h2>Les robots de collecte</h2>
+    <p class="hint">État de la veille de presse lors du dernier passage du robot, chaque matin.</p>
+    <div id="robots"></div>
+  </section>
+  <p class="note">Ces chiffres viennent des journaux de l'hébergeur (OVHcloud, en France). Aucune adresse IP n'est conservée, aucun cookie n'est déposé, et les navigateurs réglés sur « ne pas suivre » ne sont pas comptés dans les pages vues. Les robots d'indexation et les outils automatiques sont retirés des visites.</p>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>

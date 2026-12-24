@@ -1,9 +1,15 @@
 name: Publication du site
 
+# Envoie le dossier site/ sur l'hébergement web OVHcloud, par SFTP.
+# Rien ne part tant que la variable de dépôt PUBLICATION ne vaut pas « oui ».
+# Secrets : OVH_SFTP_HOST, OVH_SFTP_USER, OVH_SFTP_PASSWORD, ADMIN_USER, ADMIN_PASSWORD
+#           (et CONSULTATION_USER, CONSULTATION_PASSWORD pour la phase de consultation).
+# Variables : PUBLICATION, ACCES_PRIVE (oui pendant la consultation), LANCEMENT (oui le jour J), OVH_CHEMIN (facultatif).
+
 on:
   push:
     branches: [main]
-    paths: ["site/**"]
+    paths: ["site/**", "tools/preparer_envoi.py"]
   workflow_run:
     workflows: ["Collecte des données"]
     types: [completed]
@@ -11,31 +17,47 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: publication
+  cancel-in-progress: false
 
 jobs:
-  deploy:
-    # Ne publie rien tant que la variable de dépôt PUBLICATION ne vaut pas « oui »
-    # (Settings > Secrets and variables > Actions > Variables).
+  envoi:
     if: vars.PUBLICATION == 'oui'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: Vérifier que les données JSON sont valides
         run: for f in site/data/*.json site/data/live/*.json; do python3 -m json.tool "$f" > /dev/null || exit 1; done
       - name: Contrôle de cohérence (références, codes, champs obligatoires)
         run: python3 tools/verifier_donnees.py
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Installer les outils d'envoi
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp apache2-utils
+      - name: Préparer le dossier à envoyer
+        env:
+          OVH_SFTP_USER: ${{ secrets.OVH_SFTP_USER }}
+          OVH_CHEMIN: ${{ vars.OVH_CHEMIN }}
+          ADMIN_USER: ${{ secrets.ADMIN_USER }}
+          ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
+          ACCES_PRIVE: ${{ vars.ACCES_PRIVE }}
+          CONSULTATION_USER: ${{ secrets.CONSULTATION_USER }}
+          CONSULTATION_PASSWORD: ${{ secrets.CONSULTATION_PASSWORD }}
+          LANCEMENT: ${{ vars.LANCEMENT }}
+        run: python3 tools/preparer_envoi.py
+      - name: Envoyer chez OVHcloud (SFTP)
+        env:
+          HOTE: ${{ secrets.OVH_SFTP_HOST }}
+          UTIL: ${{ secrets.OVH_SFTP_USER }}
+          MDP: ${{ secrets.OVH_SFTP_PASSWORD }}
+        run: |
+          # stats.json est écrit sur le serveur par le robot des statistiques : on ne l'efface jamais.
+          lftp -u "$UTIL,$MDP" "sftp://$HOTE" -e "set sftp:auto-confirm yes; set net:max-retries 3; set net:timeout 30; \
+            mirror --reverse --delete --parallel=4 --exclude-glob admin/stats.json --exclude-glob .well-known/ build/ www/; bye"
+      - name: Vérifier que le site répond
+        run: |
+          sleep 20
+          code=$(curl -s -o /dev/null -w "%{http_code}" https://barometredesdependances.com/ || echo 000)
+          echo "Réponse du site : $code"
+          case "$code" in 200|401) ;; *) echo "::warning::le site répond $code après l'envoi";; esac

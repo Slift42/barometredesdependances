@@ -1,0 +1,71 @@
+name: Propositions de l'IA
+
+# Après la veille du matin, l'IA lit les articles détectés et propose des mises à jour
+# (chiffre d'une fiche, ou actu vérifiée), chacune appuyée sur une citation retrouvée mot pour mot.
+# Elle ouvre une demande de modification (pull request) : RIEN n'est publié sans fusion par un humain.
+# Secret : ANTHROPIC_API_KEY. Réglage GitHub requis : Settings > Actions > General >
+# « Allow GitHub Actions to create and approve pull requests ».
+
+on:
+  workflow_run:
+    workflows: ["Collecte des données"]
+    types: [completed]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: propositions
+  cancel-in-progress: false
+
+jobs:
+  proposer:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lire les articles et rédiger les propositions
+        id: ia
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IA_MAX: "6"
+        run: python3 collectors/ia_propositions.py
+      - name: Contrôle de cohérence des propositions
+        if: steps.ia.outputs.propositions != '0'
+        run: |
+          if ! python3 tools/verifier_donnees.py; then
+            echo "::warning::les propositions cassent la cohérence des données : abandonnées"
+            git checkout -- site/data/produits.json site/data/bibliographie.json site/data/actus.json
+            echo "ABANDON=1" >> "$GITHUB_ENV"
+          fi
+      - name: Mémoriser les articles déjà examinés
+        run: |
+          git config user.name "barometre-bot"
+          git config user.email "bot@barometredesdependances.com"
+          git stash push -- site/data/produits.json site/data/bibliographie.json site/data/actus.json || true
+          git add site/data/live/ia_vus.json
+          git diff --cached --quiet || git commit -m "IA : articles examinés le $(date -u +%F)"
+          git pull --rebase --autostash
+          git push
+          git stash pop || true
+      - name: Ouvrir la demande de modification
+        if: steps.ia.outputs.propositions != '0' && env.ABANDON != '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          b="ia/propositions-$(date -u +%F)"
+          git switch -c "$b"
+          git add site/data/produits.json site/data/bibliographie.json site/data/actus.json
+          git commit -m "IA : propositions du $(date -u +%F) (à valider)"
+          git push -u origin "$b" --force
+          gh label create "proposition IA" --color FBCA04 --description "Rédigé par l'IA, à valider" 2>/dev/null || true
+          gh pr create --base main --head "$b" --title "Propositions de l'IA du $(date -u +%F) : à valider" \
+            --body-file build-propositions/rapport.md --label "proposition IA" || echo "Demande déjà ouverte pour aujourd'hui."

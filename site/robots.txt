@@ -1,6 +1,7 @@
 User-agent: *
 Disallow: /
-# Phase de travail. Au lancement, remplacer par :
+# Phase de travail. Le robot de publication remplace ce fichier le jour du lancement
+# (variable de dépôt LANCEMENT = oui) par :
 # User-agent: *
 # Allow: /
-# Sitemap: https://barometredesdependances.com/sitemap.xml
+# Disallow: /admin/

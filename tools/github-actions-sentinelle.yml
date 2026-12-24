@@ -1,0 +1,61 @@
+name: Sentinelle
+
+# Toutes les 15 minutes : le site répond-il ? Si deux essais échouent, une alerte (issue « panne »)
+# est ouverte sur GitHub, qui envoie un courriel. Elle se ferme seule quand le site revient.
+# Vérifie aussi, une fois par jour, que le certificat HTTPS ne va pas expirer.
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  issues: write
+
+concurrency:
+  group: sentinelle
+  cancel-in-progress: true
+
+jobs:
+  veille:
+    if: vars.PUBLICATION == 'oui'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      SITE: https://barometredesdependances.com
+    steps:
+      - name: Interroger le site
+        run: |
+          essai() { curl -s -o /dev/null -w "%{http_code}" --max-time 20 "$SITE/$1" || echo 000; }
+          ok=0
+          for i in 1 2; do
+            a=$(essai ""); b=$(essai "data/meta.json")
+            echo "Essai $i : accueil $a, données $b"
+            case "$a$b" in 200200|401401) ok=1; break;; esac
+            sleep 45
+          done
+          ouverte=$(gh issue list -R "$GITHUB_REPOSITORY" --label panne --state open --json number -q '.[0].number')
+          if [ "$ok" = 1 ]; then
+            if [ -n "$ouverte" ]; then
+              gh issue close "$ouverte" -R "$GITHUB_REPOSITORY" -c "Le site répond de nouveau ($(date -u '+%F %H:%M') UTC)."
+            fi
+          else
+            gh label create panne --color B60205 -R "$GITHUB_REPOSITORY" 2>/dev/null || true
+            if [ -z "$ouverte" ]; then
+              gh issue create -R "$GITHUB_REPOSITORY" --label panne --title "Le site ne répond pas" \
+                --body "Accueil : $a, données : $b, le $(date -u '+%F %H:%M') UTC. Vérifier l'hébergement dans l'espace client OVHcloud (onglet Général : état du cluster) et la page https://web-cloud.status-ovhcloud.com/."
+            fi
+            exit 1
+          fi
+      - name: Certificat HTTPS
+        run: |
+          # une fois par jour (vers 6 h UTC), ou à la demande
+          if [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ] && [ "$(date -u +%H)" != "06" ]; then echo "Contrôle du certificat : une fois par jour."; exit 0; fi
+          fin=$(echo | openssl s_client -servername barometredesdependances.com -connect barometredesdependances.com:443 2>/dev/null | openssl x509 -noout -enddate | cut -d= -f2)
+          jours=$(( ( $(date -d "$fin" +%s) - $(date +%s) ) / 86400 ))
+          echo "Le certificat expire dans $jours jours ($fin)."
+          deja=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "Certificat HTTPS in:title" --json number -q '.[0].number')
+          if [ "$jours" -lt 14 ] && [ -z "$deja" ]; then
+            gh issue create -R "$GITHUB_REPOSITORY" --title "Certificat HTTPS : expiration dans $jours jours" --body "Vérifier le certificat SSL dans l'espace client OVHcloud (Hébergement > Général > Certificat SSL)."
+          fi

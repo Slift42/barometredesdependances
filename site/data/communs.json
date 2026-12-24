@@ -1,0 +1,177 @@
+{
+ "maj": "2026-10-18",
+ "doctrine": [
+  "Dans l'énergie ou les métaux, réduire une dépendance, c'est trouver d'autres fournisseurs. Dans le numérique, cela ne suffit pas : un éditeur européen peut être racheté, et un logiciel dont on ne possède pas le code reste une boîte noire.",
+  "La réponse la plus solide est le commun : un logiciel libre, un standard ouvert ou une infrastructure partagée, dont le code est public et que plusieurs pays entretiennent ensemble. Si un fournisseur disparaît ou se plie à une sanction étrangère, un autre reprend le code.",
+  "Ce n'est pas une utopie : des États, des régions et des villes européennes l'ont déjà fait, et les chiffres ci-dessous le montrent."
+ ],
+ "exemples": [
+  {
+   "c": "FR",
+   "titre": "La France a construit sa propre suite de travail",
+   "chiffres": [
+    [
+     "Tchap, messagerie de l'État",
+     "plus de 375 000 utilisateurs actifs par mois"
+    ],
+    [
+     "Visio, déploiement annoncé en 2026",
+     "200 000 agents"
+    ],
+    [
+     "Économie annoncée",
+     "environ 1 M€ par an pour 100 000 utilisateurs"
+    ]
+   ],
+   "txt": "La Suite numérique, développée par la direction interministérielle du numérique, réunit messagerie, visioconférence, documents partagés et tableurs, en logiciels libres. En janvier 2026, le ministre de la Fonction publique a annoncé le déploiement de Visio à 200 000 agents, hébergé en France sur un cloud qualifié par l'ANSSI.",
+   "refs": [
+    "localtis-libre-2025",
+    "itconnect-visio-2026"
+   ]
+  },
+  {
+   "c": "DE",
+   "titre": "L'Allemagne en fait une offre publique, ouverte au privé",
+   "chiffres": [
+    [
+     "Schleswig-Holstein",
+     "80 % des postes sous openDesk"
+    ],
+    [
+     "Licences économisées, selon le Land",
+     "plus de 15 M€"
+    ],
+    [
+     "Comptes de messagerie migrés",
+     "plus de 40 000"
+    ]
+   ],
+   "txt": "openDesk est développé par ZenDiS, un centre détenu par l'État fédéral allemand. Le Schleswig-Holstein a migré plus de 40 000 comptes et 100 millions de courriels hors d'Exchange et d'Outlook. Depuis septembre 2026, des prestataires privés peuvent proposer openDesk à leurs clients ; la Suisse le teste sur 3 000 postes.",
+   "refs": [
+    "register-sh-2025",
+    "cybernews-opendesk-2026"
+   ]
+  },
+  {
+   "c": "CPI",
+   "titre": "Coupée par des sanctions, la Cour pénale internationale change de logiciels",
+   "chiffres": [
+    [
+     "Bascule vers openDesk confirmée",
+     "31 octobre 2025"
+    ]
+   ],
+   "txt": "Après les sanctions américaines contre son procureur en février 2025, la messagerie Microsoft de celui-ci a été suspendue ; Microsoft dément avoir coupé les services de la Cour. La Cour a sauvegardé ses preuves par crainte d'une coupure, puis a quitté la suite Microsoft pour openDesk. C'est le cas d'école : un logiciel peut devenir une arme.",
+   "refs": [
+    "justiceinfo-2026",
+    "p-cpi-2025"
+   ]
+  },
+  {
+   "c": "DK",
+   "titre": "Le Danemark sort de Microsoft Office",
+   "chiffres": [
+    [
+     "Ministère du Numérique",
+     "Office 365 remplacé par LibreOffice"
+    ]
+   ],
+   "txt": "La ministre danoise du Numérique a lancé en 2025 le passage de son ministère à LibreOffice. Copenhague et Aarhus, les deux plus grandes villes du pays, prévoient elles aussi de sortir des logiciels Microsoft.",
+   "cit": "We must never make ourselves so dependent on so few that we can no longer act freely",
+   "fr": "Nous ne devons jamais dépendre de si peu d'acteurs que nous ne puissions plus agir librement.",
+   "refs": [
+    "computing-dk-2025"
+   ]
+  },
+  {
+   "c": "FR",
+   "titre": "Les collectivités françaises suivent",
+   "chiffres": [
+    [
+     "Hausse de Microsoft 365 au 1er juillet 2026",
+     "jusqu'à 33 %"
+    ],
+    [
+     "Lycéens d'Île-de-France sortis de Microsoft",
+     "environ 550 000"
+    ]
+   ],
+   "txt": "Lyon a choisi OnlyOffice et Nextcloud en juin 2025, Marseille OnlyOffice et la messagerie Bluemind. La région Île-de-France a quitté Microsoft en septembre 2025 pour la messagerie et les données de ses lycéens.",
+   "refs": [
+    "localtis-libre-2025"
+   ]
+  },
+  {
+   "c": "EU",
+   "titre": "Quatre pays fondent un consortium européen des communs",
+   "chiffres": [
+    [
+     "Membres fondateurs",
+     "France, Allemagne, Pays-Bas, Italie"
+    ],
+    [
+     "Observateurs",
+     "Luxembourg, Slovénie, Pologne"
+    ]
+   ],
+   "txt": "Approuvé par la Commission le 29 octobre 2025, ce consortium doit permettre aux États de construire et d'exploiter ensemble des outils ouverts pour l'intelligence artificielle, le cloud, la cybersécurité, la cartographie et les réseaux sociaux.",
+   "refs": [
+    "agid-edic-2025"
+   ]
+  },
+  {
+   "c": "EU",
+   "titre": "L'Union fait des standards ouverts une règle d'achat",
+   "chiffres": [
+    [
+     "Stratégie adoptée",
+     "3 juin 2026"
+    ]
+   ],
+   "txt": "La stratégie européenne pour des écosystèmes numériques ouverts demande aux administrations d'acheter des solutions fondées sur des standards ouverts, pour ne plus être enfermées chez un seul fournisseur.",
+   "refs": [
+    "ec-oss-2026"
+   ]
+  },
+  {
+   "c": "DE",
+   "titre": "L'Allemagne paie l'entretien des logiciels libres",
+   "chiffres": [
+    [
+     "Budget 2024",
+     "environ 17 M€"
+    ],
+    [
+     "Budget 2025",
+     "environ 19 M€"
+    ]
+   ],
+   "txt": "Le fonds allemand pour les technologies souveraines finance les logiciels libres dont dépendent des millions de systèmes, et dont les mainteneurs sont souvent bénévoles. Deux millions d'euros servent à corriger les failles trouvées.",
+   "refs": [
+    "heise-stf-2024"
+   ]
+  }
+ ],
+ "propositions": [
+  [
+   "Acheter libre d'abord",
+   "Pour tout logiciel de l'État et des opérateurs vitaux, la commande publique doit retenir une solution libre quand elle existe, et justifier publiquement tout autre choix."
+  ],
+  [
+   "Financer l'entretien",
+   "La France peut créer, sur le modèle allemand, un fonds qui paie la maintenance et la sécurité des logiciels libres dont dépendent nos services publics."
+  ],
+  [
+   "Mutualiser en Europe",
+   "La Suite numérique et openDesk peuvent devenir un seul commun européen, porté par le consortium des communs numériques."
+  ],
+  [
+   "Garder la clé",
+   "Chaque contrat doit garantir des formats ouverts et la récupération des données en moins de dix-huit mois : c'est notre clause de réversibilité."
+  ]
+ ],
+ "refs": [
+  "agid-edic-2025",
+  "ec-oss-2026"
+ ]
+}

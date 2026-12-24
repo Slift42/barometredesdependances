@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Baromètre des dépendances</title>
 <meta name="description" content="Quel est l'état des dépendances de la France à d'autres pays sur les enjeux critiques de souveraineté ? Cent produits vitaux, les pays qui les fournissent, et les alliances possibles.">
-<meta name="theme-color" content="#0E1B2C">
+<meta name="theme-color" content="#0B4F5C" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141718" media="(prefers-color-scheme: dark)">
 <meta name="view-transition" content="same-origin">
 <!-- Phase de travail : le site ne doit pas être indexé. Retirer cette ligne le jour du lancement. -->
 <meta name="robots" content="noindex, nofollow">
@@ -17,11 +18,12 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <!--HEAD-START-->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@500;600;700&family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Spectral:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+<!-- Polices servies par le site lui-même : aucun appel à un serveur tiers. -->
+<link rel="preload" href="assets/fonts/fira-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/spectral-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css?v=dev">
 <!--HEAD-END-->
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=dev">
 </head>
 <body>
 <!--BODY-START-->
@@ -91,6 +93,18 @@
       </div>
       <div class="home-holders" id="homeHolders"></div>
       <p class="more-link"><a href="#carte">Voir la carte complète des dépendances et des alliances</a></p>
+    </section>
+
+    <section class="block" id="signer" aria-labelledby="signTitle">
+      <div class="sec-head">
+        <h2 id="signTitle">Avec qui signer nos prochains accords <button class="info" type="button" data-info="signer" aria-label="Comment choisissons-nous ces pays ?">i</button></h2>
+        <p class="sub">Ces pays peuvent nous fournir une part importante d'une ou de plusieurs matières critiques : aujourd'hui par ce qu'ils extraient, demain par leurs réserves. Nous écartons la Chine, la Russie et les fournisseurs sous leur contrôle.</p>
+      </div>
+      <div class="sign-cards" id="signCards"></div>
+      <div class="sign-grid">
+        <aside class="panel sign-mannes"><h3>Les gisements de demain</h3><p class="hint">Ces pays possèdent une part des réserves mondiales bien plus grande que leur part de la production : ils ont de quoi produire davantage.</p><div id="signMannes"></div><p class="more-link"><a href="#mannes">Voir tous les gisements de demain</a></p></aside>
+        <a class="sign-num" href="#communs"><b>Et dans le numérique&nbsp;?</b><span>Nos meilleurs alliés ne sont pas d'autres fournisseurs, mais des logiciels libres que nous entretenons avec nos voisins : la France, l'Allemagne, les Pays-Bas et l'Italie ont fondé en 2025 un consortium européen des communs numériques.</span><u>Voir les communs numériques</u></a>
+      </div>
     </section>
 
     <section class="block" aria-labelledby="startTitle">
@@ -324,7 +338,7 @@
 
   <!-- ===================== PROPOSITIONS ===================== -->
   <div class="view" id="v-propositions" data-view="propositions" data-title="Propositions" hidden>
-    <div class="subnav" aria-label="Dans cette rubrique"><a href="#propositions">Nos propositions</a><a href="#couts">Le coût de l'indépendance</a></div>
+    <div class="subnav" aria-label="Dans cette rubrique"><a href="#propositions">Nos propositions</a><a href="#communs">Les communs numériques</a><a href="#couts">Le coût de l'indépendance</a></div>
     <section class="block" id="propositions">
       <div class="sec-head">
         <h2>Nos propositions, étape par étape <button class="info" type="button" data-info="propositions" aria-label="Comment lire la feuille de route ?">i</button></h2>
@@ -332,6 +346,15 @@
       </div>
       <blockquote class="quote">« Il nous faut un plan des 100. Un plan qui s'applique aux 100 produits prioritaires essentiels à notre souveraineté pour lesquels nous souhaitons retrouver notre autonomie. »<cite><a href="https://legrandcontinent.eu/fr/2026/02/25/pour-une-declaration-dindependance-la-doctrine-ruffin-sur-leurope/#:~:text=Il%20nous%20faut%20un%20plan%20des%20100" target="_blank" rel="noopener">François Ruffin, « Pour une déclaration d'indépendance », Le Grand Continent, 25 février 2026</a></cite></blockquote>
       <div class="roadmap" id="props"></div>
+    </section>
+    <section class="block" id="communs">
+      <div class="sec-head">
+        <h2>Dans le numérique, bâtir des communs plutôt que changer de fournisseur <button class="info" type="button" data-info="communs" aria-label="Qu'est-ce qu'un commun numérique ?">i</button></h2>
+        <p class="sub" id="comIntro"></p>
+      </div>
+      <div class="com-doc" id="comDoc"></div>
+      <div class="com-grid" id="comCards"></div>
+      <div class="panel com-props" id="comProps"></div>
     </section>
     <section class="block" id="couts">
       <div class="sec-head">
@@ -441,6 +464,7 @@
 
 <footer><div class="wrap">
   <p>Baromètre des dépendances, version de travail. Chaque chiffre renvoie à sa source, et le signe « ≈ » signale une estimation.</p>
+  <p>Mesure d'audience : nous comptons les visites à partir des journaux de notre hébergeur, en France, sans cookie, sans service tiers et sans conserver aucune adresse IP. Nous respectons le réglage « ne pas suivre » de votre navigateur.</p>
   <p>Textes composés en Spectral (Production Type, Paris) et en Fira Sans (Carrois, Berlin). Drapeaux : flag-icons, licence MIT. Fond de carte : Natural Earth, projection Equal Earth.</p>
 </div></footer>
 
@@ -449,7 +473,7 @@
 <div class="scrim" id="scrim"></div>
 <aside class="sheet" id="sheet" aria-modal="true" role="dialog" aria-labelledby="shTitle" aria-hidden="true"></aside>
 <!--BODY-END-->
-<script src="assets/flags.js" defer></script>
-<script src="assets/app.js" defer></script>
+<script src="assets/flags.js?v=dev" defer></script>
+<script src="assets/app.js?v=dev" defer></script>
 </body>
 </html>

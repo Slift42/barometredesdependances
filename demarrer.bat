@@ -7,6 +7,10 @@ echo === 1/4  Installation des robots et des reglages VS Code ===
 if not exist .github\workflows mkdir .github\workflows
 copy /Y tools\github-actions-collecte.yml .github\workflows\collecte.yml >nul
 copy /Y tools\github-actions-publication.yml .github\workflows\publication.yml >nul
+copy /Y tools\github-actions-statistiques.yml .github\workflows\statistiques.yml >nul
+copy /Y tools\github-actions-propositions.yml .github\workflows\propositions.yml >nul
+copy /Y tools\github-actions-sentinelle.yml .github\workflows\sentinelle.yml >nul
+copy /Y tools\github-dependabot.yml .github\dependabot.yml >nul
 if not exist .vscode mkdir .vscode
 copy /Y tools\vscode-settings.json .vscode\settings.json >nul
 copy /Y tools\vscode-extensions.json .vscode\extensions.json >nul
@@ -50,6 +54,8 @@ git remote get-url origin >nul 2>&1
 if errorlevel 1 (
   gh repo create barometredesdependances --private --source . --push
 ) else (
+  git add -A
+  git commit -m "Mise a jour des robots" >nul 2>&1
   git pull --rebase --autostash origin main
   git push -u origin main
 )
