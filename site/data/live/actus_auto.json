@@ -1,6 +1,20 @@
 {
- "maj": "2026-12-25T14:47+00:00",
+ "maj": "2026-12-26T14:12+00:00",
  "items": [
+  {
+   "id": "5556172fa58b",
+   "d": "2026-12-25",
+   "titre": "La Chine envisage un embargo sur les terres rares alors que Trump s'apprête à signer la loi sur l'exportation de puces IA - CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaF9SN0tLbklyMHVkb2xHdG1PVWZ2MmdGdllUSF9QOHR6Zm9LZldwNk5uWlhTNDJaVXByZlZoQWM2a3l0RVhINy1vSlhXcUo3RUZhTWd5akkxeEZFaXExVlRfMUFqN3J6NmtxVm0wQ01JLUdaQ3BrbDQ4Y29LLVRzaXFrNFVjMVctU2otbjFfQnNEenQ5NnpkV055RlQwM29JNmZQOE5scw?oc=5",
+   "source": "CEO Economy",
+   "type": "presse",
+   "produits": [
+    "puces-matures",
+    "tr-legeres",
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
   {
    "id": "4746cd7a6c34",
    "d": "2026-12-24",
@@ -42,30 +56,6 @@
    "auto": true
   },
   {
-   "id": "ef19f211e4a6",
-   "d": "2026-12-24",
-   "titre": "Trump annonce l'exportation de puces IA à capacité réduite, tandis que la Chine promet davantage d'achats agricoles - CEO Economy",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWFPbkNuX2t5YzhtR2ZFT3ZFY2swdE1FR293ajFaUkd0Y0pvNGRfV1FiMWpSN2kyZEhENVlxVVFtR2E4NTc1cTNLODFxZC14RnJQbUx5aDl4OEdtcTZZUnJsYTRzc2h6aDZvc0R2bmd3SVpwSTh0eTlDdlNWOEFOQWNXVnhwZTJzZ0I0UFRzSlpSak1LMWxqTXI5Qm5CT0l1TThlaHJFTQ?oc=5",
-   "source": "CEO Economy",
-   "type": "presse",
-   "produits": [
-    "puces-matures"
-   ],
-   "auto": true
-  },
-  {
-   "id": "a998e61b395d",
-   "d": "2026-12-24",
-   "titre": "USA Rare Earth Soars 19% as China Weighs Rare Earth Export Ban Over U.S. Chip Bill - TIKR.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNHBiaXYtRXB6X0htYXlnajVyOXAwVUJBclJhdGJvaUxBYU91Q2JrNG1UUVZDUVpzd0hHMWgwSURKc3hvZXRUUk8tQlBMN1l2clBLc09xckc5eGNGRzRWLTRlWHFScFdaanFoRTZBVzM1d1V0Rnp5MWJBU0R0WFl1c193aHhRakpXYW9FQVIwZTY3SnlEZ1NLVEFBNHp3WDZ6TTF2bUtsZXlhTXVSU0E?oc=5",
-   "source": "TIKR.com",
-   "type": "presse",
-   "produits": [
-    "tr-lourdes"
-   ],
-   "auto": true
-  },
-  {
    "id": "d66ab66a91e1",
    "d": "2026-12-24",
    "titre": "Terres rares : un embargo chinois ? Les actions exposées - Admirals",
@@ -87,6 +77,42 @@
    "type": "presse",
    "produits": [
     "tr-legeres",
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
+  {
+   "id": "e7dc47119c18",
+   "d": "2026-12-24",
+   "titre": "Trump laisse planer la menace d'un veto sur la loi encadrant les exportations de puces IA, et met en garde contre une guerre commerciale avec la Chine - CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdVR6WDMwZW1BN0phQWJaZk1rdlhlMzY1ck1MamtvYjVOVzFxOF9MODQ4RVFVQVpta3BqdkJPX2pjYkt5VWt0TTJGZUlmdERxMFB0Q0NqLU5Zd2h3WWVLdzhKU3RoUk5tNFFwV2kzVDZ5X1MtcEJBSmRGaEJfcWk5RFJ4dWxZTTlpOE5WWFo2WFc1N2NQTGg1UUNub2pfaldIYjZkQ1ZB?oc=5",
+   "source": "CEO Economy",
+   "type": "presse",
+   "produits": [
+    "puces-matures"
+   ],
+   "auto": true
+  },
+  {
+   "id": "ef19f211e4a6",
+   "d": "2026-12-24",
+   "titre": "Trump annonce l'exportation de puces IA à capacité réduite, tandis que la Chine promet davantage d'achats agricoles - CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWFPbkNuX2t5YzhtR2ZFT3ZFY2swdE1FR293ajFaUkd0Y0pvNGRfV1FiMWpSN2kyZEhENVlxVVFtR2E4NTc1cTNLODFxZC14RnJQbUx5aDl4OEdtcTZZUnJsYTRzc2h6aDZvc0R2bmd3SVpwSTh0eTlDdlNWOEFOQWNXVnhwZTJzZ0I0UFRzSlpSak1LMWxqTXI5Qm5CT0l1TThlaHJFTQ?oc=5",
+   "source": "CEO Economy",
+   "type": "presse",
+   "produits": [
+    "puces-matures"
+   ],
+   "auto": true
+  },
+  {
+   "id": "a998e61b395d",
+   "d": "2026-12-24",
+   "titre": "USA Rare Earth Soars 19% as China Weighs Rare Earth Export Ban Over U.S. Chip Bill - TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNHBiaXYtRXB6X0htYXlnajVyOXAwVUJBclJhdGJvaUxBYU91Q2JrNG1UUVZDUVpzd0hHMWgwSURKc3hvZXRUUk8tQlBMN1l2clBLc09xckc5eGNGRzRWLTRlWHFScFdaanFoRTZBVzM1d1V0Rnp5MWJBU0R0WFl1c193aHhRakpXYW9FQVIwZTY3SnlEZ1NLVEFBNHp3WDZ6TTF2bUtsZXlhTXVSU0E?oc=5",
+   "source": "TIKR.com",
+   "type": "presse",
+   "produits": [
     "tr-lourdes"
    ],
    "auto": true
@@ -116,11 +142,11 @@
    "auto": true
   },
   {
-   "id": "65b0264584ba",
+   "id": "2ba5bf7d0136",
    "d": "2026-12-24",
-   "titre": "Google Cloud souverain et Gemini : « Made with Europe » face au réel - Tinynews",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BUVNxT2prZ0hza3haeHdPbk42bFgwNmIzajVoZFZORlRsdXo3QlBId1QwVFZydXkzcWttZ2RzdFQyTTJNQWVZd2tuOTFZRjVwcVFMZkJGcWxKelZobWhzTlpmQjVkeTBZbjQ1QUpTeFN2S0xDdVBiX013dw?oc=5",
-   "source": "Tinynews",
+   "titre": "SecNumCloud et C5 sont un « pis-aller » qui fragmente l’Europe, dit le Cigref - ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdFpMRUJrR0JJOGRjU0EzZFZoeG16MS1OTDdRbjhoSm0taVc5QWtoZWhMSWswbEtWd3B4WDBBbDZrZEhfcm9QM0Z5TXZFamhXR195bVh1YmhSVnBXdWxkaTIxdWF3NWZad05kb2JubGVJOWR5LUowQmZwcVA3dzl0WHRxcm5kTkpjUkVTUGR6ZnJPSmRpSjBHVGtfRklRYjdQMTdZX09RTS1aR2xiTjYxMHdmQTR1YXpmdUxqVDExYW9uLUNyd1JmcQ?oc=5",
+   "source": "ZDNET",
    "type": "presse",
    "produits": [
     "cloud"
@@ -128,11 +154,11 @@
    "auto": true
   },
   {
-   "id": "2ba5bf7d0136",
+   "id": "65b0264584ba",
    "d": "2026-12-24",
-   "titre": "SecNumCloud et C5 sont un « pis-aller » qui fragmente l’Europe, dit le Cigref - ZDNET",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdFpMRUJrR0JJOGRjU0EzZFZoeG16MS1OTDdRbjhoSm0taVc5QWtoZWhMSWswbEtWd3B4WDBBbDZrZEhfcm9QM0Z5TXZFamhXR195bVh1YmhSVnBXdWxkaTIxdWF3NWZad05kb2JubGVJOWR5LUowQmZwcVA3dzl0WHRxcm5kTkpjUkVTUGR6ZnJPSmRpSjBHVGtfRklRYjdQMTdZX09RTS1aR2xiTjYxMHdmQTR1YXpmdUxqVDExYW9uLUNyd1JmcQ?oc=5",
-   "source": "ZDNET",
+   "titre": "Google Cloud souverain et Gemini : « Made with Europe » face au réel - Tinynews",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BUVNxT2prZ0hza3haeHdPbk42bFgwNmIzajVoZFZORlRsdXo3QlBId1QwVFZydXkzcWttZ2RzdFQyTTJNQWVZd2tuOTFZRjVwcVFMZkJGcWxKelZobWhzTlpmQjVkeTBZbjQ1QUpTeFN2S0xDdVBiX013dw?oc=5",
+   "source": "Tinynews",
    "type": "presse",
    "produits": [
     "cloud"
@@ -204,19 +230,6 @@
    "auto": true
   },
   {
-   "id": "4d46cc6872c4",
-   "d": "2026-12-23",
-   "titre": "La Chine envisage d’interdire les exportations de terres rares en représailles aux États-Unis - Investing.com France",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbDVJS3Z0T092MjNqdmxFdUNWczlUUEJDWVhoeGpTRFd1M3hEbTNybTdJekdBV3hsQ3hYWUJ3LWVUS0dQOGZHTXliZzFEcjBiM2o4ZTk2WXplMkVwRm5Jc1BYemdYQzBoNF9VOGJmekFyclptaGNFYUU2Y0Y2dHR6Mlc4NFZweklUdERsbjdxdGRtZzNkdEtIVUNFWExYeFpEM3QzZUFSbGRFUVlFU0JQZllhbDlZLWpxXzdjUmR6TXo2eW85UHhMR0ZpUjUxWnlSLW5YeFNRX0x0dw?oc=5",
-   "source": "Investing.com France",
-   "type": "presse",
-   "produits": [
-    "tr-legeres",
-    "tr-lourdes"
-   ],
-   "auto": true
-  },
-  {
    "id": "281d4a07f357",
    "d": "2026-12-23",
    "titre": "La Chine envisage une interdiction des exportations de terres rares en réponse au projet de loi américain sur les puces - Cryptopolitan",
@@ -225,6 +238,19 @@
    "type": "presse",
    "produits": [
     "puces-matures",
+    "tr-legeres",
+    "tr-lourdes"
+   ],
+   "auto": true
+  },
+  {
+   "id": "4d46cc6872c4",
+   "d": "2026-12-23",
+   "titre": "La Chine envisage d’interdire les exportations de terres rares en représailles aux États-Unis - Investing.com France",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbDVJS3Z0T092MjNqdmxFdUNWczlUUEJDWVhoeGpTRFd1M3hEbTNybTdJekdBV3hsQ3hYWUJ3LWVUS0dQOGZHTXliZzFEcjBiM2o4ZTk2WXplMkVwRm5Jc1BYemdYQzBoNF9VOGJmekFyclptaGNFYUU2Y0Y2dHR6Mlc4NFZweklUdERsbjdxdGRtZzNkdEtIVUNFWExYeFpEM3QzZUFSbGRFUVlFU0JQZllhbDlZLWpxXzdjUmR6TXo2eW85UHhMR0ZpUjUxWnlSLW5YeFNRX0x0dw?oc=5",
+   "source": "Investing.com France",
+   "type": "presse",
+   "produits": [
     "tr-legeres",
     "tr-lourdes"
    ],
@@ -285,6 +311,18 @@
    "auto": true
   },
   {
+   "id": "1feba5d64bd4",
+   "d": "2026-12-23",
+   "titre": "Les États-Unis et la Chine prolongent la trêve commerciale jusqu'en juillet 2027, tandis que Trump examine un projet de loi sur les exportations de puces IA - Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPekkwUGxOR2NBRnpYUHRpc3RHNDB0bVNDM3NHdG1YY3RMbVpBaGxIcnd5eUlMcmlxZE1FNG1kZlM1T240QXAyV1NNVlU4Qi1FbENGTjFtRjc1NDFBUEV2M3VkWlJlTnBPYk9obFhKUzdYMUFjZHRWekFXbEJ2ZDJSdFNGaXZaYWQ0VEVLVTB5d2hsTS1abF9tT3pXb3JUTFJnRm9iRmxHdlVfUXV4ZjJyeGlOS3k?oc=5",
+   "source": "Cryptopolitan",
+   "type": "presse",
+   "produits": [
+    "puces-matures"
+   ],
+   "auto": true
+  },
+  {
    "id": "3fb96f7e0d18",
    "d": "2026-12-23",
    "titre": "La Chine envisage de restreindre ses exportations de terres rares en représailles à la législation américaine sur les semi-conducteurs - Reuters - www.tmgm.com",
@@ -294,18 +332,6 @@
    "produits": [
     "tr-legeres",
     "tr-lourdes"
-   ],
-   "auto": true
-  },
-  {
-   "id": "1feba5d64bd4",
-   "d": "2026-12-23",
-   "titre": "Les États-Unis et la Chine prolongent la trêve commerciale jusqu'en juillet 2027, tandis que Trump examine un projet de loi sur les exportations de puces IA - Cryptopolitan",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPekkwUGxOR2NBRnpYUHRpc3RHNDB0bVNDM3NHdG1YY3RMbVpBaGxIcnd5eUlMcmlxZE1FNG1kZlM1T240QXAyV1NNVlU4Qi1FbENGTjFtRjc1NDFBUEV2M3VkWlJlTnBPYk9obFhKUzdYMUFjZHRWekFXbEJ2ZDJSdFNGaXZaYWQ0VEVLVTB5d2hsTS1abF9tT3pXb3JUTFJnRm9iRmxHdlVfUXV4ZjJyeGlOS3k?oc=5",
-   "source": "Cryptopolitan",
-   "type": "presse",
-   "produits": [
-    "puces-matures"
    ],
    "auto": true
   },
@@ -334,11 +360,11 @@
    "auto": true
   },
   {
-   "id": "526c862dd96f",
+   "id": "b19b49021189",
    "d": "2026-12-23",
-   "titre": "Faute de SecNumCloud, AWS contourne le verrou français avec Outscale - ZDNET",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU0F1NFQ4aFgyTUNhSXpOQXZ2MHZWTGlCS2g1ZVBwYXpoc0ZaVklMZnUyVFh2YURDbVV1Tm1mdnNGQjNuQmQxalVVV1dkVUZqQXItYnN5TzBBY1VXaTZPcDZvSmZqaFZmN29CQk1icGxVY29KZkgydUtEc1h1YzZmOVVhZEh2ZUtPWkNJWjdKVE5VdU1TTzF6RjJFdmxVYTdxS2o1RmhVeEJkVElYV0ln?oc=5",
-   "source": "ZDNET",
+   "titre": "Siimply.cloud, le cloud français qui protège les fichiers des TPE du Cloud Act - JDN",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd01xc2pzeFNOYzNhZkt6Yl81dHpCSDRXMTFYU3VieFpIc2dDaXlOMW1DV0t5b1gxdlBxTEFmT0VWX3JoSFZ1YXc1RzdSdW1xcXlhLUp1SUpzNG5mcFAxV2xfVWdJeFdMNzNGNWdjMFBMZi1hdXQ0M0RZN09QaUZ3a0pwRmVuS1NzSG5OT0IzdkkwcHFNbTJZSmxyd2FtZTBxa05NTm5aUGNMZTBZTjI5UzROTTN3NDJTdEJHNEt3?oc=5",
+   "source": "JDN",
    "type": "presse",
    "produits": [
     "cloud"
@@ -346,11 +372,11 @@
    "auto": true
   },
   {
-   "id": "b19b49021189",
+   "id": "526c862dd96f",
    "d": "2026-12-23",
-   "titre": "Siimply.cloud, le cloud français qui protège les fichiers des TPE du Cloud Act - JDN",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd01xc2pzeFNOYzNhZkt6Yl81dHpCSDRXMTFYU3VieFpIc2dDaXlOMW1DV0t5b1gxdlBxTEFmT0VWX3JoSFZ1YXc1RzdSdW1xcXlhLUp1SUpzNG5mcFAxV2xfVWdJeFdMNzNGNWdjMFBMZi1hdXQ0M0RZN09QaUZ3a0pwRmVuS1NzSG5OT0IzdkkwcHFNbTJZSmxyd2FtZTBxa05NTm5aUGNMZTBZTjI5UzROTTN3NDJTdEJHNEt3?oc=5",
-   "source": "JDN",
+   "titre": "Faute de SecNumCloud, AWS contourne le verrou français avec Outscale - ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU0F1NFQ4aFgyTUNhSXpOQXZ2MHZWTGlCS2g1ZVBwYXpoc0ZaVklMZnUyVFh2YURDbVV1Tm1mdnNGQjNuQmQxalVVV1dkVUZqQXItYnN5TzBBY1VXaTZPcDZvSmZqaFZmN29CQk1icGxVY29KZkgydUtEc1h1YzZmOVVhZEh2ZUtPWkNJWjdKVE5VdU1TTzF6RjJFdmxVYTdxS2o1RmhVeEJkVElYV0ln?oc=5",
+   "source": "ZDNET",
    "type": "presse",
    "produits": [
     "cloud"
@@ -430,18 +456,6 @@
    "auto": true
   },
   {
-   "id": "ec31e854ffd9",
-   "d": "2026-12-21",
-   "titre": "Transcription audio IA en entreprise et secteur public : comment concilier précision, souveraineté hors Cloud Act et facturation Chorus Pro ? - Byothe.fr",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IQkx3VWtmcC1yZmp4Z2tsRzdwTGpRUzltdjdVM2t4RnNwZ2Z1T3k5NDJXeFp6UXBwOUtSaVJKaHViRm5hZ25abHJYRk13Tm5QaUl2SGVWS3JJemFuRm5QakFqYkJQbFQ1MUU3NEt0ZXBaRm5IV2NPZ3JtRlNnQQ?oc=5",
-   "source": "Byothe.fr",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "e84844a66000",
    "d": "2026-12-21",
    "titre": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
@@ -466,18 +480,6 @@
    "auto": true
   },
   {
-   "id": "494a2fca033b",
-   "d": "2026-12-18",
-   "titre": "Cloud souverain : comparatif des offres françaises en 2026 - Revue économique de France",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jSXByM2lQZ3ZUU2FXMThqVXJQQ3NIM01nM3JVbmp0NmtrSHZmZTVkS3lObTR1bmhEZVVWVFV0eTR5elh2c1h2MmtvMGV5OTduRHJlTlVDQVo3OTkxZ19iU0ZwV01mSXpnTmcxS0Y5Y0RTcjA?oc=5",
-   "source": "Revue économique de France",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "3637afbfadf6",
    "d": "2026-12-17",
    "titre": "AWS et OUTSCALE annoncent une collaboration pour élargi l’accès aux services qualifiés SecNumCloud en France - Acteurs Publics",
@@ -495,18 +497,6 @@
    "titre": "Avec Outscale, AWS met la souveraineté française dans son panier - InformatiqueNews",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQamtFYkNUeTJEeGNHZEdYQW5tWmVJYnF5eEFZZkIzczJiWktMaEQwX3M5MEt0aUN3cVJFWGF6V2FzcTUxVlZzT054eGhoVk9zNlh5TG9pTXR2V2RYSkdxXzJLSEY3YjZoT21vbGN5Njh0SnJvZkZpVDNlcmpZWDhES0VMSlRoQ0k?oc=5",
    "source": "InformatiqueNews",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "00bdc2285a85",
-   "d": "2026-12-17",
-   "titre": "Acheter français, payer AWS : Avec Outscale, l’hyperscaler américain mise sur la distribution pour répondre aux exigences de souveraineté de ses clients - L'Usine Digitale",
-   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPc29YajNEUmpGTWlQVGV0Mm5pQmE4bnRhSUxXZlQ5MTlfbzhXcEFCUktFbnM4aDlXRlpRV3BRYVV0UXlEM0psNTJKd05Zejh6RlgyUUZmcnB5MkI5cWl6aVRienVnbC1qdktHSjVZamU4T2tvZkU3VlVKWDcwcDc2bnlaY1VDLXN2S2gwbUMzci1HU1BLd3JvRkZYVUtINi02SmJzWkJ1MEt4Z25WMzZyNlZGVnU2eldOZW5GUm4xWFlYV1RMOEZROHB6aTdSSWRGOElJdXFPVnJBWk5EcWUtOXRzWjYtNGgtTWNyWFFlay1YUEVUSUFVMWJwUGs4a1pESTJjLXBVbTJ4NU5TNDFpYUZseWs1ekpsWnVLa25PVWFWaHMtQnduMmhSS29sMmk0ZUI4Q0F3czBaUWRmb0VFU2dNa0UwSVhiSmIzNw?oc=5",
-   "source": "L'Usine Digitale",
    "type": "presse",
    "produits": [
     "cloud"
@@ -598,18 +588,6 @@
    "auto": true
   },
   {
-   "id": "bbadf5307b63",
-   "d": "2026-12-14",
-   "titre": "FISA 702 et SecNumCloud : surveillance américaine et cloud de confiance - Revue économique de France",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nVFIzUkwwYzQ5SUhPUDhpV1JKUDRRYy1sWUZrSmIxWlR4VDNHMElubFV3QWhWRzR1T3Y5ZkVVaDN4dEtHeVNMeS1hV1J6T1FHeU5Z?oc=5",
-   "source": "Revue économique de France",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
    "id": "9d2d1197e9f4",
    "d": "2026-12-13",
    "titre": "Interview ArkiaSuite : le cloud souverain à taille humaine, codé avec l'IA en Savoie - Clubic.com",
@@ -639,30 +617,6 @@
    "titre": "Core42 et Scality consolident leur partenariat autour du cloud souverain aux Émirats - Arab News FR",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZkFDaHdjMmdVbmhKaUd4MlVWQU4tVVpDdkxUY3BBa1U0YXVDOEVIN29BaHd6MmdLejRobTl0WFlLVjVvczdacnpnT0pjMHJRTXJadDdHWXFKd1hLYXIxQ1ZtdEI5RkhvVkxRNXJrS3I4WUtYM0ZhYmdVNHlZWlYzZUVfZmRtQzNLbDFieE5tUU5TcTE0WVd6VVptc2ZkRTBiMndXT0wxZkNQU3hGS3lPTjFLU0o2a1ppcGdpS1Z4LXZJd19pdHhfTjhR?oc=5",
    "source": "Arab News FR",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "b5ff6eef3fc7",
-   "d": "2026-12-11",
-   "titre": "Souveraineté numérique : entre nécessité d'élargir l'offre SecNumCloud et menace d'obligations strictes - Banque des Territoires",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGgwR2NIOFlUZm4zV3o4NXNxZnZGRnFhTmU5YTVuM3gyWUJLd0lqdXRKdWEzN3VKZ1hJRExoXzBnNlNHSEhWZHpkRFBhMTQ0Qm1ZZjBGTmozNjQ2UldDZTFweFpJRk9TVFB3cWNyY04yZVo5dFV3RG5WbVp3YmdweUVaSE5RWFJGV2dBTGY1WUVPZWNhaWRtc3ZnVEJNRjJ4WjV6eVA5UWhEVWh1RXRCdWRiVjVIVkZVaTY3cjNONnoxYjFFcEVCX1c3UDFWSzQ?oc=5",
-   "source": "Banque des Territoires",
-   "type": "presse",
-   "produits": [
-    "cloud"
-   ],
-   "auto": true
-  },
-  {
-   "id": "5e4305f42ab0",
-   "d": "2026-12-11",
-   "titre": "Cloud souverain : OVHcloud intègre le processeur d’inférence Jotunn8 du français VSORA - Revue économique de France",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHZzVXp0NXlkR1dXXzFIVnM5SlR0aTg5TXpTNjhGdWtjNElybmdXQTRVbGhBQjdSNDdFVXphZjJZYjkwQnhGS1lWZjNsX1dmbExLenVuWDAzNFVPTTFlcjdxUW1ZM0ZQanRpWDdwUy1ITE93YjJCcW1xWUFWSkhKUEFad0lNanZPZm01RDdpaVlhRzJGNXB5ZHJJNDJpYWRHNnA1clRhTQ?oc=5",
-   "source": "Revue économique de France",
    "type": "presse",
    "produits": [
     "cloud"
